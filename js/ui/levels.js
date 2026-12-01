@@ -3756,10 +3756,17 @@ window.toggleMaximizePanel = function(btn, event) {
     }
 
     function maybeAutoScanNifty5mDecisions() {
+        if (!window.currentUser) return;
         const activeAsset = (window.currentActiveAsset || 'NIFTY').toUpperCase();
         if (activeAsset !== 'NIFTY') return;
         runNifty5mDecisionsSessionScan({ manual: false });
     }
+
+    window.addEventListener('auth-changed', (e) => {
+        if (e && e.detail && e.detail.loggedIn) {
+            setTimeout(() => maybeAutoScanNifty5mDecisions(), 1500);
+        }
+    });
 
     const btnAiDecisionsClear = document.getElementById('btn-ai-decisions-clear');
     if (btnAiDecisionsClear) {

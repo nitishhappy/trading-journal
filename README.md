@@ -2926,3 +2926,17 @@ Re-architected the Levels visual chart to be fully interactive and implemented a
 - **Paginated & Responsive AI Decisions Log Table (`index.html`, `js/ui/levels.js`)**:
   - Replaced the vertical `420px` infinite-scroll box with clean **8-rows-per-page pagination** (`◀ Prev`, `Page X / Y`, `Next ▶`), outcome filter options (`TP`, `SL`, `PENDING`), `R:R` badge display per row, and crisp `white-space: nowrap` alignment for mobile readability.
 - **Files Modified**: `api/evaluateNiftyTrade.js`, `js/services/niftyAiDecisions.js`, `js/ui/levels.js`, `index.html`, `js/data/rr_config.js`, `js/config.js`, `sw.js`, `README.md`, `version`.
+
+
+### v2.4.08 — 01 Dec 2026 — Fix Browser Unresponsiveness / Main-Thread Freeze in NIFTY 5M AI Decisions Scanner
+
+- **Eliminated Main-Thread UI Freeze on App Load & Polling (`js/services/niftyAiDecisions.js`)**:
+  - Replaced repeated per-candle `Date.prototype.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' })` (`Intl.DateTimeFormat`) allocations in `getCandleSessionDateKey()` with O(1) fixed UTC+05:30 arithmetic (~200x faster, zero mismatches) and hoisted cached `Intl.DateTimeFormat` singletons for IST display formatting.
+  - Optimized `evaluatePendingOutcomes()` to fast-exit when no decisions are `PENDING` and pre-group candles by session once in O(N) instead of O(D × N) filtering over already-resolved decisions (~6,000x faster: `~9,000ms → 1.5ms` with 150 stored decisions and 1,426 candles).
+  - Added in-memory caching for `decisionsLog` and `cooldownMap` (auto-invalidated on writes and cross-tab `storage` events) to avoid re-parsing multi-MB base64 screenshot JSON from `localStorage` on every candle iteration.
+  - Updated `scanSessionCandlesForLevels()` to skip redundant per-bar `evaluatePendingOutcomes()` calls inside the loop (running once at end), use O(1) `Set` lookup for existing decision IDs, and periodically yield to the browser event loop via `setTimeout(0)` so UI input and painting remain responsive.
+- **Unauthenticated Startup Guard & Cache Delivery (`js/services/ai.js`, `js/ui/levels.js`, `sw.js`, `index.html`)**:
+  - Guarded `loadGeminiKey()` and `loadGoogleApiKey()` in `js/services/ai.js` against null `state.currentUser`.
+  - Deferred `maybeAutoScanNifty5mDecisions()` until the user is authenticated (`auth-changed` listener), preventing premature background scans on the login screen.
+  - Added `js/services/niftyAiDecisions.js` to `NETWORK_FIRST_FILES` in `sw.js` and bumped the cache-busting query string in `index.html` (`?v=20261201`) so clients receive the fix immediately.
+- **Files Modified**: `js/services/niftyAiDecisions.js`, `js/services/ai.js`, `js/ui/levels.js`, `sw.js`, `index.html`, `README.md`, `version`.

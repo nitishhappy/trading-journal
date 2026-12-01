@@ -1,4 +1,4 @@
-const CACHE_NAME = "trade-journal-b777fc5539";
+const CACHE_NAME = "trade-journal-9f5487bbdc";
 // Separate, persistent cache for image/video bytes (Drive, TradingView, etc.).
 // Unlike CACHE_NAME above, this is intentionally NOT wiped on every service
 // worker update (see activate handler) — an image cached last month should
@@ -105,7 +105,7 @@ const NETWORK_FIRST_FILES = [
   "js/services/checklists.js", "js/services/ai.js",
   "js/services/candleChecklist.js",
   "js/services/tvNotifications.js", "js/services/sequenceRules.js",
-  "js/services/stocks.js", "js/services/webPush.js",
+  "js/services/stocks.js", "js/services/webPush.js", "js/services/niftyAiDecisions.js",
   "js/ui/common.js", "js/ui/auth.js", "js/ui/settings.js",
   "js/ui/dashboard.js", "js/ui/revision.js", "js/ui/aicoach.js",
   "js/ui/tradelog.js", "js/ui/checklists.js", "js/ui/candleChecklist.js",

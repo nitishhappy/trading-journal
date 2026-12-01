@@ -82,6 +82,7 @@ export let coachUnsubscribe = null;
 // ---- API key storage in Firestore ----
 export async function loadGeminiKey() {
   if (state.cachedGeminiKey) return state.cachedGeminiKey;
+  if (!state.currentUser || !state.currentUser.uid) return null;
   try {
     const doc = await db.collection("users").doc(state.currentUser.uid)
       .collection("settings").doc("apiKeys").get();
@@ -102,6 +103,7 @@ export async function saveGeminiKey(key) {
 
 export async function loadGoogleApiKey() {
   if (state.cachedGoogleApiKey) return state.cachedGoogleApiKey;
+  if (!state.currentUser || !state.currentUser.uid) return null;
   try {
     const doc = await db.collection("users").doc(state.currentUser.uid)
       .collection("settings").doc("apiKeys").get();

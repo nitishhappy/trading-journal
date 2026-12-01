@@ -29,6 +29,37 @@
   const FALLBACK_GEMINI_KEY = (typeof localStorage !== 'undefined' && localStorage.getItem('geminiApiKey')) || '';
 
   let inFlightEvaluations = new Set();
+  let cachedDecisionsLog = null;
+  let cachedCooldownMap = null;
+  let schemaChecked = false;
+
+  // Reusable formatters avoid re-instantiating Intl.DateTimeFormat in hot loops
+  const istDateTimeFormatter = typeof Intl !== 'undefined'
+    ? new Intl.DateTimeFormat('en-IN', {
+        timeZone: 'Asia/Kolkata',
+        day: '2-digit',
+        month: 'short',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: true
+      })
+    : null;
+  const istClockOnlyFormatter = typeof Intl !== 'undefined'
+    ? new Intl.DateTimeFormat('en-IN', {
+        timeZone: 'Asia/Kolkata',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: true
+      })
+    : null;
+
+  if (typeof root !== 'undefined' && typeof root.addEventListener === 'function') {
+    root.addEventListener('storage', (e) => {
+      if (!e || e.key === STORAGE_KEY_DECISIONS || e.key === null) cachedDecisionsLog = null;
+      if (!e || e.key === STORAGE_KEY_COOLDOWNS || e.key === null) cachedCooldownMap = null;
+      if (!e || e.key === STORAGE_KEY_SCHEMA || e.key === null) schemaChecked = false;
+    });
+  }
 
   function getNiftyAssetParams() {
     return (root.APP_CONFIG && root.APP_CONFIG.assetParamsConfig && root.APP_CONFIG.assetParamsConfig.nifty)
@@ -49,26 +80,35 @@
   }
 
   function ensureSchemaUpToDate() {
-    if (typeof localStorage === 'undefined') return;
+    if (schemaChecked || typeof localStorage === 'undefined') return;
     try {
       if (localStorage.getItem(STORAGE_KEY_SCHEMA) !== CURRENT_SCHEMA_VERSION) {
         localStorage.removeItem(STORAGE_KEY_DECISIONS);
         localStorage.removeItem(STORAGE_KEY_COOLDOWNS);
         localStorage.setItem(STORAGE_KEY_SCHEMA, CURRENT_SCHEMA_VERSION);
+        cachedDecisionsLog = [];
+        cachedCooldownMap = {};
       }
+      schemaChecked = true;
     } catch (e) {}
   }
 
   function loadDecisionsLog() {
     ensureSchemaUpToDate();
+    if (cachedDecisionsLog !== null) return cachedDecisionsLog;
     try {
       const raw = localStorage.getItem(STORAGE_KEY_DECISIONS);
-      if (!raw) return [];
+      if (!raw) {
+        cachedDecisionsLog = [];
+        return cachedDecisionsLog;
+      }
       const parsed = JSON.parse(raw);
-      return Array.isArray(parsed) ? parsed : [];
+      cachedDecisionsLog = Array.isArray(parsed) ? parsed : [];
+      return cachedDecisionsLog;
     } catch (e) {
       console.warn('[NiftyAiDecisions] Failed to load decisions log:', e);
-      return [];
+      cachedDecisionsLog = [];
+      return cachedDecisionsLog;
     }
   }
 
@@ -76,6 +116,7 @@
     try {
       const trimmed = Array.isArray(list) ? list.slice(0, 150) : [];
       localStorage.setItem(STORAGE_KEY_DECISIONS, JSON.stringify(trimmed));
+      cachedDecisionsLog = trimmed;
       notifyListeners();
     } catch (e) {
       // If quota exceeded due to base64 screenshots, strip older screenshots and retry
@@ -87,6 +128,7 @@
           return item;
         });
         localStorage.setItem(STORAGE_KEY_DECISIONS, JSON.stringify(compact));
+        cachedDecisionsLog = compact;
         notifyListeners();
       } catch (e2) {
         console.error('[NiftyAiDecisions] Storage quota error:', e2);
@@ -96,25 +138,31 @@
 
   function loadCooldownMap() {
     ensureSchemaUpToDate();
+    if (cachedCooldownMap !== null) return cachedCooldownMap;
     try {
       const raw = localStorage.getItem(STORAGE_KEY_COOLDOWNS);
-      return raw ? JSON.parse(raw) : {};
+      cachedCooldownMap = raw ? JSON.parse(raw) : {};
+      return cachedCooldownMap;
     } catch (e) {
-      return {};
+      cachedCooldownMap = {};
+      return cachedCooldownMap;
     }
   }
 
   function saveCooldownMap(map) {
     try {
-      localStorage.setItem(STORAGE_KEY_COOLDOWNS, JSON.stringify(map || {}));
+      cachedCooldownMap = map || {};
+      localStorage.setItem(STORAGE_KEY_COOLDOWNS, JSON.stringify(cachedCooldownMap));
     } catch (e) {}
   }
 
   function clearDecisionsLog() {
     localStorage.removeItem(STORAGE_KEY_DECISIONS);
     localStorage.removeItem(STORAGE_KEY_COOLDOWNS);
+    cachedDecisionsLog = [];
+    cachedCooldownMap = {};
     try {
-      const todayIst = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+      const todayIst = getCandleSessionDateKey(Math.floor(Date.now() / 1000));
       localStorage.setItem('niftyAiUserClearedDate', todayIst);
     } catch (e) {}
     notifyListeners();
@@ -134,6 +182,7 @@
   function formatCandleTimeIST(epochSec) {
     if (!epochSec) return '--:--';
     const d = new Date(Number(epochSec) * 1000);
+    if (istDateTimeFormatter) return istDateTimeFormatter.format(d);
     return d.toLocaleString('en-IN', {
       timeZone: 'Asia/Kolkata',
       day: '2-digit',
@@ -147,6 +196,7 @@
   function formatCandleClockOnlyIST(epochSec) {
     if (!epochSec) return '--:--';
     const d = new Date(Number(epochSec) * 1000);
+    if (istClockOnlyFormatter) return istClockOnlyFormatter.format(d);
     return d.toLocaleTimeString('en-IN', {
       timeZone: 'Asia/Kolkata',
       hour: '2-digit',
@@ -155,10 +205,14 @@
     });
   }
 
+  // Fast O(1) IST (fixed UTC+05:30, no DST) YYYY-MM-DD key without creating Intl.DateTimeFormat per call
   function getCandleSessionDateKey(epochSec) {
     if (!epochSec) return '';
-    const d = new Date(Number(epochSec) * 1000);
-    return d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+    const d = new Date((Number(epochSec) + IST_OFFSET_SEC) * 1000);
+    const y = d.getUTCFullYear();
+    const m = d.getUTCMonth() + 1;
+    const day = d.getUTCDate();
+    return `${y}-${m < 10 ? '0' + m : m}-${day < 10 ? '0' + day : day}`;
   }
 
   function parseTp1AndSl(entryPrice, tpStr, slStr, tradeType) {
@@ -605,6 +659,16 @@ Return strict JSON:
     const decisions = loadDecisionsLog();
     if (decisions.length === 0) return false;
 
+    // Fast bail-out if no decisions are PENDING (avoids O(D*N) scans on already-resolved logs)
+    let hasPending = false;
+    for (let i = 0; i < decisions.length; i++) {
+      if (decisions[i].outcome === 'PENDING') {
+        hasPending = true;
+        break;
+      }
+    }
+    if (!hasPending) return false;
+
     let changed = false;
 
     // Live spot price tick mode: { currentPrice, timeSec }
@@ -671,69 +735,91 @@ Return strict JSON:
     if (!candles || !Array.isArray(candles) || candles.length === 0) return false;
 
     const latestCandle = candles[candles.length - 1];
+    const latestSessionKey = latestCandle ? getCandleSessionDateKey(latestCandle.time) : '';
+
+    // Pre-group candles ONCE per session that actually has a PENDING decision -> O(N) instead of O(D*N)
+    const pendingSessions = new Set();
+    for (let i = 0; i < decisions.length; i++) {
+      const dec = decisions[i];
+      if (dec.outcome === 'PENDING') {
+        pendingSessions.add(dec.sessionDate || getCandleSessionDateKey(dec.candleTime));
+      }
+    }
+
+    const candlesBySession = new Map();
+    for (let i = 0; i < candles.length; i++) {
+      const c = candles[i];
+      const sKey = getCandleSessionDateKey(c.time);
+      if (!pendingSessions.has(sKey)) continue;
+      let arr = candlesBySession.get(sKey);
+      if (!arr) {
+        arr = [];
+        candlesBySession.set(sKey, arr);
+      }
+      arr.push(c);
+    }
 
     decisions.forEach(dec => {
+      if (dec.outcome !== 'PENDING') return;
       const decSession = dec.sessionDate || getCandleSessionDateKey(dec.candleTime);
-      const subsequentBars = candles.filter(c =>
-        c.time > dec.candleTime && getCandleSessionDateKey(c.time) === decSession
-      );
+      const sessionBars = candlesBySession.get(decSession) || [];
 
-      if (dec.outcome === 'PENDING') {
-        const tradeType = (dec.tradeType || dec.type || 'BUY').toUpperCase();
-        const isBuy = tradeType === 'BUY';
-        const tp1 = Number(dec.tp1Price);
-        const sl = Number(dec.slPrice);
-        const entry = Number(dec.entryPrice ?? dec.closePrice);
+      const tradeType = (dec.tradeType || dec.type || 'BUY').toUpperCase();
+      const isBuy = tradeType === 'BUY';
+      const tp1 = Number(dec.tp1Price);
+      const sl = Number(dec.slPrice);
+      const entry = Number(dec.entryPrice ?? dec.closePrice);
 
-        for (const bar of subsequentBars) {
-          if (isBuy) {
-            if (!isNaN(tp1) && tp1 > 0 && bar.high >= tp1) {
-              dec.outcome = 'TP';
-              dec.points = Number((tp1 - entry).toFixed(1));
-              dec.outcomeTime = formatCandleTimeIST(bar.time);
-              dec.resolvedTimeIst = dec.outcomeTime;
-              dec.outcomePrice = tp1;
-              changed = true;
-              break;
-            } else if (!isNaN(sl) && sl > 0 && bar.low <= sl) {
-              dec.outcome = 'SL';
-              dec.points = Number((-Math.abs(entry - sl)).toFixed(1));
-              dec.outcomeTime = formatCandleTimeIST(bar.time);
-              dec.resolvedTimeIst = dec.outcomeTime;
-              dec.outcomePrice = sl;
-              changed = true;
-              break;
-            }
-          } else {
-            if (!isNaN(tp1) && tp1 > 0 && bar.low <= tp1) {
-              dec.outcome = 'TP';
-              dec.points = Number((entry - tp1).toFixed(1));
-              dec.outcomeTime = formatCandleTimeIST(bar.time);
-              dec.resolvedTimeIst = dec.outcomeTime;
-              dec.outcomePrice = tp1;
-              changed = true;
-              break;
-            } else if (!isNaN(sl) && sl > 0 && bar.high >= sl) {
-              dec.outcome = 'SL';
-              dec.points = Number((-Math.abs(sl - entry)).toFixed(1));
-              dec.outcomeTime = formatCandleTimeIST(bar.time);
-              dec.resolvedTimeIst = dec.outcomeTime;
-              dec.outcomePrice = sl;
-              changed = true;
-              break;
-            }
+      for (let i = 0; i < sessionBars.length; i++) {
+        const bar = sessionBars[i];
+        if (bar.time <= dec.candleTime) continue;
+        if (isBuy) {
+          if (!isNaN(tp1) && tp1 > 0 && bar.high >= tp1) {
+            dec.outcome = 'TP';
+            dec.points = Number((tp1 - entry).toFixed(1));
+            dec.outcomeTime = formatCandleTimeIST(bar.time);
+            dec.resolvedTimeIst = dec.outcomeTime;
+            dec.outcomePrice = tp1;
+            changed = true;
+            break;
+          } else if (!isNaN(sl) && sl > 0 && bar.low <= sl) {
+            dec.outcome = 'SL';
+            dec.points = Number((-Math.abs(entry - sl)).toFixed(1));
+            dec.outcomeTime = formatCandleTimeIST(bar.time);
+            dec.resolvedTimeIst = dec.outcomeTime;
+            dec.outcomePrice = sl;
+            changed = true;
+            break;
+          }
+        } else {
+          if (!isNaN(tp1) && tp1 > 0 && bar.low <= tp1) {
+            dec.outcome = 'TP';
+            dec.points = Number((entry - tp1).toFixed(1));
+            dec.outcomeTime = formatCandleTimeIST(bar.time);
+            dec.resolvedTimeIst = dec.outcomeTime;
+            dec.outcomePrice = tp1;
+            changed = true;
+            break;
+          } else if (!isNaN(sl) && sl > 0 && bar.high >= sl) {
+            dec.outcome = 'SL';
+            dec.points = Number((-Math.abs(sl - entry)).toFixed(1));
+            dec.outcomeTime = formatCandleTimeIST(bar.time);
+            dec.resolvedTimeIst = dec.outcomeTime;
+            dec.outcomePrice = sl;
+            changed = true;
+            break;
           }
         }
+      }
 
-        // Update floating live points if still PENDING
-        if (dec.outcome === 'PENDING' && latestCandle && getCandleSessionDateKey(latestCandle.time) === decSession) {
-          const rawDiff = isBuy ? (latestCandle.close - entry) : (entry - latestCandle.close);
-          const nextLive = Number(rawDiff.toFixed(1));
-          if (dec.livePoints !== nextLive) {
-            dec.livePoints = nextLive;
-            dec.floatingPoints = nextLive;
-            changed = true;
-          }
+      // Update floating live points if still PENDING
+      if (dec.outcome === 'PENDING' && latestCandle && latestSessionKey === decSession) {
+        const rawDiff = isBuy ? (latestCandle.close - entry) : (entry - latestCandle.close);
+        const nextLive = Number(rawDiff.toFixed(1));
+        if (dec.livePoints !== nextLive) {
+          dec.livePoints = nextLive;
+          dec.floatingPoints = nextLive;
+          changed = true;
         }
       }
     });
@@ -753,8 +839,10 @@ Return strict JSON:
       return [];
     }
 
-    // First, update any PENDING outcomes with the latest candles
-    evaluatePendingOutcomes(candles);
+    // First, update any PENDING outcomes with the latest candles (skipped during batch session scans)
+    if (!options.skipOutcomeEvaluation) {
+      evaluatePendingOutcomes(candles);
+    }
 
     const closedIdx = options.closedCandleIndex !== undefined ? options.closedCandleIndex : (candles.length - 2);
     if (closedIdx < 1 || closedIdx >= candles.length) return [];
@@ -763,13 +851,14 @@ Return strict JSON:
     const prevCandle = candles[closedIdx - 1];
     if (!closedCandle || !prevCandle) return [];
 
-    const candlesUpToClose = candles.slice(0, closedIdx + 1);
     const sessionKey = getCandleSessionDateKey(closedCandle.time);
     const cooldownMins = getCooldownMinutes();
     const cooldownSec = cooldownMins * 60;
 
     const cooldownMap = loadCooldownMap();
     const existingDecisions = loadDecisionsLog();
+    const existingIdSet = options.existingIdSet || new Set(existingDecisions.map(d => d.id));
+    let candlesUpToClose = null;
     const triggeredRecords = [];
 
     for (const item of activePriceLines) {
@@ -805,7 +894,7 @@ Return strict JSON:
       const uniqueEventId = `${levelCooldownKey}_${closedCandle.time}`;
 
       if (inFlightEvaluations.has(uniqueEventId)) continue;
-      if (existingDecisions.some(d => d.id === uniqueEventId)) continue;
+      if (existingIdSet.has(uniqueEventId)) continue;
 
       const lastCallTime = cooldownMap[levelCooldownKey] || null;
       let triggerType = null;
@@ -825,6 +914,9 @@ Return strict JSON:
       saveCooldownMap(cooldownMap);
 
       try {
+        if (!candlesUpToClose) {
+          candlesUpToClose = candles.slice(0, closedIdx + 1);
+        }
         const { tp1, sl, rrRatio } = parseTp1AndSl(closedCandle.close, lvlObj.tp, lvlObj.sl, tradeType);
         const anatomy = classify5mCandleAnatomy(closedCandle);
         const distanceFromLevel = Number((closedCandle.close - lvlPrice).toFixed(2));
@@ -900,11 +992,14 @@ Return strict JSON:
         const currentLog = loadDecisionsLog();
         if (!currentLog.some(d => d.id === record.id)) {
           currentLog.unshift(record);
+          existingIdSet.add(record.id);
           saveDecisionsLog(currentLog);
         }
 
-        // Resolve outcome immediately if subsequent candles already exist (e.g. during session scan/replay)
-        evaluatePendingOutcomes(candles);
+        // Resolve outcome immediately if subsequent candles already exist (skipped in batch mode, run once at end)
+        if (!options.skipOutcomeEvaluation) {
+          evaluatePendingOutcomes(candles);
+        }
 
         triggeredRecords.push(record);
 
@@ -999,8 +1094,17 @@ Return strict JSON:
       }
     }
 
+    const existingIdSet = new Set(loadDecisionsLog().map(d => d.id));
     const allNewRecords = [];
+    let lastYieldMs = Date.now();
+
     for (let s = 0; s < sessionIndices.length; s++) {
+      // Yield back to browser event loop periodically so UI input & painting never freeze
+      if (s > 0 && (s % 12 === 0 || (Date.now() - lastYieldMs) > 16)) {
+        await new Promise(resolve => setTimeout(resolve, 0));
+        lastYieldMs = Date.now();
+      }
+
       const cIdx = sessionIndices[s];
       const bar = sortedCandles[cIdx];
       const barCloseMs = (bar.time + 300) * 1000;
@@ -1024,15 +1128,19 @@ Return strict JSON:
       if (!activeLines || activeLines.length === 0) continue;
 
       const recs = await checkAndTriggerLevelCloseAi(sortedCandles, activeLines, chartInstance || null, {
-        closedCandleIndex: cIdx
+        closedCandleIndex: cIdx,
+        skipOutcomeEvaluation: true,
+        existingIdSet
       });
       if (recs && recs.length > 0) {
         allNewRecords.push(...recs);
       }
     }
 
-    evaluatePendingOutcomes(sortedCandles);
-    notifyListeners();
+    const outcomesChanged = evaluatePendingOutcomes(sortedCandles);
+    if (allNewRecords.length > 0 || outcomesChanged) {
+      notifyListeners();
+    }
     return allNewRecords;
   }
 
