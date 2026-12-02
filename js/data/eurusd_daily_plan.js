@@ -1,58 +1,58 @@
 window.eurusdDailyPlanData = [
 {
     "source": "AI",
-    "timestamp": "2026-11-12T07:30:17+05:30",
-    "timeDisplay": "07:30 AM, Nov 12",
-    "price": "1.10910",
+    "timestamp": "2026-12-02T09:37:25+05:30",
+    "timeDisplay": "09:37 AM, Dec 02",
+    "price": "1.08550",
     "bias": "bullish",
-    "behavior": "[THU 07:30] [E_B1]: Asian Low Liquidity Sweep & SFP Recovery Zone",
-    "tp": "1.10985 / 1.11015",
-    "sl": "1.10875",
+    "behavior": "[WED 09:37] [E_B1]: Asian Low / PDL Liquidity Sweep & SFP Recovery Zone",
+    "tp": "1.08613 / 1.08637",
+    "sl": "1.08505",
     "status": "na"
   },
   {
     "source": "AI",
-    "timestamp": "2026-11-12T07:30:17+05:30",
-    "timeDisplay": "07:30 AM, Nov 12",
-    "price": "1.11020",
+    "timestamp": "2026-12-02T09:37:25+05:30",
+    "timeDisplay": "09:37 AM, Dec 02",
+    "price": "1.08700",
     "bias": "bullish",
-    "behavior": "[THU 07:30] [E_B2]: London Supply Reclaim & Breakout Pivot",
-    "tp": "1.11115 / 1.11155",
-    "sl": "1.10975",
+    "behavior": "[WED 09:37] [E_B2]: Day High Reclaim & Breakout Pivot Above Swept ARH",
+    "tp": "1.08778 / 1.08873",
+    "sl": "1.08650",
     "status": "na"
   },
   {
     "source": "AI",
-    "timestamp": "2026-11-12T07:30:17+05:30",
-    "timeDisplay": "07:30 AM, Nov 12",
-    "price": "1.11010",
+    "timestamp": "2026-12-02T09:37:25+05:30",
+    "timeDisplay": "09:37 AM, Dec 02",
+    "price": "1.08625",
     "bias": "bearish",
-    "behavior": "[THU 07:30] [E_S1]: 15M Supply FVG & Breaker Block Rejection",
-    "tp": "1.10950 / 1.10905",
-    "sl": "1.11055",
+    "behavior": "[WED 09:37] [E_S1]: 15M Inverted Demand FVG & Breaker Block Rejection (ARH)",
+    "tp": "1.08570 / 1.08542",
+    "sl": "1.08665",
     "status": "na"
   },
   {
     "source": "AI",
-    "timestamp": "2026-11-12T07:30:17+05:30",
-    "timeDisplay": "07:30 AM, Nov 12",
-    "price": "1.10895",
+    "timestamp": "2026-12-02T09:37:25+05:30",
+    "timeDisplay": "09:37 AM, Dec 02",
+    "price": "1.08530",
     "bias": "bearish",
-    "behavior": "[THU 07:30] [E_S2]: Session Low Liquidation Breakdown Trigger",
-    "tp": "1.10840 / 1.10780",
-    "sl": "1.10940",
+    "behavior": "[WED 09:37] [E_S2]: PDL / Asian Low Liquidation Breakdown Trigger",
+    "tp": "1.08488 / 1.08440",
+    "sl": "1.08575",
     "status": "na"
   }
 ];
 
 window.eurusdDailyPlanSummary = [
 {
-    "id": "EURUSD_20261112_073020",
-    "timestamp": "2026-11-12T07:30:20+05:30",
-    "timeDisplay": "07:30 AM, Nov 12",
-    "spot": "1.10962",
-    "trigger": "Manual Ad-Hoc Run",
+    "id": "EURUSD_20261202_093727",
+    "timestamp": "2026-12-02T09:37:27+05:30",
+    "timeDisplay": "09:37 AM, Dec 02",
+    "spot": "1.08563",
+    "trigger": "Scheduled Intraday Update",
     "source": "EURUSD-AI",
-    "text": "# 💶 EUR/USD Tactical Update (07:29 AM IST - Nov 12, 2026 | Spot: 1.10962 | Trigger: Manual Ad-Hoc Run)\n\n> ⚠️ ASSUMPTIONS: Risk:Reward ratios assume execution on 5M/15M confirmation candles with institutional stop-loss buffers (4.0–5.5 pips) calibrated against the current 15M ATR of 3.9 pips. Macro targets assume standard ICT session expansion models during the Frankfurt/London transition.\n\n### 1. Global Macro & Forex Mechanics:\n- **DXY (US Dollar Index) Inverse Correlation**: The US Dollar Index trades firm at `102.864` (+0.001 delta). Sustained resilience in the Greenback above the 102.80 key pivot maintains persistent downward pressure across EUR/USD, restricting upward momentum to mechanical mean-reversion retests rather than clean trend breakouts.\n- **US 10-Year Treasury Yields vs Eurozone Dynamics**: US 10-Year Benchmark Yields are hovering at `4.998%`, testing the critical 5.00% psychological threshold. Widening transatlantic yield spreads heavily favor USD capital inflows over European sovereign debt, dampening Euro buying appetite ahead of European cash session open.\n- **Current Session Order Flow & Interbank Dynamics**: Currently navigating the late Asian / pre-Frankfurt transition window (07:29 AM IST / 01:59 AM UTC). Asian volatility remains compressed at just `6.1 pips`. This tight range creates prime conditions for a classic European open \"Judas Swing\"—an engineered liquidity raid designed to sweep Asian session stops before the real institutional London expansion order flow takes control.\n\n---\n\n### 2. SMC & Session Liquidity Confluence:\n- **Asian Session Range (ARH & ARL)**:\n  - **Asian Range High (ARH)**: `1.11012`\n  - **Asian Range Low (ARL)**: `1.10951`\n  - **Asian Range Midpoint**: `1.10982` (Range Width: `6.1` pips)\n  - **Current Position**: At `1.10962`, price trades within the lower half of the Asian range, hovering just 1.1 pips above ARL. No clean liquidity sweep has occurred yet.\n- **Liquidity Pools (BSL / SSL)**:\n  - **Buy-Side Liquidity (BSL)**: Clean resting buy-stops pooled above ARH (`1.11012`), 1H Supply FVG ceiling (`1.11074`), and Previous Day High (`1.11707`).\n  - **Sell-Side Liquidity (SSL)**: Dense sell-stops positioned below ARL (`1.10951`), Day Low (`1.10902`), and Previous Day Low (`1.10836`).\n- **Fair Value Gaps (FVG) & Order Blocks**:\n  - **15M Supply FVG**: `1.10926 - 1.10951` (2.5 pips) sitting immediately below current market price.\n  - **1H Supply FVG Clustered Overhead**: `1.11000 - 1.11074` (7.4 pips) aligning with the Asian Range High, and a major unfilled imbalance at `1.11049 - 1.11346` (29.7 pips).\n  - **Volume Profile Structure**: Point of Control (POC) resides at `1.10935`, flanked by Value Area Low (VAL) at `1.10932` and Value Area High (VAH) at `1.10987`.\n- **Equilibrium & Premium vs Discount**:\n  - Across the Previous Day's swing (`1.10836` to `1.11707`), the 50% Equilibrium sits at `1.11272`.\n  - At `1.10962`, EUR/USD sits in **Deep Institutional Discount** relative to the daily range, but remains trapped below the 15M EMA200 (`1.11479`), 1H EMA21 (`1.11154`), and 1H EMA50 (`1.11453`), indicating dominant sell-side momentum across higher timeframes.\n\n---\n\n### 3. Live Chop Zone / No-Trade Zone:\n- **Exact Chop Zone Bounds**: **`1.10950` — `1.11015`** (Width: `6.5` pips)\n- **Rationale**: This consolidation band spans between the Asian Session Low (`1.10951`) and Asian Session High (`1.11012`), heavily congested with the 15M EMA9 (`1.10978`), 15M EMA21 (`1.10971`), and the Volume Profile POC/VAH core. Directional edge inside this band is non-existent; retail orders are highly vulnerable to spread decay and false wicks ahead of Frankfurt/London volatility.\n\n---\n\n### 4. High Momentum / Explosive Zones:\n- **Breakout Long Above Session Supply**: Sustained 15M displacement above **`1.11020`** (clearing ARH `1.11012` and entering the 1H FVG) will trigger rapid short-covering toward Daily S1 (`1.11115`) and 1H EMA21 (`1.11154`).\n- **Liquidity Sweep Recovery Long Below Discount**: A raid taking out ARL (`1.10951`) and Day Low (`1.10902`) into the **`1.10880 - 1.10910`** demand pocket, confirmed by an instant 5M Swing Failure Pattern (SFP) close back above `1.10935`.\n- **Supply FVG Rejection Short**: Corrective rally into the **`1.11000 - 1.11030`** supply zone (1H FVG lower threshold + ARH) showing rejection wicks and 5M bearish Change of Character (CHoCH).\n- **Breakdown Short Below Session Floor**: Clean 15M impulse body close below **`1.10895`** (liquidating Day Low `1.10902` and POC base), opening rapid institutional continuation toward PDL (`1.10836`).\n\n---\n\n### 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[E_B1]** | Bullish (Sweep Recovery) | 1.10910 | 5M sweep of Day Low (1.10902) followed by SFP reversal candle closing back above POC (1.10935) | 1.10985 / 1.11015 | 1.10875 | 1:2.1 / 1:3.0 |\n| **[E_B2]** | Bullish (Breakout Long) | 1.11020 | 15M candle body close above Asian High (1.11012) with expanding volume reclaiming 1.11000 FVG | 1.11115 / 1.11155 | 1.10975 | 1:2.1 / 1:3.0 |\n| **[E_S1]** | Bearish (Supply Rejection) | 1.11010 | False breakout above ARH (1.11012) into 1H FVG followed by 5M bearish engulfing / CHoCH close below 1.10985 | 1.10950 / 1.10905 | 1.11055 | 1:1.8 / 1:2.8 |\n| **[E_S2]** | Bearish (Breakdown Short) | 1.10895 | 15M displacement candle closing below Day Low (1.10902) and 15M FVG floor, confirming structural continuation | 1.10840 / 1.10780 | 1.10940 | 1:1.9 / 1:3.1 |\n\n---\n\n### 6. Higher Timeframe (HTF) Swing Horizon & Outlook:\n- **Daily / 4-Hour Trend Alignment**: Decidedly **BEARISH**. Multi-timeframe trend structure remains dominated by institutional supply following the aggressive distribution from Previous Day High (`1.11707`). Key moving averages show stacked bearish alignment (1H EMA21 `1.11154` < 1H EMA50 `1.11453` < 1H EMA200 `1.11817`).\n- **Macro Liquidity Target**: Primary downside objective for swing momentum is the clean sell-side liquidity pool resting at Previous Day Low (`1.10836`), with secondary macro expansion targeting the institutional demand block at `1.10500`.\n- **Structural Invalidation Level (2–5 Day Horizon)**: Bearish swing thesis remains intact while price stays below the Daily Pivot / 50% Equilibrium corridor at **`1.11270 — 1.11410`**. A daily close above `1.11410` fully invalidates the bearish continuation structure."
+    "text": "# 💶 EUR/USD Tactical Update (09:36 AM IST - Dec 02, 2026 | Spot: 1.08563 | Trigger: Scheduled Intraday Update)\n\n> ⚠️ ASSUMPTIONS: All levels come from the telemetry file. The file has no weekly high/low, so the macro targets below are derived from S1 and ATR extension. The 10Y yield of 5.054% is taken as given, but it looks unusually high and should be verified. TP2 for E_S2 (1.08440) is an ATR-based estimate.\n\n### 1. Global Macro & Forex Mechanics\n- **DXY:** 104.754, flat (+0.005). The dollar is neutral for now, so it adds no directional push to EUR/USD. A DXY break above 104.80 would favour the E_S setups. A drop below 104.70 would favour the E_B setups.\n- **Yields:** The US 10Y is at 5.054%, which is a strong dollar-supportive backdrop against Eurozone yields. It is consistent with the bearish 1H/4H swing bias. This figure needs verification.\n- **Session order flow:**\n  - The Asian range is tight at 9.5 pips and the day range is 15.4 pips. Frankfurt/London is only just waking up.\n  - The day high of 1.08696 is above the Asian High (1.08637), so a **Judas-style upside sweep** of buy-side liquidity has already happened. Price has since returned inside the Asian range, which is a bearish tell.\n  - The day low of 1.08542 equals the Asian Low exactly, so the sell-side pool is **not yet swept**. Previous Day Low (1.08536) sits right beneath it, which makes it the likely London target.\n  - The London/NY overlap is the main risk for liquidity traps. Avoid trading in the first minutes of the London open.\n\n### 2. SMC & Session Liquidity Confluence\n- **Asian range:** ARH 1.08637, ARL 1.08542, midpoint (50% equilibrium) 1.08590. Spot at 1.08563 is in the **discount half**.\n- **ARH sweep status:** Swept (day high 1.08696) and rejected.\n- **ARL sweep status:** Untouched. The ARL and PDL cluster (1.08536–1.08542) is the main sell-side liquidity (SSL) pool.\n- **Buy-side liquidity (BSL):** 1.08637 (ARH) and 1.08696 (day high). Above that sit the PDH at 1.09266 and the 1H supply FVGs.\n- **FVGs:**\n  - The 15M Demand FVG (1.08613–1.08637) sits **above spot**. Price is trading below it, so it is likely inverted into supply and works as a resistance and breaker zone.\n  - Four stacked 1H Supply FVGs run from 1.08778 up to 1.09194. This is heavy overhead supply, with the nearest block at 1.08778–1.08873.\n- **Order blocks:** The breaker/OB area is 1.08613–1.08637.\n- **Volume profile:** POC 1.08574, VAH 1.08627, VAL 1.08570. Spot is sitting on the POC, which is fair value and balanced.\n- **EMAs:** The 15M EMA9 (1.08578) and EMA21 (1.08590) are above spot. The EMA200 (1.0893) and all 1H EMAs are far above spot, so the trend is bearish.\n\n### 3. Live Chop Zone / No-Trade Zone\n- **No-trade zone: 1.08542 – 1.08630.** This is about 8.8 pips with POC and VAL/VAH inside it, and the 15M ATR is only 2.4 pips.\n- Inside it, the EMA9 and EMA21 are tangled and the midpoint is 1.08590. Do not take entries here.\n- Only act on a **5M close outside** this zone, with confirmation.\n\n### 4. High Momentum / Explosive Zones\n- **Breakout long:** A 5M close above 1.08700 (above the day high and the swept ARH) opens a move toward the 1H supply at 1.08778–1.08873.\n- **Liquidity sweep recovery long:** A wick below 1.08536 (PDL/ARL), followed by a 5M close back above 1.08542, is a stop-run reversal with a snap back to the midpoint.\n- **Supply FVG rejection short:** Rejection in 1.08613–1.08637 (inverted FVG plus ARH) with a bearish close, targeting the ARL.\n- **Breakdown short:** A 5M close below 1.08536 with expanding momentum targets S1 at 1.08488, with little support below.\n\n### 5. 5-Min / 15-Min Action Plan & Triggers\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[E_B1]** | 🟢 Sweep Recovery Long | 1.08550 (after wick below 1.08536) | Wick sweeps PDL/ARL, then a 5M close back above 1.08542 with a bullish engulfing/SFP | 1.08613 / 1.08637 | 1.08505 | 1:1.4 / 1:2.0 |\n| **[E_B2]** | 🟢 Breakout Long | 1.08700 | 5M close above the day high 1.08696 with expanding volume, plus a retest hold of 1.08690 | 1.08778 / 1.08873 | 1.08650 | 1:1.6 / 1:3.5 |\n| **[E_S1]** | 🔴 Supply Rejection Short | 1.08625 | Wick into 1.08613–1.08637, then a bearish 5M close back below 1.08610 | 1.08570 / 1.08542 | 1.08665 | 1:1.4 / 1:2.1 |\n| **[E_S2]** | 🔴 Breakdown Short | 1.08530 | 5M close below 1.08536 (PDL/ARL), then a failed retest of 1.08540 from below | 1.08488 / 1.08440 | 1.08575 | 1:0.9 / 1:2.0 |\n\n> E_S2 has only about 1:0.9 R:R to TP1, so use TP1 mainly to trim and move the stop to breakeven.\n\n### 6. Higher Timeframe (HTF) Swing Horizon & Outlook\n- **Daily / 4H alignment:** Bearish on 1H/4H. Price is under every 1H EMA (21: 1.08708, 50: 1.08902, 200: 1.09382) and below the daily pivot (1.08877).\n- **Macro liquidity target:** The telemetry has no weekly high/low. The first swing targets are Daily S1 at 1.08488, then the sell-side liquidity below the PDL (1.08536). Once 1.08488 gives way, expect an extension toward 1.08400.\n- **Swing invalidation (2–5 day holders):** A 4H close above **1.09111**, which is the top of the second 1H supply FVG. That would mean the supply stack has been absorbed. A close above 1.09266 (PDH) would confirm a full bullish shift.\n- **Rally behaviour:** Treat rallies into the 1H supply stack (1.08778–1.09194) as sell-the-rip areas, not breakout buys, unless there is a daily close above 1.08902."
   }
 ];
