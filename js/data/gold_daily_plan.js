@@ -1,6 +1,50 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-02T14:01:29+05:30",
+    "timeDisplay": "02:01 PM, Dec 02",
+    "price": "3605.5",
+    "bias": "bullish",
+    "behavior": "[WED 14:01] [G_B1]: London Low ($3604.99) & Equal Lows ($3603.92) SSL Judas Sweep & 5M Reclaim",
+    "tp": "$3615.50 / $3625.50",
+    "sl": "$3598.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-02T14:01:29+05:30",
+    "timeDisplay": "02:01 PM, Dec 02",
+    "price": "3626.5",
+    "bias": "bullish",
+    "behavior": "[WED 14:01] [G_B2]: London High ($3625.91) 15M Body Acceptance Breakout toward Fib 1.414 & $3650 Magnet",
+    "tp": "$3636.50 / $3649.00",
+    "sl": "$3619.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-02T14:01:29+05:30",
+    "timeDisplay": "02:01 PM, Dec 02",
+    "price": "3629.0",
+    "bias": "bearish",
+    "behavior": "[WED 14:01] [G_S1]: Asian Fib 1.272 ($3630.41) & $3630.00 BSL Sweep with Bearish XAU/XAG SMT Divergence",
+    "tp": "$3620.50 / $3611.00",
+    "sl": "$3636.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-02T14:01:29+05:30",
+    "timeDisplay": "02:01 PM, Dec 02",
+    "price": "3603.5",
+    "bias": "bearish",
+    "behavior": "[WED 14:01] [G_S2]: 1H Consolidation Shelf & Equal Lows ($3603.92) 15M Breakdown toward Deep Discount OTE",
+    "tp": "$3590.80 / $3583.00",
+    "sl": "$3610.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-02T12:16:11+05:30",
     "timeDisplay": "12:16 PM, Dec 02",
     "price": "3590.2",
@@ -355,6 +399,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261202_140133",
+    "timestamp": "2026-12-02T14:01:33+05:30",
+    "timeDisplay": "02:01 PM, Dec 02",
+    "spot": "3625.34",
+    "trigger": "Level Exhaustion Breakout (GOLD Spot $3625.34 > Max Plan Target $3618.60 + Buffer $3.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (02:00 PM IST - Dec 02, 2026 | Spot: $3625.34 | Trigger: Level Exhaustion Breakout (GOLD Spot $3625.34 > Max Plan Target $3618.60 + Buffer $3.00))\n\n1. Global Macro & Forex Mechanics:\n* **DXY & US10Y Headwind:** DXY is trading at 104.73 in a bullish trend above its 9 and 21 EMAs while US10Y holds steady at 5.05%, creating a persistent macro headwind against sustained Gold upside.\n* **Bearish XAU/XAG SMT Divergence:** Gold printed a higher high above the Asian session range while Silver failed to break its prior high, confirming an active bearish SMT divergence and institutional bull-trap risk.\n* **London Killzone Playbook:** Asia closed as a tight compression coil with a 29.8% bullish body across a $45.74 range, shifting London execution toward a Judas sweep of Asian High toward Fib 1.272 ($3630.41) before mean-reversion back to equilibrium.\n\n2. SMC & Session Liquidity Confluence:\n* **Session Liquidity Clock:** Asian High ($3617.97) has been swept and accepted above to $3625.91, leaving Asian Low ($3572.23) as an untouched downside magnet while London High ($3625.91) and London Low ($3604.99) remain untouched for New York.\n* **4H CRT & PDH/PDL Context:** Previous Day Low ($3597.34) was swept and reclaimed for a bullish CRT while Previous Day High ($3687.23) stays untouched, keeping 4H structure rotational between the 9-EMA ($3616.73) and 21-EMA ($3623.99).\n* **Deep OTE vs. IDM Traps:** Shallow bullish pullback IDM sits at $3604.84–$3598.32 above the true Deep Discount OTE ($3582.55–$3587.02), while the London Deep OTE pullback zone aligns at $3609.47–$3611.16 near the Bullish Ignition OB ($3612.76).\n\n3. Live Chop Zone / No-Trade Zone:\n* **1H Consolidation & Micro-EQ Chop:** Avoid initiating blind mid-range trades between $3610.00 and $3620.00 around the 1H Micro-EQ ($3613.12) and 2H Swing-EQ ($3611.86), where 4H EMAs compress price action.\n* **Pre-Sweep Entry Prohibition:** With 15M ATR at $7.14 and stop-hunt wicks routinely overshooting by $5.71 to $10.00, do not enter before a completed sweep wick and 5M/15M reclaim close, and enforce a strict $6.00 to $7.50 stop corridor.\n\n4. High Momentum / Explosive Zones:\n* **Upside Fib 1.272 & $3630.00 Magnet:** A push above London High ($3625.91) targets the $3630.00 round number and Asian Fib 1.272 ($3630.41), where active bearish Silver SMT makes a sharp stop-hunt SFP reversal highly probable; sustained 15M acceptance opens Fib 1.414 ($3636.91).\n* **Downside SSL Pool ($3603.92–$3604.99):** Equal Lows at $3603.92 and London Low at $3604.99 form a concentrated sell-side liquidity pool; a Judas sweep below $3603.92 toward $3600.00 invites a spring reclaim, whereas a 15M body breakdown accelerates toward 4H EQ ($3595.25) and Deep OTE ($3582.55–$3587.02).\n\n5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[G_B1]** | 🟢 **High-Probability Long / Deep OTE Sweep** | **$3605.50** (Sweep $3603.92–$3604.99) | **★ A+ PRIMARY [London Low SSL Sweep]:** Enter on 5M close > $3605.50 after sweeping $3603.92 SSL with lower-wick absorption. | **TP1:** $3615.50 / **TP2:** $3625.50 | **$3598.50** | 1:2.86 |\n| **[G_B2]** | 🟢 **High-Momentum Breakout Long** | **$3626.50** Breakout | **⚠️ BACKUP [London High Acceptance]:** Enter only on 15M body close > $3626.50 with zero upper wick exhaustion and DXY weakness. | **TP1:** $3636.50 / **TP2:** $3649.00 | **$3619.50** | 1:3.21 |\n| **[G_S1]** | 🔴 **High-Probability Short / 4H CRT SFP** | **$3629.00** (Sweep $3630.00–$3630.41) | **★ A+ PRIMARY [Asian Fib 1.272 Bearish SMT SFP]:** Enter on 5M CHoCH < $3629.00 after sweeping $3630.41 BSL (Bearish SMT + DXY 104.73). | **TP1:** $3620.50 / **TP2:** $3611.00 | **$3636.00** | 1:2.57 |\n| **[G_S2]** | 🔴 **High-Momentum Breakdown Short** | **$3603.50** Breakdown | **⚠️ BACKUP [1H Shelf SSL Breakdown]:** Enter on decisive 15M body close < $3603.50 slicing through Equal Lows with expanding volume. | **TP1:** $3590.80 / **TP2:** $3583.00 | **$3610.50** | 1:2.93 |"
+  },
+  {
     "id": "GOLD_20261202_121614",
     "timestamp": "2026-12-02T12:16:14+05:30",
     "timeDisplay": "12:16 PM, Dec 02",
