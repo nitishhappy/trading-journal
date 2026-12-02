@@ -1,6 +1,50 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-02T19:16:05+05:30",
+    "timeDisplay": "07:16 PM, Dec 02",
+    "price": "3626.0",
+    "bias": "bullish",
+    "behavior": "[WED 19:16] [G_B1]: SSL $3625.21 spring sweep + Daily-EQ reclaim, 5M close above $3626.00 after wick absorption",
+    "tp": "$3637.50 / $3654.50",
+    "sl": "$3619.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-02T19:16:05+05:30",
+    "timeDisplay": "07:16 PM, Dec 02",
+    "price": "3685.5",
+    "bias": "bullish",
+    "behavior": "[WED 19:16] [G_B2]: 1H shelf high acceptance, 15M body close above $3685.50 with no upper wick",
+    "tp": "$3699.50 / $3709.50",
+    "sl": "$3679.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-02T19:16:05+05:30",
+    "timeDisplay": "07:16 PM, Dec 02",
+    "price": "3684.5",
+    "bias": "bearish",
+    "behavior": "[WED 19:16] [G_S1]: PDH $3688.42 BSL sweep + 5M CHoCH close below $3684.50 (bearish CRT, DXY headwind)",
+    "tp": "$3670.50 / $3662.80",
+    "sl": "$3691.20",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-02T19:16:05+05:30",
+    "timeDisplay": "07:16 PM, Dec 02",
+    "price": "3654.6",
+    "bias": "bearish",
+    "behavior": "[WED 19:16] [G_S2]: Ignition OB base / micro-EQ $3655.11 breakdown, 15M body close below $3654.60",
+    "tp": "$3640.50 / $3626.50",
+    "sl": "$3662.30",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-02T19:01:05+05:30",
     "timeDisplay": "07:01 PM, Dec 02",
     "price": "3626.0",
@@ -619,6 +663,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261202_191607",
+    "timestamp": "2026-12-02T19:16:07+05:30",
+    "timeDisplay": "07:16 PM, Dec 02",
+    "spot": "3679.69",
+    "trigger": "Level Exhaustion Breakout (GOLD Spot $3679.69 > Max Plan Target $3651.00 + Buffer $3.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (07:15 PM IST - Dec 02, 2026 | Spot: $3679.69 | Trigger: Level Exhaustion Breakout (GOLD Spot $3679.69 > Max Plan Target $3651.00 + Buffer $3.00))\n\n1. Global Macro & Forex Mechanics:\n* **DXY:** 104.775, a bullish trend above the 9/21 EMA. This is a macro headwind, so fade-risk is elevated on any breakout above $3685.\n* **US10Y:** 5.06% and stable. It gives no new yield catalyst, so the NY Killzone and US data drive the volatility.\n* **Gold vs Silver SMT:** 🟢 Bullish SMT divergence is active. Silver swept its low while Gold held a higher low, which is relative strength in Gold and supports spring-reclaim longs over breakdown chasing.\n* **Regime:** The Asian range of $45.74 with a 29.8% body is a tight compression coil. London swept AH and expanded, and NY is now at $3679.69, only about $5 under the $3685.00 shelf high.\n\n2. SMC & Session Liquidity Confluence:\n* **Asian High $3619.16:** Swept and accepted above. It is spent fuel, with Fib 1.272 at $3631.60 and 1.414 at $3638.10 already taken.\n* **Asian Low $3573.42:** Untouched. It is a resting sell-side magnet and the deep downside target.\n* **London High $3635.78:** Broken and expanded in NY, so it is spent.\n* **London Low $3606.18:** Untouched, and the primary NY sell-side magnet.\n* **PDH $3688.42:** Swept and rejected, a bearish CRT. This is the priority fade zone on any retest.\n* **PDL $3598.53:** Swept and reclaimed, a bullish CRT that supports the higher-timeframe floor.\n* **4H CRT:** Rotational. Price is far above the previous 4H range of $3606.18 to $3629.78 (EQ $3617.98), so it is stretched and premium.\n* **Bullish Ignition OB $3655.66 to $3662.28:** The micro-EQ at $3655.11 sits right under it. A break below the OB base flips to the downside.\n* **SSL $3625.21 (2 taps):** Equal lows coinciding with Daily EQ $3625.28. A Judas sweep and spring reclaim is the A+ long.\n* **IDM traps:** The shallow bullish trap is $3638.16 to $3625.28. The true deep OTE is $3594.09 to $3602.92. Do not place limits in the shallow zone.\n\n3. Live Chop Zone / No-Trade Zone:\n* **Strict chop anchor:** $3655.11 micro-EQ, with the chop band running $3655.11 to $3685.00 (the 1H shelf, 50% at $3655.11). Price at $3679.69 is upper-shelf premium.\n* **No-trade band:** $3680.00 to $3685.00. It sits between the $3680 magnet, the day high and the shelf high, so wick risk is high and there is no edge.\n* **No-trade band (lower):** $3638.16 to $3655.00. This is mid-nowhere with no session level, so avoid entries.\n* **Rule:** Do not enter before a sweep wick plus a 5M/15M reclaim close. Total risk must stay between $6.00 and $7.76 (0.65x to 1.0x of the $7.76 ATR).\n\n4. High Momentum / Explosive Zones:\n* **Upside ignition:** A 15M close above $3685.00 triggers a stop run toward the $3690 and $3700 magnets, where the PDH BSL cluster sits. A rejection back below $3685 is a bear-trap reversal instead.\n* **Downside ignition:** A 15M close below $3655.00 breaks the OB base and the micro-EQ, which opens a fast slide toward $3640 and Daily EQ $3625.\n* **Sweep zone below:** A Judas wick through $3625.21 SSL toward $3619 to $3621, followed by a reclaim, is the likely spring.\n* **Sweep zone above:** A wick through $3688.42 to $3691 on the PDH BSL followed by a CHoCH is the likely short trap.\n\n5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[G_B1]** | 🟢 **High-Probability Long / Deep OTE Sweep** | **$3626.00** (Sweep $3619.00-$3621.50) | **★ A+ PRIMARY [SSL Spring + Daily-EQ Reclaim]:** Enter on 5M close > $3626.00 after sweeping $3625.21 SSL with lower-wick absorption. | **TP1:** $3637.50 / **TP2:** $3654.50 | **$3619.50** | 1:4.4 |\n| **[G_B2]** | 🟢 **High-Momentum Breakout Long** | **$3685.50** Breakout | **⚠️ BACKUP [1H Shelf High Acceptance]:** Enter only on a full 15M body close > $3685.50 with zero upper wick exhaustion and DXY weakness. | **TP1:** $3699.50 / **TP2:** $3709.50 | **$3679.00** | 1:3.7 |\n| **[G_S1]** | 🔴 **High-Probability Short / 4H CRT SFP** | **$3684.50** (Sweep $3688.42-$3690.00) | **★ A+ PRIMARY [PDH Sweep + Premium BSL Rejection]:** Enter on 5M CHoCH close < $3684.50 after sweeping $3688.42 BSL (DXY Headwind). | **TP1:** $3670.50 / **TP2:** $3662.80 | **$3691.20** | 1:3.2 |\n| **[G_S2]** | 🔴 **High-Momentum Breakdown Short** | **$3654.60** Breakdown | **⚠️ BACKUP [Ignition OB / Micro-EQ Breakdown]:** Enter on a decisive 15M body close < $3654.60 slicing through $3655.11 with expanding volume. | **TP1:** $3640.50 / **TP2:** $3626.50 | **$3662.30** | 1:3.7 |\n\n* **Stop distances:** G_B1 $6.50, G_B2 $6.50, G_S1 $6.70, G_S2 $7.70. All are inside the $6.00 to $7.76 corridor.\n* **TP1 round-number front-runs:** TP1 for G_B1 sits just under the $3638.16 IDM edge. G_B2 TP1 sits $0.50 under the $3700 magnet. G_S1 TP1 sits $0.50 above $3670. G_S2 TP1 sits $0.50 above $3640. G_S1 TP2 sits $0.50 above the OB top, and G_S2 TP2 sits above Daily EQ.\n* **Management:** At TP1 book 60% and move SL to breakeven. The 40% runner goes to TP2.\n* **Priority:** Prefer the A+ PRIMARY fades (G_S1 on a PDH retest, G_B1 on an SSL spring) over the breakouts. Do not chase, because the DXY headwind and bearish PDH CRT argue against breakout continuation."
+  },
+  {
     "id": "GOLD_20261202_190108",
     "timestamp": "2026-12-02T19:01:08+05:30",
     "timeDisplay": "07:01 PM, Dec 02",
