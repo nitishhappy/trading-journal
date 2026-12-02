@@ -80,6 +80,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261202_190036",
+    "timestamp": "2026-12-02T19:00:36+05:30",
+    "timeDisplay": "07:00 PM, Dec 02",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**The S&P 500 Tactical Update was not generated, because the live spot feed returned zeros.**\n\n**What failed:** The data injection step produced no spot, day range, PDH/PDL or equilibrium values. The likely cause is that the S&P 500 feed (TradingView webhook / Firestore `/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`) returned nothing. It may also be that the 07:00 PM IST run happens before the US open, at 09:30 AM ET, so there are no candles yet.\n\n**Why I'm stopping:** A Section 5 table and a Key Trading Levels Summary need real prices for triggers, TP and SL. Any numbers I wrote would be fabricated. A `json:app-data` block with fake levels would also sync into the PWA.\n\n**Options:**\n1. **Re-run once the feed is live.** I can check the three feeds in the hierarchy myself and report which ones fail.\n2. **Give me real values.** Send the actual spot, PDH/PDL, day high/low and equilibrium, and I'll generate the full update.\n3. **Generate a no-data stub.** It would have the five section headers, a \"DATA UNAVAILABLE\" status and an empty `levels` array. It would carry no levels or setups.\n\nWhich option do you want? For option 1, I'll start by probing the feeds."
+  },
+  {
     "id": "SP500_20261202_180053",
     "timestamp": "2026-12-02T18:00:53+05:30",
     "timeDisplay": "06:00 PM, Dec 02",
