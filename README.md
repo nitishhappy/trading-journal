@@ -2940,3 +2940,13 @@ Re-architected the Levels visual chart to be fully interactive and implemented a
   - Deferred `maybeAutoScanNifty5mDecisions()` until the user is authenticated (`auth-changed` listener), preventing premature background scans on the login screen.
   - Added `js/services/niftyAiDecisions.js` to `NETWORK_FIRST_FILES` in `sw.js` and bumped the cache-busting query string in `index.html` (`?v=20261201`) so clients receive the fix immediately.
 - **Files Modified**: `js/services/niftyAiDecisions.js`, `js/services/ai.js`, `js/ui/levels.js`, `sw.js`, `index.html`, `README.md`, `version`.
+
+
+### v2.4.09 — 02 Dec 2026 — Multi-Asset Briefing Backfill & AI Model Cutover (`claude-sonnet-5-5-medium`)
+
+- **AI Model Cutover (`Utilities/central_config.json`)**:
+  - Updated `agy_default_model` to `claude-sonnet-5-5-medium` with automatic failover chain `["gemini-4-hydrogen-medium", "gemini-4-neon-medium", "gemini-4-carbon-medium"]` based on the 8-run zero-lookahead NIFTY benchmark (`41.1s` avg latency, `+259.0 pts` PRIMARY net points, `64.3%` WR).
+- **Multi-Asset Levels & Historical Backfill (`js/data/*`)**:
+  - Backfilled all `13` NIFTY runs from `2026-12-01` (`09:16–15:53 IST`) using `claude-sonnet-5-5-medium` into `nifty_historical_briefings.js` while keeping live `2026-12-02` NIFTY levels active at the top of `nifty_daily_plan.js`.
+  - Synced fresh `2026-12-02` briefings and levels for **SENSEX** (`sensex_daily_plan.js`), **EUR/USD** (`eurusd_daily_plan.js`), alongside live **GOLD**, **BTC**, and **S&P 500** plans.
+- **Files Modified**: `js/data/nifty_daily_plan.js`, `js/data/nifty_historical_briefings.js`, `js/data/nifty_candles.js`, `js/data/sensex_daily_plan.js`, `js/data/sensex_candles.js`, `js/data/eurusd_daily_plan.js`, `js/data/prediction_accuracy_data.js`, `sw.js`, `README.md`, `version`.
