@@ -80,6 +80,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261202_200039",
+    "timestamp": "2026-12-02T20:00:39+05:30",
+    "timeDisplay": "08:00 PM, Dec 02",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**The live context you sent is empty.** Spot, Day High/Low, PDH/PDL, 48H Equilibrium, Swing Range and both futures are all `0` or `N/A`. Only VIX 15, DXY 104 and 10Y 4.3% have values, and they look like defaults. The `â€“` and `ðŸ‡ºðŸ‡¸` characters in your prompt also show an encoding problem in the template.\n\nA Tactical Update needs real price levels for every trigger, TP, SL and Key Level row. With a spot price of 0, any level I wrote would be fabricated. That breaks your Strict Data Integrity rule, and the app would sync it into the PWA.\n\n**Likely cause:** the prompt builder for the S&P 500 run got no data from the feed. That would be the `/api/sp500Ohlc` TradingView/Firestore feed, or its fallbacks `/api/marketCandles?symbol=SP500` and Yahoo `^GSPC`. I haven't checked this yet.\n\n**Options:**\n1. **Fetch live data myself.** I query the canonical feeds in order (`/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`), compute the levels, and generate the full update. If every feed fails, I report that and stop. Note that Dec 02, 2026 is a Wednesday, so the data should be live.\n2. **You paste the real values** (spot, day high/low, PDH/PDL and so on). I then generate the update from those.\n3. **Debug the prompt builder first.** I investigate why the context came through as zeros and propose a fix. I won't change any code until you approve.\n\nWhich one do you want? I recommend option 1."
+  },
+  {
     "id": "SP500_20261202_190036",
     "timestamp": "2026-12-02T19:00:36+05:30",
     "timeDisplay": "07:00 PM, Dec 02",
