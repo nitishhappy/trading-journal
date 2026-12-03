@@ -1,6 +1,50 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-03T13:01:06+05:30",
+    "timeDisplay": "01:01 PM, Dec 03",
+    "price": "3654.5",
+    "bias": "bullish",
+    "behavior": "[THU 13:01] [G_B1]: Deep Discount OTE ($3649.04-$3653.31) + Bullish SMT Spring reclaim > $3654.50 after $3656.01 SSL sweep",
+    "tp": "$3668.50 / $3681.50",
+    "sl": "$3646.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T13:01:06+05:30",
+    "timeDisplay": "01:01 PM, Dec 03",
+    "price": "3683.0",
+    "bias": "bullish",
+    "behavior": "[THU 13:01] [G_B2]: 15M body breakout acceptance > $3683.00 clearing $3682.00 Equal Highs BSL toward PDH and Asian Fib 1.272",
+    "tp": "$3693.50 / $3703.50",
+    "sl": "$3675.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T13:01:06+05:30",
+    "timeDisplay": "01:01 PM, Dec 03",
+    "price": "3678.5",
+    "bias": "bearish",
+    "behavior": "[THU 13:01] [G_S1]: 4H CRT Turtle Soup + Deep Premium OTE ($3674.89-$3679.16) 5M CHoCH < $3678.50 after $3682.00 BSL sweep",
+    "tp": "$3662.50 / $3650.50",
+    "sl": "$3686.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T13:01:06+05:30",
+    "timeDisplay": "01:01 PM, Dec 03",
+    "price": "3655.5",
+    "bias": "bearish",
+    "behavior": "[THU 13:01] [G_S2]: 15M body breakdown < $3655.50 slicing through $3656.01 Equal Lows SSL toward 4H Low and 2H Swing Low",
+    "tp": "$3645.50 / $3636.50",
+    "sl": "$3663.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-03T12:46:03+05:30",
     "timeDisplay": "12:46 PM, Dec 03",
     "price": "3652.0",
@@ -927,6 +971,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261203_130109",
+    "timestamp": "2026-12-03T13:01:09+05:30",
+    "timeDisplay": "01:01 PM, Dec 03",
+    "spot": "3666.20",
+    "trigger": "Structural Invalidation (-19.0 pts incremental shift from previous trigger 3685.15",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (01:00 PM IST - Dec 03, 2026 | Spot: $3666.20 | Trigger: Structural Invalidation (-19.0 pts incremental shift from previous trigger 3685.15))\n\n1. Global Macro & Forex Mechanics:\n* **US Dollar Index (DXY):** Trading at 104.993 in a consolidating and neutral posture, providing no immediate directional headwind or tailwind for Gold during early London Killzone hours.\n* **US 10-Year Treasury Yield (US10Y):** Holding steady at 5.08%, keeping macro rate pressure stable while intraday Gold flows defer to session liquidity sweeps.\n* **Gold vs. Silver (XAU/XAG) SMT Divergence:** Bullish SMT Divergence is active as Gold swept its prior low while Silver held a higher low, signaling an institutional Judas spring and high-probability reversal long bias on discount dips.\n* **Active Session Playbook:** London Killzone (12:30–17:30 IST) follows an Asian Strong Bullish Trend Engine (78.1% body, $50.94 range), where London breaks with Asia 81.8% of the time unless Asian High SFP rejection forces a mid-range equilibrium reset first.\n\n2. SMC & Session Liquidity Confluence:\n* **3-Session Liquidity Clock:** Asian High ($3689.84) was swept to $3690.92 and rejected back below (active Bearish Turtle Soup SFP), while Asian Low ($3638.90), London Low ($3664.93), and PDH ($3693.92) remain untouched liquidity magnets.\n* **4H Candle Range Theory (CRT) & HTF Bias:** HTF EMA alignment stays bullish (Spot > 4H 9-EMA $3645.69 >= 21-EMA $3622.24), but a Bearish 4H CRT Turtle Soup is active after sweeping Prev 4H High ($3679.00) to $3690.92 and rejecting back inside toward 4H Midpoint EQ ($3661.97) and 4H Low ($3644.95).\n* **Inducement (IDM) vs. Deep OTE Zones:** Shallow bullish IDM ($3670.31–$3664.10) is a retail sweep trap above True Deep Discount OTE ($3649.04–$3653.31) and Bullish Ignition OB ($3648.55); shallow bearish IDM ($3657.89–$3664.10) sits below True Deep Premium OTE ($3674.89–$3679.16).\n* **Institutional Round-Number Magnets:** Key $10/$50 liquidity magnets sit below at $3660.00 and $3650.00 (Major $50 Magnet), and above at $3670.00 and $3680.00.\n\n3. Live Chop Zone / No-Trade Zone:\n* **1H Consolidation Shelf & Micro-EQ Anchor:** Price is rotating inside the $3656.01–$3682.00 1H shelf centered on the $3669.01 50% Micro-EQ strict chop anchor and $3664.10 Macro 50% Daily Equilibrium.\n* **Post-Sweep Stop Corridor Discipline:** Live 15M ATR is $10.07 with typical stop-hunt overshoots of +$8.06 to +$14.10; never enter mid-range between $3660.00 and $3674.00 before a completed sweep wick and 5M/15M reclaim close, and cap all stops strictly within $6.55–$9.50 (0.65x–1.0x ATR).\n\n4. High Momentum / Explosive Zones:\n* **Upside Expansion Trigger ($3682.00 Equal Highs BSL):** A full 15M body acceptance above $3682.00 BSL clears the London High ($3690.92) and PDH ($3693.92) magnets toward Asian Fib 1.272 ($3703.70) and 1.414 ($3710.93).\n* **Downside Expansion Trigger ($3656.01 Equal Lows SSL):** A decisive 15M body breakdown below $3656.01 SSL triggers rapid liquidation toward Prev 4H Low ($3644.95), Asian Low ($3638.90), and 2H Swing Low ($3636.03), with Downside Fib 1.272 resting at $3625.04.\n\n5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[G_B1]** | 🟢 **High-Probability Long / Deep OTE Sweep** | **$3654.50** (Sweep $3649.04–$3653.31) | **★ A+ PRIMARY [Deep Discount OTE + Bullish SMT Spring]:** Enter on 5M close > $3654.50 after sweeping $3656.01 SSL into $3650.00/$3649.04 OTE with lower-wick absorption. | **TP1:** $3668.50 / **TP2:** $3681.50 | **$3646.50** | 1:3.38 |\n| **[G_B2]** | 🟢 **High-Momentum Breakout Long** | **$3683.00** Breakout | **⚠️ BACKUP [1H BSL & London Expansion Acceptance]:** Enter only on a full 15M body close > $3683.00 above $3682.00 Equal Highs with zero upper-wick exhaustion and DXY softness. | **TP1:** $3693.50 / **TP2:** $3703.50 | **$3675.00** | 1:2.56 |\n| **[G_S1]** | 🔴 **High-Probability Short / 4H CRT SFP** | **$3678.50** (Sweep $3679.00–$3682.00) | **★ A+ PRIMARY [4H CRT Turtle Soup + Deep Premium OTE]:** Enter on 5M CHoCH close < $3678.50 after sweeping $3680.00/$3682.00 BSL into Deep Premium OTE ($3674.89–$3679.16). | **TP1:** $3662.50 / **TP2:** $3650.50 | **$3686.50** | 1:3.50 |\n| **[G_S2]** | 🔴 **High-Momentum Breakdown Short** | **$3655.50** Breakdown | **⚠️ BACKUP [1H Equal Lows SSL Breakdown]:** Enter on a decisive 15M body close < $3655.50 slicing through $3656.01 SSL with expanding bearish volume. | **TP1:** $3645.50 / **TP2:** $3636.50 | **$3663.50** | 1:2.38 |"
+  },
+  {
     "id": "GOLD_20261203_124606",
     "timestamp": "2026-12-03T12:46:06+05:30",
     "timeDisplay": "12:46 PM, Dec 03",
