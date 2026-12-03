@@ -11173,4 +11173,6 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-03T10:31
+    "updated_at": "2026-12-03T10:31:19.407625"
+  }
+];
