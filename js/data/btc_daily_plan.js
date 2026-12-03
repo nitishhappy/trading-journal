@@ -1,11 +1,11 @@
 window.btcDailyPlanData = [
-  {
+{
     "source": "AI",
     "timestamp": "2026-12-03T13:31:53+05:30",
     "timeDisplay": "01:31 PM, Dec 03",
     "price": "56032.19",
     "bias": "bullish",
-    "behavior": "[THU 13:31] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $56,032.19 (SSL/24H VAL Shelf) followed by an immediate 5M candle body close back ABOVE $56,032.19 with positive Spot/Perp CVD absorption.",
+    "behavior": "[THU 13:31] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $56,032.19 (SSL/24H VAL Shelf) followed by an immediate 5M candle body close back ABOVE $56,032.19 with positive Spot/Perp CVD absorption.",
     "tp": "56,592.19 / 56,928.19",
     "sl": "55,752.19",
     "status": "na"
@@ -16,7 +16,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:31 PM, Dec 03",
     "price": "56847.61",
     "bias": "bullish",
-    "behavior": "[THU 13:31] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $56,847.61 (Session/VAH Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[THU 13:31] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $56,847.61 (Session/VAH Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "57,447.61 / 57,807.61",
     "sl": "56,547.61",
     "status": "na"
@@ -27,7 +27,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:31 PM, Dec 03",
     "price": "56699.99",
     "bias": "bearish",
-    "behavior": "[THU 13:31] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $56,699.99 (15M Bearish FVG / Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $56,699.99 with negative Spot/Perp CVD delta.",
+    "behavior": "[THU 13:31] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $56,699.99 (15M Bearish FVG / Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $56,699.99 with negative Spot/Perp CVD delta.",
     "tp": "56,139.99 / 55,803.99",
     "sl": "56,979.99",
     "status": "na"
@@ -38,7 +38,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:31 PM, Dec 03",
     "price": "55866.0",
     "bias": "bearish",
-    "behavior": "[THU 13:31] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $55,866.00 (Asian Low / SSL Structural Floor) with expanding Volume / Open Interest confirming a long-liquidation cascade.",
+    "behavior": "[THU 13:31] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $55,866.00 (Asian Low / SSL Structural Floor) with expanding Volume / Open Interest confirming a long-liquidation cascade.",
     "tp": "55,266.00 / 54,906.00",
     "sl": "56,166.00",
     "status": "na"
@@ -49,7 +49,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:01 PM, Dec 03",
     "price": "56160.61",
     "bias": "bullish",
-    "behavior": "[THU 13:01] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $56,160.61 (24H VAL / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $56,160.61 with positive Spot CVD absorption.",
+    "behavior": "[THU 13:01] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $56,160.61 (24H VAL / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $56,160.61 with positive Spot CVD absorption.",
     "tp": "56,720.61 / 57,056.61",
     "sl": "55,880.61",
     "status": "na"
@@ -60,7 +60,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:01 PM, Dec 03",
     "price": "56958.45",
     "bias": "bullish",
-    "behavior": "[THU 13:01] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $56,958.45 (BSL / 15M EMA9 Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[THU 13:01] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $56,958.45 (BSL / 15M EMA9 Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "57,558.45 / 57,918.45",
     "sl": "56,658.45",
     "status": "na"
@@ -71,7 +71,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:01 PM, Dec 03",
     "price": "56312.92",
     "bias": "bearish",
-    "behavior": "[THU 13:01] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $56,312.92 (15M Bearish FVG / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $56,312.92 with negative Taker Delta.",
+    "behavior": "[THU 13:01] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $56,312.92 (15M Bearish FVG / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $56,312.92 with negative Taker Delta.",
     "tp": "55,752.92 / 55,416.92",
     "sl": "56,592.92",
     "status": "na"
@@ -82,7 +82,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:01 PM, Dec 03",
     "price": "56000.0",
     "bias": "bearish",
-    "behavior": "[THU 13:01] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $56,000.00 (Asian Low / SSL Structural Floor) with expanding volume and OI confirming a long-liquidation cascade.",
+    "behavior": "[THU 13:01] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $56,000.00 (Asian Low / SSL Structural Floor) with expanding volume and OI confirming a long-liquidation cascade.",
     "tp": "55,400.00 / 55,040.00",
     "sl": "56,300.00",
     "status": "na"
@@ -93,7 +93,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "12:01 PM, Dec 03",
     "price": "56703.26",
     "bias": "bullish",
-    "behavior": "[THU 12:01] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $56,703.26 (24H VAL / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $56,703.26 with positive Spot CVD absorption.",
+    "behavior": "[THU 12:01] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $56,703.26 (24H VAL / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $56,703.26 with positive Spot CVD absorption.",
     "tp": "57,263.26 / 57,599.26",
     "sl": "56,423.26",
     "status": "na"
@@ -104,7 +104,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "12:01 PM, Dec 03",
     "price": "57931.43",
     "bias": "bullish",
-    "behavior": "[THU 12:01] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $57,931.43 (Session/VWAP Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[THU 12:01] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $57,931.43 (Session/VWAP Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "58,531.43 / 58,891.43",
     "sl": "57,631.43",
     "status": "na"
@@ -115,7 +115,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "12:01 PM, Dec 03",
     "price": "57500.33",
     "bias": "bearish",
-    "behavior": "[THU 12:01] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $57,500.33 (1H Bearish FVG / Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $57,500.33 with negative Spot/Perp Taker Delta.",
+    "behavior": "[THU 12:01] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $57,500.33 (1H Bearish FVG / Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $57,500.33 with negative Spot/Perp Taker Delta.",
     "tp": "56,940.33 / 56,604.33",
     "sl": "57,780.33",
     "status": "na"
@@ -126,7 +126,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "12:01 PM, Dec 03",
     "price": "56073.0",
     "bias": "bearish",
-    "behavior": "[THU 12:01] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $56,073.00 (Asian/24H Low SSL Structural Floor) with expanding volume/OI confirming a long-liquidation cascade.",
+    "behavior": "[THU 12:01] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $56,073.00 (Asian/24H Low SSL Structural Floor) with expanding volume/OI confirming a long-liquidation cascade.",
     "tp": "55,473.00 / 55,113.00",
     "sl": "56,373.00",
     "status": "na"
@@ -137,7 +137,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:46 AM, Dec 03",
     "price": "56301.01",
     "bias": "bullish",
-    "behavior": "[THU 11:46] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $56,301.01 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $56,301.01 with positive Spot CVD absorption.",
+    "behavior": "[THU 11:46] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $56,301.01 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $56,301.01 with positive Spot CVD absorption.",
     "tp": "56,861.01 / 57,197.01",
     "sl": "56,021.01",
     "status": "na"
@@ -148,7 +148,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:46 AM, Dec 03",
     "price": "56842.64",
     "bias": "bullish",
-    "behavior": "[THU 11:46] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $56,842.64 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[THU 11:46] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $56,842.64 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "57,442.64 / 57,802.64",
     "sl": "56,542.64",
     "status": "na"
@@ -159,7 +159,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:46 AM, Dec 03",
     "price": "56475.08",
     "bias": "bearish",
-    "behavior": "[THU 11:46] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $56,475.08 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $56,475.08 with negative Taker Delta.",
+    "behavior": "[THU 11:46] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $56,475.08 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $56,475.08 with negative Taker Delta.",
     "tp": "55,915.08 / 55,579.08",
     "sl": "56,755.08",
     "status": "na"
@@ -170,7 +170,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:46 AM, Dec 03",
     "price": "55969.04",
     "bias": "bearish",
-    "behavior": "[THU 11:46] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $55,969.04 (SSL Structural Floor) confirming a long-liquidation cascade.",
+    "behavior": "[THU 11:46] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $55,969.04 (SSL Structural Floor) confirming a long-liquidation cascade.",
     "tp": "55,369.04 / 55,009.04",
     "sl": "56,269.04",
     "status": "na"
@@ -181,7 +181,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:16 AM, Dec 03",
     "price": "57323.52",
     "bias": "bullish",
-    "behavior": "[THU 11:16] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $57,323.52 (Asian Low / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $57,323.52 with positive Spot CVD absorption",
+    "behavior": "[THU 11:16] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $57,323.52 (Asian Low / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $57,323.52 with positive Spot CVD absorption",
     "tp": "57,883.52 / 58,219.52",
     "sl": "57,043.52",
     "status": "na"
@@ -192,7 +192,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:16 AM, Dec 03",
     "price": "57746.77",
     "bias": "bullish",
-    "behavior": "[THU 11:16] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $57,746.77 (BSL/Session Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
+    "behavior": "[THU 11:16] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $57,746.77 (BSL/Session Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
     "tp": "58,346.77 / 58,706.77",
     "sl": "57,446.77",
     "status": "na"
@@ -203,7 +203,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:16 AM, Dec 03",
     "price": "57895.8",
     "bias": "bearish",
-    "behavior": "[THU 11:16] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $57,895.80 (15M Bearish FVG Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $57,895.80 with negative Taker Delta",
+    "behavior": "[THU 11:16] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $57,895.80 (15M Bearish FVG Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $57,895.80 with negative Taker Delta",
     "tp": "57,335.80 / 56,999.80",
     "sl": "58,175.80",
     "status": "na"
@@ -214,7 +214,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:16 AM, Dec 03",
     "price": "57067.19",
     "bias": "bearish",
-    "behavior": "[THU 11:16] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $57,067.19 (SSL Structural Floor) confirming a long-liquidation cascade toward 50x Long Liq $56,291.70",
+    "behavior": "[THU 11:16] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $57,067.19 (SSL Structural Floor) confirming a long-liquidation cascade toward 50x Long Liq $56,291.70",
     "tp": "56,467.19 / 56,107.19",
     "sl": "57,367.19",
     "status": "na"
@@ -225,7 +225,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:01 AM, Dec 03",
     "price": "57413.89",
     "bias": "bullish",
-    "behavior": "[THU 11:01] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $57,413.89 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $57,413.89 with positive Spot CVD absorption.",
+    "behavior": "[THU 11:01] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $57,413.89 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $57,413.89 with positive Spot CVD absorption.",
     "tp": "57,973.89 / 58,309.89",
     "sl": "57,133.89",
     "status": "na"
@@ -236,7 +236,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:01 AM, Dec 03",
     "price": "57805.39",
     "bias": "bullish",
-    "behavior": "[THU 11:01] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $57,805.39 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[THU 11:01] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $57,805.39 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "58,405.39 / 58,765.39",
     "sl": "57,505.39",
     "status": "na"
@@ -247,7 +247,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:01 AM, Dec 03",
     "price": "57552.0",
     "bias": "bearish",
-    "behavior": "[THU 11:01] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $57,552.00 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $57,552.00 with negative Taker Delta.",
+    "behavior": "[THU 11:01] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $57,552.00 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $57,552.00 with negative Taker Delta.",
     "tp": "56,992.00 / 56,656.00",
     "sl": "57,832.00",
     "status": "na"
@@ -258,7 +258,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "11:01 AM, Dec 03",
     "price": "57181.12",
     "bias": "bearish",
-    "behavior": "[THU 11:01] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $57,181.12 (SSL Structural Floor) confirming a long-liquidation cascade.",
+    "behavior": "[THU 11:01] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $57,181.12 (SSL Structural Floor) confirming a long-liquidation cascade.",
     "tp": "56,581.12 / 56,221.12",
     "sl": "57,481.12",
     "status": "na"
@@ -269,7 +269,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "10:31 AM, Dec 03",
     "price": "58497.08",
     "bias": "bullish",
-    "behavior": "[THU 10:31] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $58,497.08 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $58,497.08 with positive Spot CVD absorption.",
+    "behavior": "[THU 10:31] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $58,497.08 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $58,497.08 with positive Spot CVD absorption.",
     "tp": "58,896.66 / 59,136.41",
     "sl": "58,297.29",
     "status": "na"
@@ -280,7 +280,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "10:31 AM, Dec 03",
     "price": "58880.01",
     "bias": "bullish",
-    "behavior": "[THU 10:31] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $58,880.01 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[THU 10:31] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $58,880.01 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "59,296.23 / 59,545.96",
     "sl": "58,671.90",
     "status": "na"
@@ -291,7 +291,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "10:31 AM, Dec 03",
     "price": "58979.9",
     "bias": "bearish",
-    "behavior": "[THU 10:31] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $58,979.90 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $58,979.90 with negative Taker Delta.",
+    "behavior": "[THU 10:31] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $58,979.90 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $58,979.90 with negative Taker Delta.",
     "tp": "58,580.32 / 58,340.57",
     "sl": "59,179.69",
     "status": "na"
@@ -302,7 +302,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "10:31 AM, Dec 03",
     "price": "58347.24",
     "bias": "bearish",
-    "behavior": "[THU 10:31] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $58,347.24 (SSL Structural Floor) with expanding volume/OI confirming a long-liquidation cascade.",
+    "behavior": "[THU 10:31] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $58,347.24 (SSL Structural Floor) with expanding volume/OI confirming a long-liquidation cascade.",
     "tp": "57,931.02 / 57,681.29",
     "sl": "58,555.35",
     "status": "na"
@@ -313,7 +313,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:01 AM, Dec 03",
     "price": "58975.76",
     "bias": "bullish",
-    "behavior": "[THU 08:01] [B1]: ★ A+ PRIMARY — 5M Liquidity Sweep below $58,975.76 (24H VAL / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $58,975.76 with positive Spot CVD absorption",
+    "behavior": "[THU 08:01] [B1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep below $58,975.76 (24H VAL / SSL Demand Shelf) followed by an immediate 5M candle body close back ABOVE $58,975.76 with positive Spot CVD absorption",
     "tp": "59,381.02 / 59,624.18",
     "sl": "58,773.13",
     "status": "na"
@@ -324,7 +324,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:01 AM, Dec 03",
     "price": "59547.0",
     "bias": "bullish",
-    "behavior": "[THU 08:01] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $59,547.00 (24H VAH / BSL Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
+    "behavior": "[THU 08:01] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $59,547.00 (24H VAH / BSL Ceiling) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
     "tp": "59,969.16 / 60,222.46",
     "sl": "59,335.92",
     "status": "na"
@@ -335,7 +335,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:01 AM, Dec 03",
     "price": "59639.82",
     "bias": "bearish",
-    "behavior": "[THU 08:01] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $59,639.82 (Asian High / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,639.82 with negative Taker Delta",
+    "behavior": "[THU 08:01] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $59,639.82 (Asian High / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,639.82 with negative Taker Delta",
     "tp": "59,234.56 / 58,991.40",
     "sl": "59,842.45",
     "status": "na"
@@ -346,7 +346,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:01 AM, Dec 03",
     "price": "58934.83",
     "bias": "bearish",
-    "behavior": "[THU 08:01] [S2]: ⚠️ BACKUP — 15M full-body candle close decisively BELOW $58,934.83 (00:00 UTC Daily Open / SSL Structural Floor) confirming a long-liquidation cascade",
+    "behavior": "[THU 08:01] [S2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively BELOW $58,934.83 (00:00 UTC Daily Open / SSL Structural Floor) confirming a long-liquidation cascade",
     "tp": "58,512.67 / 58,259.37",
     "sl": "59,145.91",
     "status": "na"
@@ -357,7 +357,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "07:16 AM, Dec 03",
     "price": "59542.34",
     "bias": "bullish",
-    "behavior": "[THU 07:16] [B1]: ★ A+ PRIMARY — 5M Liquidity Sweep below $59,542.34 (SSL / 15M Bullish FVG top) followed by an immediate 5M candle body close back ABOVE $59,542.34 with positive Spot CVD absorption",
+    "behavior": "[THU 07:16] [B1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep below $59,542.34 (SSL / 15M Bullish FVG top) followed by an immediate 5M candle body close back ABOVE $59,542.34 with positive Spot CVD absorption",
     "tp": "59,964.10 / 60,217.16",
     "sl": "59,331.46",
     "status": "na"
@@ -368,7 +368,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "07:16 AM, Dec 03",
     "price": "59793.51",
     "bias": "bullish",
-    "behavior": "[THU 07:16] [B2]: ★ A+ PRIMARY — 15M full-body candle close decisively ABOVE $59,793.51 (BSL / Day High & 15M 200 EMA) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
+    "behavior": "[THU 07:16] [B2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively ABOVE $59,793.51 (BSL / Day High & 15M 200 EMA) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
     "tp": "60,232.83 / 60,496.42",
     "sl": "59,573.85",
     "status": "na"
@@ -379,7 +379,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "07:16 AM, Dec 03",
     "price": "59898.95",
     "bias": "bearish",
-    "behavior": "[THU 07:16] [S1]: ⚠️ BACKUP — 5M Liquidity Sweep above $59,898.95 (BSL / 4H 21 EMA Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,898.95 with negative Taker Delta",
+    "behavior": "[THU 07:16] [S1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep above $59,898.95 (BSL / 4H 21 EMA Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,898.95 with negative Taker Delta",
     "tp": "59,477.19 / 59,224.13",
     "sl": "60,109.83",
     "status": "na"
@@ -390,7 +390,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "07:16 AM, Dec 03",
     "price": "58931.82",
     "bias": "bearish",
-    "behavior": "[THU 07:16] [S2]: ⚠️ BACKUP — 15M full-body candle close decisively BELOW $58,931.82 (24H VAL / SSL Structural Floor) with expanding OI confirming a long-liquidation cascade",
+    "behavior": "[THU 07:16] [S2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively BELOW $58,931.82 (24H VAL / SSL Structural Floor) with expanding OI confirming a long-liquidation cascade",
     "tp": "58,492.50 / 58,228.91",
     "sl": "59,151.48",
     "status": "na"
@@ -401,7 +401,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "04:46 AM, Dec 03",
     "price": "58806.15",
     "bias": "bullish",
-    "behavior": "[THU 04:46] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $58,806.15 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $58,806.15 with positive Spot CVD absorption.",
+    "behavior": "[THU 04:46] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $58,806.15 (SSL/Demand Shelf) followed by an immediate 5M candle body close back ABOVE $58,806.15 with positive Spot CVD absorption.",
     "tp": "59,244.19 / 59,507.01",
     "sl": "58,587.13",
     "status": "na"
@@ -412,7 +412,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "04:46 AM, Dec 03",
     "price": "59225.94",
     "bias": "bullish",
-    "behavior": "[THU 04:46] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $59,225.94 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[THU 04:46] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $59,225.94 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "59,682.24 / 59,956.02",
     "sl": "58,997.79",
     "status": "na"
@@ -423,7 +423,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "04:46 AM, Dec 03",
     "price": "59046.89",
     "bias": "bearish",
-    "behavior": "[THU 04:46] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $59,046.89 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,046.89 with negative Taker Delta.",
+    "behavior": "[THU 04:46] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $59,046.89 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,046.89 with negative Taker Delta.",
     "tp": "58,608.85 / 58,346.03",
     "sl": "59,265.91",
     "status": "na"
@@ -434,7 +434,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "04:46 AM, Dec 03",
     "price": "58641.88",
     "bias": "bearish",
-    "behavior": "[THU 04:46] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $58,641.88 (SSL Structural Floor) confirming a long-liquidation cascade.",
+    "behavior": "[THU 04:46] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $58,641.88 (SSL Structural Floor) confirming a long-liquidation cascade.",
     "tp": "58,185.58 / 57,911.80",
     "sl": "58,870.03",
     "status": "na"
@@ -445,7 +445,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "02:46 AM, Dec 03",
     "price": "59501.23",
     "bias": "bullish",
-    "behavior": "[THU 02:46] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $59,501.23 (Asian Low / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $59,501.23 with positive Spot CVD absorption",
+    "behavior": "[THU 02:46] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $59,501.23 (Asian Low / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $59,501.23 with positive Spot CVD absorption",
     "tp": "59,838.39 / 60,040.69",
     "sl": "59,332.65",
     "status": "na"
@@ -456,7 +456,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "02:46 AM, Dec 03",
     "price": "59706.99",
     "bias": "bullish",
-    "behavior": "[THU 02:46] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $59,706.99 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
+    "behavior": "[THU 02:46] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $59,706.99 (BSL/Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
     "tp": "60,058.19 / 60,268.91",
     "sl": "59,531.39",
     "status": "na"
@@ -467,7 +467,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "02:46 AM, Dec 03",
     "price": "59791.28",
     "bias": "bearish",
-    "behavior": "[THU 02:46] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $59,791.28 (BSL / 00:00 UTC VWAP Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,791.28 with negative Taker Delta",
+    "behavior": "[THU 02:46] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $59,791.28 (BSL / 00:00 UTC VWAP Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $59,791.28 with negative Taker Delta",
     "tp": "59,454.12 / 59,251.82",
     "sl": "59,959.86",
     "status": "na"
@@ -478,7 +478,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "02:46 AM, Dec 03",
     "price": "59224.27",
     "bias": "bearish",
-    "behavior": "[THU 02:46] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $59,224.27 (24H Low / SSL Structural Floor) confirming a long-liquidation cascade",
+    "behavior": "[THU 02:46] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $59,224.27 (24H Low / SSL Structural Floor) confirming a long-liquidation cascade",
     "tp": "58,873.07 / 58,662.35",
     "sl": "59,399.87",
     "status": "na"
@@ -489,7 +489,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "10:31 PM, Dec 02",
     "price": "59696.32",
     "bias": "bullish",
-    "behavior": "[WED 22:31] [B1]: ★ A+ PRIMARY — 5M Liquidity Sweep below $59,696.32 (00:00 UTC Daily Open / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $59,696.32 with positive Spot CVD absorption.",
+    "behavior": "[WED 22:31] [B1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep below $59,696.32 (00:00 UTC Daily Open / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $59,696.32 with positive Spot CVD absorption.",
     "tp": "60,256.32 / 60,592.32",
     "sl": "59,416.32",
     "status": "na"
@@ -500,7 +500,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "10:31 PM, Dec 02",
     "price": "60249.7",
     "bias": "bullish",
-    "behavior": "[WED 22:31] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $60,249.70 (24H VAH / BSL Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[WED 22:31] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $60,249.70 (24H VAH / BSL Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "60,849.70 / 61,209.70",
     "sl": "59,949.70",
     "status": "na"
@@ -511,7 +511,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "10:31 PM, Dec 02",
     "price": "60751.05",
     "bias": "bearish",
-    "behavior": "[WED 22:31] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $60,751.05 (24H High / Supply BSL Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $60,751.05 with negative Taker Delta.",
+    "behavior": "[WED 22:31] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $60,751.05 (24H High / Supply BSL Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $60,751.05 with negative Taker Delta.",
     "tp": "60,191.05 / 59,855.05",
     "sl": "61,031.05",
     "status": "na"
@@ -522,7 +522,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:32 PM, Dec 02",
     "price": "59524.22",
     "bias": "bullish",
-    "behavior": "[WED 20:32] [B1]: ⚠️ BACKUP — 5M Liquidity Sweep below $59,524.22 (24H VAL / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $59,524.22 with positive Spot CVD absorption.",
+    "behavior": "[WED 20:32] [B1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep below $59,524.22 (24H VAL / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $59,524.22 with positive Spot CVD absorption.",
     "tp": "60,066.28 / 60,391.52",
     "sl": "59,253.19",
     "status": "na"
@@ -533,7 +533,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:32 PM, Dec 02",
     "price": "60253.18",
     "bias": "bullish",
-    "behavior": "[WED 20:32] [B2]: ⚠️ BACKUP — 15M full-body candle close decisively ABOVE $60,253.18 (24H VAH / BSL Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[WED 20:32] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively ABOVE $60,253.18 (24H VAH / BSL Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "60,817.84 / 61,156.64",
     "sl": "59,970.85",
     "status": "na"
@@ -544,7 +544,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:32 PM, Dec 02",
     "price": "60301.43",
     "bias": "bearish",
-    "behavior": "[WED 20:32] [S1]: ★ A+ PRIMARY — 5M Liquidity Sweep above $60,301.43 (Asian Range High / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $60,301.43 with negative Taker Delta.",
+    "behavior": "[WED 20:32] [S1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep above $60,301.43 (Asian Range High / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $60,301.43 with negative Taker Delta.",
     "tp": "59,759.37 / 59,434.13",
     "sl": "60,572.46",
     "status": "na"
@@ -555,7 +555,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "08:32 PM, Dec 02",
     "price": "59232.63",
     "bias": "bearish",
-    "behavior": "[WED 20:32] [S2]: ★ A+ PRIMARY — 15M full-body candle close decisively BELOW $59,232.63 (ETF Window Low / SSL Structural Floor) with expanding OI confirming a long-liquidation cascade.",
+    "behavior": "[WED 20:32] [S2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively BELOW $59,232.63 (ETF Window Low / SSL Structural Floor) with expanding OI confirming a long-liquidation cascade.",
     "tp": "58,667.97 / 58,329.17",
     "sl": "59,514.96",
     "status": "na"
@@ -566,7 +566,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "06:31 PM, Dec 02",
     "price": "59938.71",
     "bias": "bullish",
-    "behavior": "[WED 18:31] [B1]: ★ A+ PRIMARY — 5M Liquidity Sweep below $59,938.71 (15M bullish FVG top / SSL shelf) + 5M body close back above $59,938.71 with positive Spot CVD absorption",
+    "behavior": "[WED 18:31] [B1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep below $59,938.71 (15M bullish FVG top / SSL shelf) + 5M body close back above $59,938.71 with positive Spot CVD absorption",
     "tp": "60,247.69 / 60,433.08",
     "sl": "59,784.22",
     "status": "na"
@@ -577,7 +577,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "06:31 PM, Dec 02",
     "price": "60241.69",
     "bias": "bullish",
-    "behavior": "[WED 18:31] [B2]: ⚠️ BACKUP — 15M full-body close above $60,241.69 (VAH, above the 15M bearish FVG) with >1.2x volume and expanding OI",
+    "behavior": "[WED 18:31] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body close above $60,241.69 (VAH, above the 15M bearish FVG) with >1.2x volume and expanding OI",
     "tp": "60,563.55 / 60,756.67",
     "sl": "60,080.76",
     "status": "na"
@@ -588,7 +588,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "06:31 PM, Dec 02",
     "price": "59501.23",
     "bias": "bearish",
-    "behavior": "[WED 18:31] [S2]: ⚠️ BACKUP — 15M full-body close below $59,501.23 (24H Low / Asian Low) with expanding OI confirming a long-liquidation cascade",
+    "behavior": "[WED 18:31] [S2]: \u26a0\ufe0f BACKUP \u2014 15M full-body close below $59,501.23 (24H Low / Asian Low) with expanding OI confirming a long-liquidation cascade",
     "tp": "59,179.37 / 58,986.25",
     "sl": "59,662.16",
     "status": "na"
@@ -599,7 +599,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "04:31 PM, Dec 02",
     "price": "59562.94",
     "bias": "bullish",
-    "behavior": "[WED 16:31] [B1]: ★ A+ PRIMARY — 5M sweep below $59,562.94 (VAL/SSL) + 5M body close back above with positive Spot CVD absorption",
+    "behavior": "[WED 16:31] [B1]: \u2605 A+ PRIMARY \u2014 5M sweep below $59,562.94 (VAL/SSL) + 5M body close back above with positive Spot CVD absorption",
     "tp": "60,043.50 / 60,331.84",
     "sl": "59,322.66",
     "status": "na"
@@ -610,7 +610,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "04:31 PM, Dec 02",
     "price": "60301.43",
     "bias": "bullish",
-    "behavior": "[WED 16:31] [B2]: ⚠️ BACKUP — 15M full-body close above $60,301.43 with expanding volume and OI (short-covering squeeze)",
+    "behavior": "[WED 16:31] [B2]: \u26a0\ufe0f BACKUP \u2014 15M full-body close above $60,301.43 with expanding volume and OI (short-covering squeeze)",
     "tp": "60,802.01 / 61,102.36",
     "sl": "60,051.14",
     "status": "na"
@@ -621,7 +621,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "04:31 PM, Dec 02",
     "price": "60401.54",
     "bias": "bearish",
-    "behavior": "[WED 16:31] [S1]: ★ A+ PRIMARY — 5M sweep above $60,401.54 + 5M body close back below with negative Spot/Perp CVD",
+    "behavior": "[WED 16:31] [S1]: \u2605 A+ PRIMARY \u2014 5M sweep above $60,401.54 + 5M body close back below with negative Spot/Perp CVD",
     "tp": "59,920.98 / 59,632.64",
     "sl": "60,641.82",
     "status": "na"
@@ -632,7 +632,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:46 PM, Dec 02",
     "price": "60372.8",
     "bias": "bullish",
-    "behavior": "[WED 13:46] [B1]: ★ A+ PRIMARY — 5M Liquidity Sweep below $60,372.80 (15M Bullish FVG top / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $60,372.80 with positive Spot CVD absorption.",
+    "behavior": "[WED 13:46] [B1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep below $60,372.80 (15M Bullish FVG top / SSL Shelf) followed by an immediate 5M candle body close back ABOVE $60,372.80 with positive Spot CVD absorption.",
     "tp": "60,867.52 / 61,164.35",
     "sl": "60,125.44",
     "status": "na"
@@ -643,7 +643,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:46 PM, Dec 02",
     "price": "60751.05",
     "bias": "bullish",
-    "behavior": "[WED 13:46] [B2]: ★ A+ PRIMARY — 15M full-body candle close decisively ABOVE $60,751.05 (24H High / BSL Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
+    "behavior": "[WED 13:46] [B2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively ABOVE $60,751.05 (24H High / BSL Resistance) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
     "tp": "61,266.37 / 61,575.56",
     "sl": "60,493.39",
     "status": "na"
@@ -654,7 +654,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:46 PM, Dec 02",
     "price": "60797.04",
     "bias": "bearish",
-    "behavior": "[WED 13:46] [S1]: ⚠️ BACKUP — 5M Liquidity Sweep above $60,797.04 (24H VAH / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $60,797.04 with negative Taker Delta.",
+    "behavior": "[WED 13:46] [S1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep above $60,797.04 (24H VAH / BSL Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $60,797.04 with negative Taker Delta.",
     "tp": "60,302.32 / 60,005.49",
     "sl": "61,044.40",
     "status": "na"
@@ -665,7 +665,7 @@ window.btcDailyPlanData = [
     "timeDisplay": "01:46 PM, Dec 02",
     "price": "59624.64",
     "bias": "bearish",
-    "behavior": "[WED 13:46] [S2]: ⚠️ BACKUP — 15M full-body candle close decisively BELOW $59,624.64 (24H VAL Structural Floor) confirming a long-liquidation cascade.",
+    "behavior": "[WED 13:46] [S2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively BELOW $59,624.64 (24H VAL Structural Floor) confirming a long-liquidation cascade.",
     "tp": "59,109.32 / 58,800.13",
     "sl": "59,882.30",
     "status": "na"
@@ -673,7 +673,7 @@ window.btcDailyPlanData = [
 ];
 
 window.btcDailyPlanSummary = [
-  {
+{
     "id": "BTC_20261203_133154",
     "timestamp": "2026-12-03T13:31:54+05:30",
     "timeDisplay": "01:31 PM, Dec 03",
