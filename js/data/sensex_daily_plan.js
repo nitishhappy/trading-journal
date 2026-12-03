@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-03T10:31:04+05:30",
+    "timeDisplay": "10:31 AM, Dec 03",
+    "price": "83380",
+    "bias": "bullish",
+    "behavior": "[THU 10:31] [B1]: 09:15-11:30 / 11:30-13:30 IST: Judas sweep below 83,367.46 Equal Lows SSL into 83,300-83,340 followed by 5m bullish reclaim close above 83,380 (0-DTE quick scalp)",
+    "tp": "83,500 / 83,650",
+    "sl": "83,290",
+    "status": "na",
+    "spread": "Buy 83,400 CE + Sell 83,600 CE (0-DTE Today) | R:R: ~2.10 (est.) | Risk: ~16.5% (approx., high theta/gamma risk) | TP1: +20.0% (est.) | TP2: +38.0% (est.)"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T10:31:04+05:30",
+    "timeDisplay": "10:31 AM, Dec 03",
+    "price": "84000",
+    "bias": "bullish",
+    "behavior": "[THU 10:31] [B2]: 13:30-15:15 IST: Sustained 5m close ABOVE 84,000 Call OI Wall (9,534,400 OI) with Call OI unwinding confirming gamma-squeeze breakout",
+    "tp": "84,180 / 84,400",
+    "sl": "83,860",
+    "status": "na",
+    "spread": "Buy 84,000 CE + Sell 84,200 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T10:31:04+05:30",
+    "timeDisplay": "10:31 AM, Dec 03",
+    "price": "83700",
+    "bias": "bearish",
+    "behavior": "[THU 10:31] [S1]: 11:30-13:30 IST: 5m bearish rejection at 83,730.57 (1H Micro-EQ) / 83,771.86 (Macro 50% EQ) closing below 83,700 toward 83,500 Max Pain (0-DTE quick scalp)",
+    "tp": "83,500 / 83,370",
+    "sl": "83,810",
+    "status": "na",
+    "spread": "Buy 83,700 PE + Sell 83,500 PE (0-DTE Today) | R:R: ~2.15 (est.) | Risk: ~16.5% (approx., high theta/gamma risk) | TP1: +20.0% (est.) | TP2: +38.0% (est.)"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T10:31:04+05:30",
+    "timeDisplay": "10:31 AM, Dec 03",
+    "price": "83000",
+    "bias": "bearish",
+    "behavior": "[THU 10:31] [S2]: 13:30-15:15 IST: Sustained 5m close BELOW 83,000 Put OI Floor (5,464,540 OI) with Put OI unwinding triggering long-unwinding breakdown",
+    "tp": "82,750 / 82,500",
+    "sl": "83,150",
+    "status": "na",
+    "spread": "Buy 83,000 PE + Sell 82,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-03T10:16:00+05:30",
     "timeDisplay": "10:16 AM, Dec 03",
     "price": "83500",
@@ -867,6 +915,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261203_103108",
+    "timestamp": "2026-12-03T10:31:08+05:30",
+    "timeDisplay": "10:31 AM, Dec 03",
+    "spot": "83486.81",
+    "trigger": "Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (10:30 AM IST - Dec 03, 2026 | Spot: 83486.81 | Trigger: Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Primary Intraday Pin & Chop Zone: 83,430 - 83,730 (Spot at 83,486.81 sits directly on the 83,500 Max Pain strike and inside the upper boundary of the Bullish Ignition Base 81,917.76 - 83,434.26, capped below the 83,730.57 1H Micro-EQ and 83,771.86 Macro 50% Daily Equilibrium).\n- Broader Expiry Pin Envelope: 83,000 - 84,000 (bracketed between the largest Put OI Floor at 83,000 with 5,464,540 OI and the largest Call OI Wall at 84,000 with 9,534,400 OI; PCR at 0.59 reflects heavy overhead Call writing).\n- 0-DTE Theta Crush Risk: Far-OTM and mid-range strikes face rapid theta decay across the 09:15-11:30 IST and 11:30-13:30 IST sessions; avoid buying naked OTM options inside the 83,430 - 83,730 pin band.\n- Gamma-Pinning Around 500-Pt Round Numbers: Heavy concentration at 83,500 (Max Pain + 3,521,840 Put OI), 84,000 (9,534,400 Call OI, +7,405,400 added today), 84,500 (6,876,140 Call OI), and 83,000 (5,464,540 Put OI, +3,961,480 added today) creates strong mean-reversion pull toward 83,500.\n- Whipsaw & Post-1:30 PM Squeeze Risk: Avoid breakout entries inside the 83,000 - 84,000 pin zone where stop-hunts are frequent; post-13:30 IST carries hero-or-zero gamma squeeze risk if either 84,000 or 83,000 gives way. Prefer waiting for confirmed 5m closes outside key triggers and reduce position size on expiry day.\n\n4. High Momentum / Explosive Zones:\n- Bullish Liquidity Sweep & Spring Reclaim (83,366.78 - 83,367.46 Equal Lows SSL): Two taps at 83,367.46 have built a dense sell-side liquidity (SSL) pool directly above the Bullish Ignition Base (81,917.76 - 83,434.26); a Judas sweep below 83,366.78 followed by a sharp 5m reclaim (backed by +2,351,940 active Put writing at 83,400) can trigger a fast snapback toward 83,500 and 83,730.57.\n- Bullish Mid-Range Reclaim (Above 83,730.57 / 83,771.86 Equilibrium): A sustained 5m close above the 1H Micro-EQ (83,730.57) and Macro 50% Equilibrium (83,771.86) opens an FVG/imbalance run into the 15M ORB Low (83,870.05) and the 84,000 Call Wall.\n- Bullish Gamma-Squeeze Breakout (Above 84,000 Call Wall): A decisive 5m close above 84,000 (9,534,400 Call OI) accompanied by Call OI unwinding triggers short-covering acceleration toward 84,176.95 (Day High / 15M ORB High), 84,351.90 (2H Swing High), and the 84,500 Call Wall (6,876,140 OI), with indicative squeeze potential of 400-600 pts if momentum holds post-13:30 IST.\n- Bearish Breakdown & Long Unwinding (Below 83,366.78 Day Low -> 83,000 Put Floor): A clean 5m close below 83,366.78 without an immediate reclaim exposes the 2H Swing-EQ (83,134.83) and 83,000 Put OI Floor (5,464,540 OI); a 5m close below 83,000 with Put OI unwinding triggers long-unwinding continuation toward 82,750 - 82,500 (indicative 400-600 pt extension).\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (0-DTE Judas Sweep Reclaim Scalp | Phase: 09:15-11:30 / 11:30-13:30 IST): Sweep below 83,367.46 Equal Lows SSL into 83,300 - 83,340 followed by a 5m bullish reclaim close above 83,380 (15-45 min quick scalp, book fast). | TP: 83,500 / 83,650 | SL: 83,290 | 💡 Buy 83,400 CE + Sell 83,600 CE (0-DTE Today) | R:R: ~2.10 (est.) | Risk: ~16.5% (approx., high theta/gamma risk) | TP1: +20.0% (est.) | TP2: +38.0% (est.).\n- [B2] BUY Setup 2 (Gamma-Squeeze Call Wall Breakout | Phase: 13:30-15:15 IST): Sustained 5m close ABOVE 84,000 Call OI Wall (9,534,400 OI) with Call OI unwinding confirming breakout above the pin ceiling. | TP: 84,180 / 84,400 | SL: 83,860 | 💡 Buy 84,000 CE + Sell 84,200 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (0-DTE Equilibrium Rejection Scalp | Phase: 11:30-13:30 IST): Bearish 5m rejection at 83,730.57 (1H Micro-EQ) / 83,771.86 (Macro 50% EQ) closing back below 83,700 against 0.59 PCR overhead Call pressure (15-45 min quick scalp, tight premium SL). | TP: 83,500 / 83,370 | SL: 83,810 | 💡 Buy 83,700 PE + Sell 83,500 PE (0-DTE Today) | R:R: ~2.15 (est.) | Risk: ~16.5% (approx., high theta/gamma risk) | TP1: +20.0% (est.) | TP2: +38.0% (est.).\n- [S2] SELL Setup 2 (Put OI Floor Breakdown | Phase: 13:30-15:15 IST): Sustained 5m close BELOW 83,000 Put OI Floor (5,464,540 OI) with Put OI unwinding confirming long-unwinding expansion. | TP: 82,750 / 82,500 | SL: 83,150 | 💡 Buy 83,000 PE + Sell 82,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261203_101602",
     "timestamp": "2026-12-03T10:16:02+05:30",
     "timeDisplay": "10:16 AM, Dec 03",
