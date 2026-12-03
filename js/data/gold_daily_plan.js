@@ -1,6 +1,50 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-03T20:46:03+05:30",
+    "timeDisplay": "08:46 PM, Dec 03",
+    "price": "3752.5",
+    "bias": "bullish",
+    "behavior": "[THU 20:46] [G_B1]: 4H EQ ($3751.29) & $3750.00 Magnet Sweep Reclaim Long",
+    "tp": "$3769.00 / $3777.00",
+    "sl": "$3743.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T20:46:03+05:30",
+    "timeDisplay": "08:46 PM, Dec 03",
+    "price": "3781.5",
+    "bias": "bullish",
+    "behavior": "[THU 20:46] [G_B2]: Prev 4H High ($3781.02) & $3780.00 Acceptance Breakout Long",
+    "tp": "$3799.00 / $3809.00",
+    "sl": "$3772.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T20:46:03+05:30",
+    "timeDisplay": "08:46 PM, Dec 03",
+    "price": "3776.5",
+    "bias": "bearish",
+    "behavior": "[THU 20:46] [G_S1]: 4H CRT High ($3781.02) & Day High ($3777.96) SFP Short",
+    "tp": "$3761.00 / $3752.00",
+    "sl": "$3786.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-03T20:46:03+05:30",
+    "timeDisplay": "08:46 PM, Dec 03",
+    "price": "3749.5",
+    "bias": "bearish",
+    "behavior": "[THU 20:46] [G_S2]: $3750.00 Major Magnet & 4H Midpoint EQ Breakdown Short",
+    "tp": "$3731.00 / $3722.00",
+    "sl": "$3759.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-03T20:16:09+05:30",
     "timeDisplay": "08:16 PM, Dec 03",
     "price": "3726.0",
@@ -971,6 +1015,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261203_204606",
+    "timestamp": "2026-12-03T20:46:06+05:30",
+    "timeDisplay": "08:46 PM, Dec 03",
+    "spot": "3768.14",
+    "trigger": "Level Exhaustion Breakout (GOLD Spot $3768.14 > Max Plan Target $3761.00 + Buffer $3.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (08:45 PM IST - Dec 03, 2026 | Spot: $3768.14 | Trigger: Level Exhaustion Breakout (GOLD Spot $3768.14 > Max Plan Target $3761.00 + Buffer $3.00))\n\n1. Global Macro & Forex Mechanics:\n* **US Dollar Index (DXY):** Consolidating at 105.006 in a neutral range, providing neither a strong tailwind nor an immediate breakdown catalyst for Gold.\n* **US 10-Year Yield (US10Y):** Rising to 5.07%, creating an active macro headwind that increases stop-hunt reversal risk near upper session extremes.\n* **Gold vs. Silver (XAU/XAG) SMT Status:** No divergence detected as both Gold and Silver are moving in sync during the New York Killzone.\n* **Active Session Playbook:** New York Killzone & COMEX Open (17:30 - 21:30 IST) is active, favoring either a deep pullback continuation above London's range or an aggressive NY sweep of Day High ($3777.96) / Prev 4H High ($3781.02) followed by a 5M/15M CHoCH reversal.\n\n2. SMC & Session Liquidity Confluence:\n* **Asian Session Regime:** Strong Bullish Trend Engine with a $50.94 range ($3643.00 - $3693.94) and 78.1% bullish body; Asian High ($3693.94) is swept and accepted above, while Asian Low ($3643.00) remains an untouched downside magnet.\n* **London Session Liquidity:** London High ($3751.83) is broken and expanding in NY up to $3781.02, leaving London Low ($3651.19) and London 50% EQ ($3701.51) untouched below.\n* **4H CRT & PDH/PDL Structure:** Bullish 4H bias with Spot ($3768.14) above 4H 9-EMA ($3702.71) and 21-EMA ($3673.21); PDH ($3698.02) is cleared while PDL ($3631.17) is untouched, and price is tracking inside the Previous 4H Candle Range ($3721.56 - $3781.02 | 4H EQ: $3751.29).\n* **Inducement vs. Deep OTE & Round Magnets:** Shallow bullish retail IDM sits at $3724.41 - $3707.87 with true Deep Discount OTE at $3667.78 - $3679.13; institutional round-number magnets sit below at $3760.00 and $3750.00 (Major $50 Magnet) and above at $3770.00 and $3780.00.\n\n3. Live Chop Zone / No-Trade Zone:\n* **1H Consolidation Shelf & Micro-EQ:** Avoid mid-range entries between $3728.17 and $3758.92 around the 50% Micro-EQ ($3743.55) and 2H Swing-EQ ($3744.68), where overlapping wicks trap premature directional trades.\n* **Pre-Sweep Exposure Ban:** With live 15M ATR at $15.90 and typical stop-hunt overshoots of +$12.72 to +$22.26, stay flat until a sweep wick and 5M/15M reclaim close print before placing a stop inside the $9.50 risk cap.\n\n4. High Momentum / Explosive Zones:\n* **Upper Liquidity Cluster ($3777.96 - $3781.02):** A stop-hunt sweep above Day High ($3777.96), $3780.00 round magnet, and Prev 4H High ($3781.02) can trigger either a rapid 4H CRT Turtle Soup flush back toward $3751.29 or a 15M breakout expansion if bodies hold above $3781.50.\n* **Lower Structural Pivot ($3749.50 - $3751.83):** Convergence of London High ($3751.83), 4H Midpoint EQ ($3751.29), and the $3750.00 major $50 magnet acts as the primary bullish defense shelf or high-velocity breakdown trigger.\n\n5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[G_B1]** | 🟢 **High-Probability Long / Deep OTE Sweep** | **$3752.50** (Sweep $3748.00–$3751.29) | **★ A+ PRIMARY [4H EQ & $3750 Magnet Sweep]:** Enter on 5M close > $3752.50 after sweeping $3750.00 SSL with lower-wick absorption. | **TP1:** $3769.00 / **TP2:** $3777.00 | **$3743.00** | 1:2.58 |\n| **[G_B2]** | 🟢 **High-Momentum Breakout Long** | **$3781.50** Breakout | **⚠️ BACKUP [Prev 4H High Acceptance]:** Enter only on a full 15M body close > $3781.50 with zero upper wick exhaustion and DXY weakness. | **TP1:** $3799.00 / **TP2:** $3809.00 | **$3772.00** | 1:2.89 |\n| **[G_S1]** | 🔴 **High-Probability Short / 4H CRT SFP** | **$3776.50** (Sweep $3777.96–$3781.02) | **★ A+ PRIMARY [4H CRT High & Day High SFP]:** Enter on 5M CHoCH close < $3776.50 after sweeping $3781.02 BSL (US10Y 5.07% Headwind). | **TP1:** $3761.00 / **TP2:** $3752.00 | **$3786.00** | 1:2.58 |\n| **[G_S2]** | 🔴 **High-Momentum Breakdown Short** | **$3749.50** Breakdown | **⚠️ BACKUP [$3750 Magnet & 4H EQ Breakdown]:** Enter on a decisive 15M body close < $3749.50 slicing through support with expanding volume. | **TP1:** $3731.00 / **TP2:** $3722.00 | **$3759.00** | 1:2.89 |"
+  },
+  {
     "id": "GOLD_20261203_201612",
     "timestamp": "2026-12-03T20:16:12+05:30",
     "timeDisplay": "08:16 PM, Dec 03",
