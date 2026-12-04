@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -1766,8 +1766,8 @@
         <div class="header-left">
             <h1>GOLD <span class="timeframe-pill" style="margin-right:2px;">XAU/USD</span></h1>
             <div class="tf-selector">
-                <button id="btn-tf-5m" class="btn-tf active">5M</button>
-                <button id="btn-tf-15m" class="btn-tf">15M</button>
+                <button id="btn-tf-5m" class="btn-tf">5M</button>
+                <button id="btn-tf-15m" class="btn-tf active">15M</button>
             </div>
             <div id="ohlc-legend" class="ohlc-legend-bar">
                 <span id="ticker-price" class="ticker-price">--</span>
@@ -2019,7 +2019,7 @@
         let countdownSeconds = 5;
         let isInitialLoad = true;
         let lastRenderedPlanSignature = null;
-        let currentTf = '5m';
+        let currentTf = '15m';
         let currentFeedSource = 'VANTAGE_MT5';
 
         // ── Replay Mode State (Option A) ──
@@ -3255,15 +3255,19 @@
 
                 const rrInfo        = getLevelRiskReward(lvl.price, lvl.sl, lvl.tp);
                 const isHighRR      = Boolean(rrInfo && rrInfo.isHighRR);
+                const isPrimary     = /\bPRIMARY\b/i.test(lvl.behavior || '') || /\bPRIMARY\b/i.test(fullConfirmationLogic || '');
+                const isBackup      = !isPrimary && (/\bBACKUP\b/i.test(lvl.behavior || '') || /\bBACKUP\b/i.test(fullConfirmationLogic || ''));
+                const isProminent   = isHighRR || isPrimary;
 
-                if (showHighRROnly && !isHighRR) {
+                if (showHighRROnly && !isProminent) {
                     return;
                 }
                 matchingCount++;
 
-                // Configurable High R:R setups (>= baseline strictly TP1) get prominent 3px line width & star badge title
-                const lineWidth     = isHighRR ? 3 : (isSolid ? 2 : 1);
-                const lineTitle     = isHighRR ? `⭐ ${tag} 1:${rrInfo.rr1Str}` : `${tag}`;
+                // Configurable High R:R or Gold v2 PRIMARY setups get prominent 3px line width & star badge title
+                const lineWidth     = isProminent ? 3 : (isSolid ? 2 : 1);
+                const rrSuffix      = (rrInfo && rrInfo.rr1Str) ? ` 1:${rrInfo.rr1Str}` : '';
+                const lineTitle     = isHighRR ? `? ${tag}${rrSuffix}` : (isPrimary ? `? ${tag}${rrSuffix}` : `${tag}`);
 
                 if (!isNaN(priceVal) && candleSeries) {
                     const pLine = candleSeries.createPriceLine({
@@ -3290,6 +3294,7 @@
                                 ${isBullish ? '🟢' : '🔴'} $${lvl.price}
                             </span>
                             <div style="display:flex;gap:0.3rem;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
+                                ${isPrimary ? `<span class="high-rr-badge" title="Gold v2 Primary High-Probability Setup">? PRIMARY</span>` : (isBackup ? `<span style="font-size:0.62rem;padding:0.12rem 0.42rem;border-radius:4px;background:rgba(148,163,184,0.14);color:#cbd5e1;border:1px solid rgba(148,163,184,0.3);font-weight:600;" title="Gold v2 Secondary / Backup Setup">BACKUP</span>` : '')}
                                 ${isHighRR ? `<span class="high-rr-badge" title="High Risk:Reward Ratio (Strictly TP1 >= 1:${rrInfo.baseline})">⭐ 1:${rrInfo.rr1Str}</span>` : ''}
                                 <span class="proximity-badge" id="prox-badge-gold-${idx}">🎯 NEAR BY</span>
                                 <span class="status-pill status-pill-${savedOutcome}" data-pill="${levelUniqueId}" id="status-pill-gold-${idx}" style="display:${savedOutcome === 'na' ? 'none' : 'inline-block'}">${savedOutcome === 'worked' ? '🟢 WORKED' : (savedOutcome === 'failed' ? '🔴 FAILED' : '')}</span>
@@ -3302,6 +3307,7 @@
                             <div style="display:flex; flex-direction:column; gap:3px; min-width:0; flex:1;">
                                 <div style="word-break:break-word; line-height:1.3;">TP: <strong class="tp-val">${formatTpDisplay(lvl.tp)}</strong></div>
                                 <div style="line-height:1.3;">SL: <strong class="sl-val">${formatSlDisplay(lvl.sl)}</strong></div>
+                                ${lvl.spread ? `<div style="margin-top:3px; padding-top:3px; border-top:1px dashed rgba(148,163,184,0.2); font-size:0.68rem; color:#fde047; line-height:1.35; word-break:break-word;">?? ${lvl.spread}</div>` : ''}
                             </div>
                             <div class="dist-pill rr-pill${isHighRR ? ' high-rr' : ''}" id="dist-pill-gold-${idx}" title="Risk to Reward (R:R)">${formatRiskRewardPill(lvl.price, lvl.sl, lvl.tp)}</div>
                         </div>
