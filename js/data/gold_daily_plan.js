@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-04T19:31:28+05:30",
+    "timeDisplay": "07:31 PM, Dec 04",
+    "price": "3689.95",
+    "bias": "bullish",
+    "behavior": "[FRI 19:31] [G_B1]: \u2605 PRIMARY (Daily VWAP): Sweep below $3690.00 into Daily VWAP ($3689.95) followed by a 5m/15m bullish reclaim close above $3691.00",
+    "tp": "$3709.00 / $3733.89",
+    "sl": "$3676.45",
+    "status": "na",
+    "spread": "SL $13.50 (1.07x 15m ATR) | R:R 1:1.4 / 1:3.3 | Risk/0.01 lot ~$13.50 | 14D ADR 97% used | VWAP +0.5\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-04T19:31:28+05:30",
+    "timeDisplay": "07:31 PM, Dec 04",
+    "price": "3741.16",
+    "bias": "bullish",
+    "behavior": "[FRI 19:31] [G_B2]: BACKUP (PD VAH): 15m close firmly above PD VAH ($3741.16) followed by a 5m support hold on retest",
+    "tp": "$3759.00 / $3777.82",
+    "sl": "$3727.66",
+    "status": "na",
+    "spread": "SL $13.50 (1.07x 15m ATR) | R:R 1:1.3 / 1:2.7 | Risk/0.01 lot ~$13.50 | 14D ADR 97% used | VWAP +0.5\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-04T19:31:28+05:30",
+    "timeDisplay": "07:31 PM, Dec 04",
+    "price": "3733.89",
+    "bias": "bearish",
+    "behavior": "[FRI 19:31] [G_S1]: \u2605 PRIMARY (+1\u03c3 VWAP / Deep Premium OTE): Sweep wick into +1\u03c3 VWAP ($3733.89) and 1H FVG followed by a 5m/15m bearish SFP close below $3732.00",
+    "tp": "$3710.50 / $3689.95",
+    "sl": "$3747.89",
+    "status": "na",
+    "spread": "SL $14.00 (1.11x 15m ATR) | R:R 1:1.7 / 1:3.1 | Risk/0.01 lot ~$14.00 | 14D ADR 97% used | VWAP +0.5\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-04T19:31:28+05:30",
+    "timeDisplay": "07:31 PM, Dec 04",
+    "price": "3662.96",
+    "bias": "bearish",
+    "behavior": "[FRI 19:31] [G_S2]: BACKUP (London High / PD POC): 5m/15m bearish close below PD POC ($3664.06) and London High ($3662.96) with failed retest rejection below $3663.50",
+    "tp": "$3645.50 / $3632.40",
+    "sl": "$3676.96",
+    "status": "na",
+    "spread": "SL $14.00 (1.11x 15m ATR) | R:R 1:1.2 / 1:2.2 | Risk/0.01 lot ~$14.00 | 14D ADR 97% used | VWAP +0.5\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-04T19:16:19+05:30",
     "timeDisplay": "07:16 PM, Dec 04",
     "price": "3689.58",
@@ -499,6 +547,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261204_193132",
+    "timestamp": "2026-12-04T19:31:32+05:30",
+    "timeDisplay": "07:31 PM, Dec 04",
+    "spot": "3710.32",
+    "trigger": "Structural Invalidation (+63.9 pts incremental shift from previous trigger 3646.43",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (07:30 PM IST - Dec 04, 2026 | Spot: $3710.32 | Trigger: Structural Invalidation (+63.9 pts incremental shift from previous trigger 3646.43))\n\n### 1. Global Macro, DXY/US10Y Delta & News Risk:\n* **Intermarket Macro Delta:** DXY has dropped sharply to **104.798** (`-0.23%` Day | `-0.38%` 1H), trading bearishly below its 9/21 EMAs on the 15m inverted DXY panel and providing a direct macro tailwind for Gold. US10Y yields are softening alongside the Dollar at **5.03%** (`-4.4 bps` Day | `-3.4 bps` 1H).\n* **Gold vs. Silver (XAU/XAG) SMT Divergence:** Gold/Silver ratio sits at **82.68** (`+0.57`, Gold `-1.06%` vs Silver `-1.74%`). Bullish SMT Divergence is active: Gold swept its prior low (`$3632.40` London Low / `$3630.66` Day Low) while Silver held a Higher Low, validating the institutional Judas Spring reversal.\n* **Volatility & MT5 Absorption:** Gold VIX (`^GVZ`) is down `-18.58%` at **29.18**, while 15m ATR(14) is expanding at **$12.60** (`1.58x` avg). Latest 15m MT5 TickVol is `0.03x` avg with `$0.21` spread and no climax/absorption spike in the last 90m.\n* **USD Tier-1 News & Fixing Clock:** US Tier-1 NFP data (Average Hourly Earnings m/m, Non-Farm Employment Change, Unemployment Rate at 19:00 IST) printed **31 minutes ago**, driving the impulsive expansion from `$3632.40` to `$3716.49`. **LBMA PM Fix (15:00 LDN)** is **ACTIVE NOW (`-1m`)** and **London Close (16:00 LDN)** follows in **59 minutes**, creating elevated fixing-flow whip risk.\n\n### 2. SMC, VWAP & Previous Day Value Area Confluence:\n* **14D ADR & Regime Gate:** 14-Day ADR is **$140.47** with **$135.65** consumed today (**96.6% ADR**), placing Gold in **EXHAUSTION / MEAN-REVERSION** (`BALANCED ROTATION`, Playbook 3: Asian Range `$108.48 > $75.00`). Both sides are eligible for `★ PRIMARY` at Value Area edges, ±1σ–2σ VWAP, or session extremes.\n* **Daily VWAP & PD Value Area:** Spot (`$3710.32`) is trading at **+0.49σ** above Daily VWAP (**$3689.95**), inside the upper half of the Value Area between Daily VWAP (`$3689.95`) and **+1σ VWAP ($3733.89)** / **PD VAH ($3741.16)**. Below VWAP lie **PD POC ($3664.06)**, **London High ($3662.96)**, and **PD VAL ($3643.04)** / **-1σ VWAP ($3646.02)**.\n* **SMC & 15m Chart Structure:** On the 15m chart, Gold swept **Asian Low ($3647.04)** and **PDL ($3660.13)** down to `$3630.66`/`$3632.40` before igniting a massive post-NFP displacement candle through **London High ($3662.96)** and **Daily VWAP ($3689.95)** into an unmitigated **1H Bearish FVG (`$3698–$3720`)**. A second unmitigated **1H Bearish FVG (`$3725–$3732`)** sits directly beneath **+1σ VWAP ($3733.89)** and **Deep Premium OTE ($3728.48–$3739.72)**.\n\n### 3. Live Chop Zone / No-Trade Zone:\n* **Primary Chop / No-Trade Corridor (`$3698.68` – `$3716.49`):** Spot is currently consolidating around **Macro 50% Daily EQ ($3700.03)**, the **$3700.00–$3710.00** round-number magnets, and inside the lower **1H Bearish FVG** during the active **LBMA PM Fix**.\n* **Execution Rule:** Do **NOT** chase mid-range breakout or fade candles between `$3698.68` and `$3716.49` (Shallow Retail Bullish IDM Trap sits at `$3700.03–$3716.41`). Wait for price to either retrace to **Daily VWAP ($3689.95)** or extend into **+1σ VWAP / Deep Premium OTE ($3728.48–$3739.72)**.\n\n### 4. High Momentum / Explosive Zones:\n* **Upside Squeeze Zone (`> $3741.16` PD VAH):** A sustained 15m close above **PD VAH ($3741.16)** clears the upper 1H FVG and unlocks rapid short-covering toward untouched **Asian High ($3755.52)** and **+2σ VWAP ($3777.82)**.\n* **Downside Air-Pocket (`< $3662.96` London High / `$3664.06` PD POC):** A 15m close back below **PD POC ($3664.06)** and **London High ($3662.96)** invalidates the post-NFP expansion and triggers fast long-liquidation toward **4H EQ ($3647.68)**, **PD VAL ($3643.04)**, and untouched **London Low ($3632.40)**.\n\n### 5. 5-Min / 15-Min Action Plan & Triggers:\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[G_B1]** | **★ PRIMARY** Pullback Long (Daily VWAP Retest) | **$3689.95** (Daily VWAP) | Sweep wick below `$3690.00` into Daily VWAP (`$3689.95`), followed by a 5m/15m bullish reclaim close above `$3691.00` with DXY holding below `104.85`. | **$3709.00** / **$3733.89** | **$3676.45** (`$13.50` risk) | **1.41R / 3.25R** |\n| **[G_B2]** | **BACKUP** Breakout Long (PD VAH Continuation) | **$3741.16** (PD VAH) | 15m candle closes firmly above PD VAH (`$3741.16`) and holds a 5m retest of `$3740.00–$3741.16` as support with expanding volume. | **$3759.00** / **$3777.82** | **$3727.66** (`$13.50` risk) | **1.32R / 2.72R** |\n| **[G_S1]** | **★ PRIMARY** Mean-Reversion Short (+1σ VWAP / Deep Premium OTE) | **$3733.89** (+1σ VWAP / 1H FVG) | Sweep wick into `+1σ VWAP` (`$3733.89`) and Deep Premium OTE (`$3728.48–$3739.72`), followed by a 5m/15m bearish SFP rejection close back below `$3732.00`. | **$3710.50** / **$3689.95** | **$3747.89** (`$14.00` risk) | **1.67R / 3.14R** |\n| **[G_S2]** | **BACKUP** Breakdown Short (London High / PD POC Failure) | **$3662.96** (London High / PD POC) | 5m/15m bearish close below PD POC (`$3664.06`) and London High (`$3662.96`), followed by a failed retest rejection below `$3663.50`. | **$3645.50** / **$3632.40** | **$3676.96** (`$14.00` risk) | **1.25R / 2.18R** |"
+  },
+  {
     "id": "GOLD_20261204_191622",
     "timestamp": "2026-12-04T19:16:22+05:30",
     "timeDisplay": "07:16 PM, Dec 04",
