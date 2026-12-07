@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-07T10:31:21+05:30",
+    "timeDisplay": "10:31 AM, Dec 07",
+    "price": "83800",
+    "bias": "bullish",
+    "behavior": "[MON 10:31] [B1]: Liquidity sweep below 83,785.67 Equal Lows followed by a 5m bullish close back above 83,800 (15M ORB Low reclaim)",
+    "tp": "83,885 / 83,954",
+    "sl": "83,710",
+    "status": "na",
+    "spread": "Buy 83,800 CE + Sell 84,000 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-07T10:31:21+05:30",
+    "timeDisplay": "10:31 AM, Dec 07",
+    "price": "84123.47",
+    "bias": "bullish",
+    "behavior": "[MON 10:31] [B2]: Sustained 5m close ABOVE 84,123.47 clearing 3-tap Equal Highs (84,122.43) and 15M ORB High (84,082.51)",
+    "tp": "84,250 / 84,400",
+    "sl": "84,040",
+    "status": "na",
+    "spread": "Buy 84,100 CE + Sell 84,300 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-07T10:31:21+05:30",
+    "timeDisplay": "10:31 AM, Dec 07",
+    "price": "83885.32",
+    "bias": "bearish",
+    "behavior": "[MON 10:31] [S1]: Test of 83,885.32-83,889.87 Bearish Supply Base with 5m bearish rejection closing below 83,865",
+    "tp": "83,785 / 83,715",
+    "sl": "83,935",
+    "status": "na",
+    "spread": "Buy 83,900 PE + Sell 83,700 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-07T10:31:21+05:30",
+    "timeDisplay": "10:31 AM, Dec 07",
+    "price": "83713.42",
+    "bias": "bearish",
+    "behavior": "[MON 10:31] [S2]: Sustained 5m close BELOW 83,713.42 Macro Day Low confirming SSL breakdown toward 83,566.65",
+    "tp": "83,610 / 83,566",
+    "sl": "83,785",
+    "status": "na",
+    "spread": "Buy 83,700 PE + Sell 83,500 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-07T09:33:45+05:30",
     "timeDisplay": "09:33 AM, Dec 07",
     "price": "83550",
@@ -915,6 +963,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261207_103132",
+    "timestamp": "2026-12-07T10:31:32+05:30",
+    "timeDisplay": "10:31 AM, Dec 07",
+    "spot": "83877.79",
+    "trigger": "Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (10:30 AM IST - Dec 07, 2026 | Spot: 83877.79 | Trigger: Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Primary Chop Band (83,844.54 - 83,954.05): Spot (83,877.79) is trading inside the equilibrium overlap between the 2H Swing-EQ (83,844.54), Macro 50% Daily Equilibrium (83,918.45), and 1H Consolidation Micro-EQ (83,954.05).\n- Parabolic Supply Cap (83,885.32 - 83,889.87): Immediate overhead Bearish Supply Base (origin of the -213.38 flush) sits directly above current spot, creating two-sided wick risk inside the 15M ORB (83,796.74 - 84,082.51).\n- No-Trade Directive: Avoid fresh naked option buying between 83,845 and 83,955 until price either rejects cleanly from the 83,885-83,890 supply base or sweeps and reclaims the range extremes.\n\n4. High Momentum / Explosive Zones:\n- Bullish Spring Reclaim (Sweep & Reclaim of 83,785.67 SSL / 83,796.74 ORB Low): A Judas sweep below the 2-tap Equal Lows at 83,785.67 (holding above Day Low 83,713.42) followed by a strong 5m close back above 83,800 traps late breakdown sellers and fuels a mean-reversion squeeze toward 83,885 and 83,954.\n- Bullish Breakout Expansion (Sustained 5m Close Above 84,082.51 ORB High & 84,123.47 BSL): Acceptance above the 3-tap Equal Highs (BSL) at 84,122.43-84,123.47 triggers stop-hunt absorption and range-seller short covering toward 84,250 and 84,400.\n- Bearish Supply Rejection (Rejection at 83,885.32 - 83,889.87 Parabolic Ignition OB): Testing into the 83,885.32-83,889.87 Bearish Supply Base with a 5m rejection wick or bearish engulfing close below 83,865 confirms institutional distribution back toward 83,785.67 and 83,713.42.\n- Bearish Breakdown Flush (Sustained 5m Close Below 83,713.42 Day Low): A clean 5m close beneath the Macro Day Low (83,713.42) invalidates the 1H consolidation shelf and accelerates downside liquidity delivery toward the 2H Swing Range Low at 83,566.65.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (SSL Judas Sweep & Reclaim): Liquidity sweep below 83,785.67 Equal Lows (without closing below 83,713.42) followed by a 5m bullish close back above 83,800 (15M ORB Low reclaim). | TP: 83,885 / 83,954 | SL: 83,710 | 💡 Buy 83,800 CE + Sell 84,000 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (ORB High & BSL Breakout): Sustained 5m close ABOVE 84,123.47 clearing the 3-tap Equal Highs (84,122.43) and 15M ORB High (84,082.51) with expanding momentum. | TP: 84,250 / 84,400 | SL: 84,040 | 💡 Buy 84,100 CE + Sell 84,300 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Parabolic Supply OB Rejection): Price probes into 83,885.32-83,889.87 Bearish Supply Base and prints a 5m bearish rejection candle closing below 83,865. | TP: 83,785 / 83,715 | SL: 83,935 | 💡 Buy 83,900 PE + Sell 83,700 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (Day Low Breakdown Flush): Sustained 5m close BELOW 83,713.42 Macro Day Low confirming SSL breakdown and continuation toward 2H Swing Low. | TP: 83,610 / 83,566 | SL: 83,785 | 💡 Buy 83,700 PE + Sell 83,500 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261207_093355",
     "timestamp": "2026-12-07T09:33:55+05:30",
     "timeDisplay": "09:33 AM, Dec 07",
