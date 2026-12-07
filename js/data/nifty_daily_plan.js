@@ -1,6 +1,54 @@
 window.dailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-07T09:33:51+05:30",
+    "timeDisplay": "09:33 AM, Dec 07",
+    "price": "25700",
+    "bias": "bullish",
+    "behavior": "[MON 09:33] [B1]: Pullback to 25,700\u201325,720 Friday close demand with 5m bullish confirmation after 15m ORB close",
+    "tp": "25,800 / 25,880",
+    "sl": "25,645",
+    "status": "na",
+    "spread": "Buy 25,700 CE + Sell 25,750 CE (Next Wk) | R:R: ~1.75 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-07T09:33:51+05:30",
+    "timeDisplay": "09:33 AM, Dec 07",
+    "price": "25895",
+    "bias": "bullish",
+    "behavior": "[MON 09:33] [B2]: Sustained 5m close ABOVE 25,895 and 15m ORB High with expanding futures volume confirming Dec 1 supply absorption",
+    "tp": "25,990 / 26,075",
+    "sl": "25,825",
+    "status": "na",
+    "spread": "Buy 25,900 CE + Sell 25,950 CE (Next Wk) | R:R: ~2.50 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-07T09:33:51+05:30",
+    "timeDisplay": "09:33 AM, Dec 07",
+    "price": "25800",
+    "bias": "bearish",
+    "behavior": "[MON 09:33] [S1]: Rejection from 25,870\u201325,895 supply with 5m close BELOW 25,800 and 15m ORB Low on expanding red volume",
+    "tp": "25,720 / 25,650",
+    "sl": "25,865",
+    "status": "na",
+    "spread": "Buy 25,800 PE + Sell 25,750 PE (Next Wk) | R:R: ~0.88 | Risk: ~9.3% | TP1: +12.5% | TP2: +25.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-07T09:33:51+05:30",
+    "timeDisplay": "09:33 AM, Dec 07",
+    "price": "25645",
+    "bias": "bearish",
+    "behavior": "[MON 09:33] [S2]: Sustained 5m close BELOW 25,645 confirming loss of Dec 3 close support and bearish continuation",
+    "tp": "25,540 / 25,460",
+    "sl": "25,710",
+    "status": "na",
+    "spread": "Buy 25,650 PE + Sell 25,600 PE (Next Wk) | R:R: ~2.33 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-04T15:46:08+05:30",
     "timeDisplay": "03:46 PM, Dec 04",
     "price": "25676.6",
@@ -1827,6 +1875,15 @@ window.dailyPlanData = [
 
 window.dailyPlanSummary = [
 {
+    "id": "NIFTY_20261207_093358",
+    "timestamp": "2026-12-07T09:33:58+05:30",
+    "timeDisplay": "09:33 AM, Dec 07",
+    "spot": "3750",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "AI Pre-Market Briefing",
+    "text": "**Daily Market Bias:** ⚪ NEUTRAL (Cautious Bullish above `25,820` / Fade-Risk into `25,890–25,950` Supply) | **Bias Score:** `52 / 100` | **Bias Invalidation Floor:** `25,640` (Spot)\n**Tactical Directives:** Wait for the 15-minute Opening Range (`09:15–09:30 AM`) to close before initiating any directional or reversal entry due to the large implied gap-up (`~170–190 pts` via GIFT Nifty `25,870–25,890`). Avoid chasing into overhead Dec 1 supply (`25,893–26,077`) without volume-backed absorption.\n\n1. Global Market Sentiment:\n- US equities closed sharply lower on Friday, dragged down by heavy technology and AI capex-related selling despite soft labor data.\n- Dow Jones fell `402.42 pts (-0.79%)` to `50,760.79–50,775.45`, S&P 500 dropped `-1.47%` to `7,297.07`, and Nasdaq Composite tumbled `-2.37%` (`~586 pts`) to `24,186.78`.\n- Asian markets are trading mixed-to-cautious on Monday morning (`2026-12-07`), with Nikkei 225 near `59,899.07` (down from `60,355.85`) and Hang Seng weaker near `22,265.94` (prev `22,902.43`) as regional tech tracks Wall Street's sell-off.\n- Overall global risk sentiment is **cautiously risk-off** ahead of the US Federal Reserve policy meeting (`Dec 8–9, 2026`), though domestic Indian cues are attempting to decouple.\n\n2. Overnight Market Moves:\n- **GIFT Nifty:** Trading around `25,870–25,890` pre-market, signaling a strong `~170–190 pt` gap-up over Friday's NIFTY 50 spot close (`25,698.90`).\n- **Gold:** Spot gold pulled back nearly `1%` toward `$3,750–$3,755` in early Asian trade (`GC=F` futures near `$3,791.20`), pressured by a firmer US Dollar Index (`DXY ~105.01`, prev `104.72`) and elevated real yields.\n- **Crude Oil:** Slipped for a third consecutive session, with WTI (`CL=F`) trading around `$83.10–$84.30/bbl` and Brent near `$91.60–$92.60/bbl` as resilient Middle East loadings and rising US inventories eased supply fears.\n- **USD/INR:** Rupee weakened toward `92.89` (prev `92.27`) amid dollar strength (`DXY 105.01`) and FII outflows.\n- **India VIX:** Eased to `15.10` (prev close `15.77`), indicating moderate but contained implied volatility heading into Tuesday's weekly expiry.\n\n3. Major News & Events:\n- **RBI Monetary Policy Fallout:** Domestic markets continue to digest the RBI MPC's `50 bps` repo rate hike to `6.0%`, paired with an upward FY27 growth revision and a cautious inflation stance.\n- **US FOMC Meeting (`Dec 8–9, 2026`):** Markets are bracing for the Fed's final policy decision of the year following Friday's unexpectedly weak November US nonfarm payrolls report, with US CPI data also due later this week.\n- **Institutional Flows:** FIIs remained net sellers (`~₹456 Cr` provisional), while DIIs continued to absorb supply as net buyers, cushioning downside dips.\n\n4. NIFTY Analysis & Key Levels:\n- **Previous Day's Price Action (`2026-12-04`):** NIFTY 50 opened at `25,677.65`, swept liquidity down to `25,457.15`, and staged a recovery to `25,802.65` before closing `+50.40 pts (+0.20%)` at `25,698.90`, snapping a three-day losing streak.\n- **Current Market Structure:** Short-term structure has been trapped in a multi-day range (`25,457–25,820`) below the Dec 1 breakdown zone (`25,864–26,077`). A pre-market gap-up toward `25,870–25,890` places price directly into the Dec 1 close (`25,893.25`) and the upper supply boundary.\n- **Higher Timeframe (1H / Daily) Extreme Extension Targets:** Upside extreme extension sits at `26,077.15` (Dec 1 Swing High) and `26,150+` (macro supply/extension). Downside extreme extension sits at `25,343.85` (Nov 30 Swing Low) and the `25,054–25,144` macro daily demand base.\n- **Liquidity Zones:** Sell-side liquidity (SSL) rests below `25,457–25,480` (Dec 3–4 lows) and `25,344`. Buy-side liquidity (BSL) rests above `25,820` (Dec 3 high) and `26,077` (Dec 1 high).\n- **Bullish Scenario:** If NIFTY holds above `25,820` after the 15-min Opening Range (`09:15–09:30 AM`) and reclaims `25,895` with expanding futures volume, short-covering can drive price toward `25,992` and `26,077`.\n- **Bearish Scenario:** If the gap-up into `25,870–25,895` fails to hold and price breaks back below `25,800` / 15-min ORB Low, expect a gap-fill rotation toward `25,700` and `25,648`.\n\n| Level | Type (Support/Resistance/Liquidity) | Logic & Significance |\n|---|---|---|\n| 🔴 26,077 | Resistance / HTF BSL | Dec 1 Swing High & major HTF extreme extension target |\n| 🔴 25,992 | Resistance / Supply | Nov 30 Swing High & psychological 26,000 magnet zone |\n| 🟢 25,895 | Breakout Resistance / Supply | Dec 1 Close (`25,893.25`) & GIFT Nifty gap-up zone; acceptance above triggers squeeze |\n| ⚪ 25,820 | Pivot / Range High | Dec 3–4 multi-day resistance ceiling (`25,802–25,820`); key bull/bear battleground |\n| 🟢 25,700 | Support / Gap-Fill | Friday (`2026-12-04`) Spot Close (`25,698.90`); primary gap-fill demand |\n| 🔴 25,648 | Breakdown Support | Dec 3 Close (`25,648.50`) & Bias Invalidation Floor; loss opens `25,536` |\n| ⚪ 25,457 | Major Support / SSL | Friday (`2026-12-04`) Swing Low & multi-day sell-side liquidity pool |\n| 🟢 25,344 | HTF Demand / Extreme Target | Nov 30 Swing Low & macro demand base |\n\n5. SMC & Session Liquidity Confluence:\n- **Liquidity:** Friday's dip to `25,457.15` swept the Dec 3 low (`25,480.75`), engineering a clean SSL sweep before closing at `25,698.90`. Today's implied gap-up toward `25,870–25,890` directly targets the BSL resting above `25,802–25,820`.\n- **Order Blocks & FVGs:** A bearish 1H/Daily Supply / Order Block sits between `25,893` and `26,033` (Dec 1 breakdown origin). On a gap-up open, an unmitigated opening FVG will form between `25,700` and `25,864`, acting as a magnet if buyers fail to defend `25,820`.\n- **BOS / CHoCH:** A sustained 15m/1H close above `25,895` confirms a bullish Change of Character (CHoCH) / Break of Structure (BOS) out of the 3-day range. Conversely, a 5m/15m CHoCH back below `25,800` signals a liquidity-sweep trap (bull trap) and shifts control back to sellers.\n- **Premium / Discount:** At `25,870–25,890`, price opens in deep **Premium** relative to the `25,457–25,820` range; longs require either a pullback to Discount/Equilibrium (`25,700–25,740`) or confirmed breakout acceptance above `25,895`.\n\n6. 5-Min / 15-Min Action Plan & Index Triggers:\n- [B1] BUY Setup 1 (Gap-Fill Pullback & Demand Bounce): Wait for 15-min Opening Range (`09:15–09:30 AM`) close; buy on pullback to `25,700–25,720` forming a 5m bullish engulfing / hammer with rising futures volume (or break above 15m ORB High). | TP: `25,800 / 25,880` | SL: `25,645` | 💡 Buy 25,700 CE + Sell 25,750 CE (Next Wk) | R:R: ~1.75 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Supply Absorption & Breakout Squeeze): Sustained 5m close ABOVE `25,895` (and above 15m ORB High) with strong futures volume confirming Dec 1 supply absorption. | TP: `25,990 / 26,075` | SL: `25,825` | 💡 Buy 25,900 CE + Sell 25,950 CE (Next Wk) | R:R: ~2.50 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Gap-Up Exhaustion / ORB Rejection): Price rejects `25,870–25,895` supply and closes a 5m candle firmly BELOW `25,800` (and below 15m ORB Low) with expanding red futures volume. | TP: `25,720 / 25,650` | SL: `25,865` | 💡 Buy 25,800 PE + Sell 25,750 PE (Next Wk) | R:R: ~0.88 | Risk: ~9.3% | TP1: +12.5% | TP2: +25.0%.\n- [S2] SELL Setup 2 (Invalidation Floor Breakdown): Sustained 5m close BELOW `25,645` after failed gap-fill support, confirming bearish continuation into lower liquidity. | TP: `25,540 / 25,460` | SL: `25,710` | 💡 Buy 25,650 PE + Sell 25,600 PE (Next Wk) | R:R: ~2.33 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%.\n- [High Momentum / Explosive Zone] (Breakout Above `25,895` Spot): Clearing the Dec 1 close (`25,893.25`) forces trapped shorts from `25,800–25,850` to cover, accelerating momentum toward `25,992` and `26,077`.\n- [High Momentum / Explosive Zone] (Breakdown Below `25,645` Spot): Losing the Dec 3 close (`25,648.50`) invalidates Friday's recovery and triggers rapid long unwinding toward `25,536` and `25,457`.\n- [Extreme Gap Contingency Plan] (Gap-Up >150 pts into `25,870–25,890`): Strictly enforce the **15-Minute Opening Range Filter Rule** — NEVER take a reversal trade on the 09:25 AM candle; wait for the `09:15–09:30 AM` 15m candle to close. Only go long above the 15m ORB High with volume; if price rejects below the 15m ORB High and breaks the 15m ORB Low, treat it as a gap-fill fade toward `25,700`.\n- [No-Trade Zone] (`25,740–25,815` Chop Band): Avoid initiating fresh option buys inside `25,740–25,815` if price stalls sideways post-open with declining futures volume.\n\n7. Risk Warning:\n- **Expiry Dynamics:** Today (`2026-12-07`) is NOT an expiry day; NIFTY weekly expiry is tomorrow (**Tuesday, 2026-12-08**), so Monday afternoon theta decay will accelerate on current-week contracts if price consolidates in a narrow range.\n- **VIX & Global Event Risk:** India VIX is moderate at `15.10`, while global tech weakness (`Nasdaq -2.37%`) and the upcoming US FOMC meeting (`Dec 8–9`) can trigger sudden intraday reversals and stop-hunting wicks.\n- **Gap-Up Trap Risk:** Buying naked OTM calls at the open into a `~170–190 pt` gap-up right beneath `25,893–26,033` supply carries severe mean-reversion and IV-crush risk; strictly wait for 15m ORB confirmation and use defined-risk spreads."
+  },
+  {
     "id": "NIFTY_20261204_154610",
     "timestamp": "2026-12-04T15:46:10+05:30",
     "timeDisplay": "03:46 PM, Dec 04",
