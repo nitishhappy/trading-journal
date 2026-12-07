@@ -1,6 +1,7 @@
 import { state } from '../state.js';
 import { updateStock, deleteStock, addStocksBatch, deleteStocksBatch, loadStocksObservations, saveStocksObservations, updateStocksBatch, cleanDuplicatesAndSources } from '../services/stocks.js';
 import { showToast } from '../utils/toast.js';
+import { linkifyText } from '../utils/image.js';
 
 let hasAutoSynced = false;
 let hasCleaned = false;
@@ -50,7 +51,7 @@ export function renderStocksObservations() {
 
     li.innerHTML = `
       <span class="observation-bullet">•</span>
-      <span class="observation-text">${escapeHtml(bulletText)}</span>
+      <span class="observation-text">${linkifyText(bulletText)}</span>
       <div class="observation-actions">
         <button class="btn-obs-action btn-obs-edit" title="Edit Bullet">✏️</button>
         <button class="btn-obs-action btn-obs-delete" title="Delete Bullet">🗑</button>
@@ -111,7 +112,10 @@ export function renderStocksObservations() {
       });
     };
 
-    textEl.addEventListener("click", enterEditMode);
+    textEl.addEventListener("click", (e) => {
+      if (e.target.closest("a")) return;
+      enterEditMode();
+    });
     editBtn.addEventListener("click", enterEditMode);
 
     deleteBtn.addEventListener("click", () => {

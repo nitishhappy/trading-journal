@@ -441,10 +441,11 @@ export function createObsCard(obs, idx) {
   // 1. Mount link previews (TradingView charts, Drive snapshots, Instagram, YouTube)
   wrap.querySelectorAll(".link-preview-mount").forEach((mount) => {
     const url = mount.dataset.url;
+    const linkName = mount.dataset.name || "";
     const link = mount.previousElementSibling;
     const hasPreview = buildLinkPreviewIfApplicable(url, mount, () => {
       if (link) link.classList.remove("hidden");
-    });
+    }, linkName);
     if (hasPreview && link) {
       link.classList.add("hidden");
     } else if (!hasPreview) {
