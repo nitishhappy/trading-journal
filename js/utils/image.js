@@ -349,7 +349,7 @@ export function buildDriveVideoEmbed(fileId, container, apiKey) {
   tryNextSource();
 }
 
-export async function buildDriveFilePreview(fileId, container, onFail) {
+export async function buildDriveFilePreview(fileId, container, onFail, linkName = "") {
   let isVideo = false;
   let apiKey = null;
 
@@ -388,13 +388,13 @@ export async function buildDriveFilePreview(fileId, container, onFail) {
       imgEl.style.cursor = "zoom-in";
       imgEl.addEventListener("click", (e) => {
         e.stopPropagation();
-        openLightbox([finalSrc], 0);
+        openLightbox([linkName ? { src: finalSrc, title: linkName } : finalSrc], 0);
       });
     }
   }, onFail);
 }
 
-export async function buildDriveFolderPreview(folderId, container, onFail) {
+export async function buildDriveFolderPreview(folderId, container, onFail, linkName = "") {
   container.innerHTML = `<div class="drive-folder-loading">Loading Drive folder images...</div>`;
 
   const apiKey = await loadGoogleApiKey();
@@ -455,8 +455,8 @@ export async function buildDriveFolderPreview(folderId, container, onFail) {
             const loadedImgs = Array.from(grid.querySelectorAll(".drive-link-preview"))
               .filter((im) => !im.classList.contains("hidden") && im.src);
             const idx = loadedImgs.indexOf(imgEl);
-            const srcs = loadedImgs.map((im) => im.src);
-            if (srcs.length > 0) openLightbox(srcs, Math.max(idx, 0));
+            const items = loadedImgs.map((im) => (linkName ? { src: im.src, title: linkName } : im.src));
+            if (items.length > 0) openLightbox(items, Math.max(idx, 0));
           });
         }
       }, null);
@@ -471,17 +471,57 @@ export async function buildDriveFolderPreview(folderId, container, onFail) {
   }
 }
 
-export function buildLinkPreviewIfApplicable(url, container, onFail) {
+export function linkifyText(text) {
+  const escaped = escapeHtml(text || "");
+  return escaped.replace(/(https?:\/\/[^\s<>"']+|www\.[^\s<>"']+)/gi, (match) => {
+    let urlPart = match;
+    let trailing = "";
+    const trailingMatch = urlPart.match(/[.,;!?]+$/);
+    if (trailingMatch) {
+      trailing = trailingMatch[0];
+      urlPart = urlPart.slice(0, -trailing.length);
+    }
+    if (!urlPart) return match;
+    const href = /^www\./i.test(urlPart) ? `https://${urlPart}` : urlPart;
+    return `<a href="${href}" target="_blank" rel="noopener noreferrer" class="obs-inline-link">${urlPart}</a>${trailing}`;
+  });
+}
+
+export function normalizeLinkItem(item) {
+  if (typeof item === "string") {
+    const url = item.trim();
+    return url ? { url, name: "" } : null;
+  }
+  if (item && typeof item === "object") {
+    const url = String(item.url || "").trim();
+    const name = String(item.name || "").trim();
+    return url ? { url, name } : null;
+  }
+  return null;
+}
+
+export function getLinkUrl(item) {
+  if (typeof item === "string") return item;
+  if (item && typeof item === "object" && item.url) return String(item.url);
+  return "";
+}
+
+export function getLinkName(item) {
+  if (item && typeof item === "object" && item.name) return String(item.name).trim();
+  return "";
+}
+
+export function buildLinkPreviewIfApplicable(url, container, onFail, linkName = "") {
   if (isGoogleDriveUrl(url)) {
     const parsed = extractDriveFileId(url);
     if (!parsed) return false;
 
     if (parsed.isFolder) {
-      buildDriveFolderPreview(parsed.id, container, onFail);
+      buildDriveFolderPreview(parsed.id, container, onFail, linkName);
       return true;
     }
 
-    buildDriveFilePreview(parsed.id, container, onFail);
+    buildDriveFilePreview(parsed.id, container, onFail, linkName);
     return true;
   }
 
@@ -494,7 +534,7 @@ export function buildLinkPreviewIfApplicable(url, container, onFail) {
         imgEl.style.cursor = "zoom-in";
         imgEl.addEventListener("click", (e) => {
           e.stopPropagation();
-          openLightbox([finalSrc], 0);
+          openLightbox([linkName ? { src: finalSrc, title: linkName } : finalSrc], 0);
         });
       }
     }, onFail);
@@ -524,15 +564,17 @@ export function buildLinkPreviewIfApplicable(url, container, onFail) {
 
 export function buildLinksSection(links) {
   if (!links || links.length === 0) return "";
+  const normalized = links.map(normalizeLinkItem).filter(Boolean);
+  if (normalized.length === 0) return "";
 
   return `
     <div class="entry-links-section">
-      ${links.map((url) => `
+      ${normalized.map(({ url, name }) => `
         <div class="entry-link-row">
           <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="entry-link-anchor tile-link">
             Link: ${escapeHtml(url)}
           </a>
-          <div class="link-preview-mount" data-url="${escapeHtml(url)}"></div>
+          <div class="link-preview-mount" data-url="${escapeHtml(url)}" data-name="${escapeHtml(name)}"></div>
         </div>
       `).join("")}
     </div>
@@ -540,14 +582,15 @@ export function buildLinksSection(links) {
 }
 
 export function getObservationLinks(obs) {
-  return obs && obs.links && obs.links.length > 0 ? obs.links : (obs && obs.link ? [obs.link] : []);
+  const raw = obs && obs.links && obs.links.length > 0 ? obs.links : (obs && obs.link ? [obs.link] : []);
+  return raw.map(normalizeLinkItem).filter(Boolean);
 }
 
 export function buildLinksFragment(obs, linkClass = "tile-link") {
   const frag = document.createDocumentFragment();
-  const urls = getObservationLinks(obs);
+  const items = getObservationLinks(obs);
 
-  urls.forEach((url) => {
+  items.forEach(({ url, name }) => {
     const linkEl = document.createElement("a");
     linkEl.className = linkClass;
     linkEl.href = url;
@@ -560,7 +603,7 @@ export function buildLinksFragment(obs, linkClass = "tile-link") {
     previewMount.className = "link-preview-mount";
     const hasPreview = buildLinkPreviewIfApplicable(url, previewMount, () => {
       linkEl.classList.remove("hidden");
-    });
+    }, name);
 
     if (hasPreview) {
       linkEl.classList.add("hidden");
@@ -631,7 +674,7 @@ export function renderTile(obs) {
       <div class="tile-body${!hasImage && !hasLink ? " fill-text" : ""}">
         <div class="tile-header-row">
           <span class="tile-serial" data-serial-for="${escapeHtml(obs.id)}"></span>
-          <div class="tile-text">${escapeHtml(obs.text || "(no text)")}</div>
+          <div class="tile-text">${obs.text ? linkifyText(obs.text) : "(no text)"}</div>
           <span class="expand-chevron">▾</span>
         </div>
         ${

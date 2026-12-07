@@ -325,7 +325,7 @@
 //     if (q) {
 //       const textMatch = (o.text || "").toLowerCase().includes(q);
 //       const tagMatch = (o.tags || []).some((t) => t.toLowerCase().includes(q));
-//       const linkMatch = (o.links || []).some((l) => l.toLowerCase().includes(q)) || (o.link || "").toLowerCase().includes(q);
+//       const linkMatch = (o.links || []).some((l) => getLinkUrl(l).toLowerCase().includes(q) || getLinkName(l).toLowerCase().includes(q)) || (o.link || "").toLowerCase().includes(q);
 //       const dateMatch = o.createdAt 
 //         ? getLocalDateKey(o.createdAt.toDate ? o.createdAt.toDate() : new Date(o.createdAt)).includes(q) 
 //         : false;
@@ -824,7 +824,7 @@ import { state } from '../state.js';
 import { db } from '../firebase-init.js';
 import { showToast } from '../utils/toast.js';
 import { getLocalDateKey, formatDateHeader, computeStreak } from '../utils/date.js';
-import { renderTile, escapeHtml, attachImagePaste, getImageFromClipboardEvent, resizeImageToBase64, buildLinkPreviewIfApplicable, openGoogleDocViewer } from '../utils/image.js';
+import { renderTile, escapeHtml, attachImagePaste, getImageFromClipboardEvent, resizeImageToBase64, buildLinkPreviewIfApplicable, openGoogleDocViewer, normalizeLinkItem, getLinkUrl, getLinkName } from '../utils/image.js';
 import { saveObservation, deleteObservation, addCustomFolder, suggestCategory } from '../services/observations.js';
 import { openLightbox } from './common.js';
 
@@ -1144,7 +1144,7 @@ export function renderFeed() {
     if (q) {
       const textMatch = (o.text || "").toLowerCase().includes(q);
       const tagMatch = (o.tags || []).some((t) => t.toLowerCase().includes(q));
-      const linkMatch = (o.links || []).some((l) => l.toLowerCase().includes(q)) || (o.link || "").toLowerCase().includes(q);
+      const linkMatch = (o.links || []).some((l) => getLinkUrl(l).toLowerCase().includes(q) || getLinkName(l).toLowerCase().includes(q)) || (o.link || "").toLowerCase().includes(q);
       const dateMatch = o.createdAt 
         ? getLocalDateKey(o.createdAt.toDate ? o.createdAt.toDate() : new Date(o.createdAt)).includes(q) 
         : false;
@@ -1184,10 +1184,11 @@ function attachFeedTileListeners() {
 
   document.querySelectorAll(".tile .link-preview-mount").forEach((mount) => {
     const url = mount.dataset.url;
+    const linkName = mount.dataset.name || "";
     const link = mount.previousElementSibling;
     const hasPreview = buildLinkPreviewIfApplicable(url, mount, () => {
       if (link) link.classList.remove("hidden");
-    });
+    }, linkName);
     if (hasPreview && link) {
       link.classList.add("hidden");
     } else {
@@ -1496,15 +1497,28 @@ function createObsEntry() {
 
   // Links
   const linksList = entry.querySelector(".obs-links-list");
+  const linkNameInput = entry.querySelector(".obs-link-name-input");
   const linkInput = entry.querySelector(".obs-link-input");
   const linkAddBtn = entry.querySelector(".obs-link-add-btn");
   const addLink = () => {
     const url = linkInput.value.trim();
     if (!url) return;
-    renderEntryLinks(linksList, [...getEntryLinks(linksList), url]);
+    const name = linkNameInput ? linkNameInput.value.trim() : "";
+    const item = name ? { url, name } : url;
+    renderEntryLinks(linksList, [...getEntryLinks(linksList), item]);
     linkInput.value = "";
+    if (linkNameInput) linkNameInput.value = "";
   };
   linkAddBtn.addEventListener("click", addLink);
+  if (linkNameInput) {
+    linkNameInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        if (linkInput.value.trim()) addLink();
+        else linkInput.focus();
+      }
+    });
+  }
   linkInput.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       e.preventDefault();
@@ -1705,21 +1719,29 @@ function attachTagAutocomplete(entry) {
 }
 
 function getEntryLinks(container) {
-  return [...container.querySelectorAll(".obs-modal-link-text")].map((el) => el.textContent);
+  return [...container.querySelectorAll(".obs-modal-link-row")].map((row) => {
+    const url = row.dataset.url || "";
+    const name = (row.dataset.name || "").trim();
+    return name ? { url, name } : url;
+  }).filter((item) => (typeof item === "string" ? !!item : !!item.url));
 }
 
 function renderEntryLinks(container, links) {
   container.innerHTML = "";
-  links.forEach((url, i) => {
+  const normalized = (links || []).map(normalizeLinkItem).filter(Boolean);
+  normalized.forEach(({ url, name }, i) => {
     const div = document.createElement("div");
     div.className = "obs-modal-link-row";
+    div.dataset.url = url;
+    div.dataset.name = name;
     div.innerHTML = `
-      <span class="obs-modal-link-text">${escapeHtml(url)}</span>
+      ${name ? `<span class="obs-modal-link-name" title="${escapeHtml(name)}">${escapeHtml(name)}</span>` : ""}
+      <span class="obs-modal-link-text" title="${escapeHtml(url)}">${escapeHtml(url)}</span>
       <button type="button" class="icon-btn remove-link-btn" data-index="${i}">✕</button>
     `;
     div.querySelector(".remove-link-btn").addEventListener("click", () => {
-      links.splice(i, 1);
-      renderEntryLinks(container, links);
+      normalized.splice(i, 1);
+      renderEntryLinks(container, normalized);
     });
     container.appendChild(div);
   });
@@ -1848,7 +1870,7 @@ async function saveModalObservation(addAnother) {
   const data = {
     text,
     links,
-    link: links[0] || "", // fallback compatibility
+    link: links[0] ? getLinkUrl(links[0]) : "", // fallback compatibility
     tags,
     folder,
     priority,

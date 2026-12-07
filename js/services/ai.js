@@ -2,6 +2,7 @@ import { state } from '../state.js';
 import { db } from '../firebase-init.js';
 import { showToast } from '../utils/toast.js';
 import { getLocalDateKey, getDateKey } from '../utils/date.js';
+import { getLinkUrl, getLinkName } from '../utils/image.js';
 
 export const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
 export const GROQ_MODEL = "llama-3.3-70b-versatile"; // best free model on Groq for analysis
@@ -163,7 +164,14 @@ export async function generateCoachSummaryClient(apiKey, periodType) {
     const tags = (o.tags || []).join(", ");
     let entry = `[${date}] (${folder}, priority: ${priority}${tags ? ", tags: " + tags : ""})\n${o.text || ""}`;
     const obsLinks = (o.links && o.links.length > 0) ? o.links : (o.link ? [o.link] : []);
-    if (obsLinks.length > 0) entry += `\nLink${obsLinks.length > 1 ? "s" : ""}: ${obsLinks.join(", ")}`;
+    if (obsLinks.length > 0) {
+      const formattedLinks = obsLinks.map((l) => {
+        const url = getLinkUrl(l);
+        const name = getLinkName(l);
+        return name ? `${name}: ${url}` : url;
+      }).filter(Boolean);
+      if (formattedLinks.length > 0) entry += `\nLink${formattedLinks.length > 1 ? "s" : ""}: ${formattedLinks.join(", ")}`;
+    }
     return entry;
   });
 

@@ -212,7 +212,22 @@ function showLightboxImage(idx) {
   lightboxIndex = idx;
   lightboxRotation = 0;
   lightboxImg.style.transform = "rotate(0deg)";
-  lightboxImg.src = lightboxImages[idx];
+
+  const item = lightboxImages[idx];
+  const src = typeof item === "string" ? item : (item && item.src ? item.src : "");
+  const title = typeof item === "object" && item && item.title ? String(item.title).trim() : "";
+  lightboxImg.src = src;
+
+  const titleEl = document.getElementById("lightbox-title");
+  if (titleEl) {
+    if (title) {
+      titleEl.textContent = title;
+      titleEl.classList.remove("hidden");
+    } else {
+      titleEl.textContent = "";
+      titleEl.classList.add("hidden");
+    }
+  }
 
   const prev = document.getElementById("lightbox-prev");
   const next = document.getElementById("lightbox-next");

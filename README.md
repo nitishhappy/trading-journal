@@ -178,6 +178,14 @@ The app is static (HTML/CSS/JS) — no build step. Can be hosted on:
 
 ## Changelog
 
+### v2.3.100 - 07 Dec 2026 - Observation Link Names in Lightbox & Auto-Hyperlinked Observation Text
+- **Named Observation Links & Lightbox Header**:
+  - Added an optional **Link name** input (`.obs-link-name-input`) alongside the URL input in the observation create/edit modal ([index.html](index.html), [js/ui/dashboard.js](js/ui/dashboard.js)), storing `{ url, name }` objects in `obs.links` with full backward compatibility for legacy plain-string links.
+  - Added `#lightbox-title` in the image lightbox ([index.html](index.html), [js/ui/common.js](js/ui/common.js), [styles.css](styles.css)) so clicking a rendered preview image from a named link (Google Drive file/folder or TradingView snapshot) displays the assigned link name as the lightbox header (and hides it for unnamed/uploaded images).
+  - Updated `js/utils/image.js`, `js/ui/revision.js`, `js/ui/revision1.js`, `js/services/ai.js`, and `js/utils/export.js` to normalize `{ url, name }` link entries safely and include link names in search matching.
+- **Auto-Hyperlinked URLs in Observation Text**:
+  - Added `linkifyText()` in `js/utils/image.js` to safely HTML-escape observation notes and render `http://`, `https://`, and `www.` URLs as clickable hyperlinks (`target="_blank" rel="noopener noreferrer"`) in feed tiles, revision cards, and PDF exports.
+
 ### v2.3.99 - 11 Nov 2026 - S&P 500 Strict TradingView Feed & Timestamp Alignment Fix
 - **Enforced TradingView Single Source of Truth (`/api/marketCandles?symbol=SP500`)**:
   - Removed the Yahoo Finance `^GSPC` fallback from `api/marketCandles.js` for `SP500` when Firestore `sp500_candles` is stale (`> 45 min`), preventing RTH-only Yahoo candles from being stitched onto TradingView bars and causing price/EMA spikes.

@@ -4835,3 +4835,77 @@ button, a, input, select, textarea, .collapsible-header, .tab, .main-tab, .dash-
 }
 
 
+
+/* ===================== Lightbox Title & Link Enhancements ===================== */
+.lightbox-title {
+  position: absolute;
+  top: -44px;
+  left: 0;
+  right: 96px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 36px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+.obs-links-add-row {
+  flex-wrap: wrap;
+}
+
+.obs-links-add-row .obs-link-name-input {
+  flex: 0 1 180px;
+  min-width: 130px;
+}
+
+.obs-links-add-row .obs-link-input {
+  flex: 1 1 200px;
+}
+
+.obs-modal-link-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.obs-modal-link-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  background: rgba(59, 130, 246, 0.14);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 5px;
+  padding: 2px 7px;
+  flex-shrink: 0;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.obs-modal-link-text {
+  flex: 1;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--accent);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.obs-inline-link {
+  color: var(--accent);
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.obs-inline-link:hover {
+  opacity: 0.85;
+}

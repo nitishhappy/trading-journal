@@ -5,7 +5,7 @@ import { todayKey, getLocalDateKey } from '../utils/date.js';
 import { saveObservation } from '../services/observations.js';
 import { openLightbox } from './common.js';
 import { openEditModal } from './dashboard.js';
-import { buildImageGrid, buildLinksSection, buildLinkPreviewIfApplicable, buildLinksFragment, getObservationLinks, escapeHtml } from '../utils/image.js';
+import { buildImageGrid, buildLinksSection, buildLinkPreviewIfApplicable, buildLinksFragment, getObservationLinks, escapeHtml, linkifyText, getLinkUrl } from '../utils/image.js';
 import {
   revisionStage, revisionEmptyState, revisionEmptyText, revisionProgressText,
   revisionProgressFill, revisionResetBtn, revisionFolderSelect, revisionStarredToggle,
@@ -467,8 +467,13 @@ function buildRevisionCardFromWorkingBackup(obs, isTop) {
 
   const textEl = document.createElement("div");
   textEl.className = "revision-card-text";
-  textEl.textContent = obs.text || "(no text)";
-  if (!obs.text) textEl.style.color = "var(--text-dim)";
+  if (obs.text) {
+    textEl.innerHTML = linkifyText(obs.text);
+    textEl.querySelectorAll("a").forEach((a) => a.addEventListener("click", (e) => e.stopPropagation()));
+  } else {
+    textEl.textContent = "(no text)";
+    textEl.style.color = "var(--text-dim)";
+  }
   card.appendChild(textEl);
 
   if (hasLink) {
@@ -538,10 +543,12 @@ function buildRevisionCard(obs, isTop) {
   const links = obs.links && obs.links.length > 0 ? obs.links : (obs.link ? [obs.link] : []);
   if (links.length > 0) {
     linksHtml = `<div class="revision-links-section">`;
-    links.forEach((url) => {
+    links.forEach((item) => {
+      const url = getLinkUrl(item);
+      if (!url) return;
       linksHtml += `
         <div class="entry-link-row">
-          <a href="${url}" target="_blank" class="entry-link-anchor">🔗 ${url.length > 40 ? url.slice(0,37) + '...' : url}</a>
+          <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="entry-link-anchor">🔗 ${escapeHtml(url.length > 40 ? url.slice(0,37) + '...' : url)}</a>
         </div>
       `;
     });
@@ -558,7 +565,7 @@ function buildRevisionCard(obs, isTop) {
       <span class="priority-badge ${priorityClass}">${(obs.priority || "medium").toUpperCase()}</span>
     </div>
     <div class="revision-card-body">
-      <p class="revision-card-text">${note.replace(/\n/g, "<br>")}</p>
+      <p class="revision-card-text">${linkifyText(note).replace(/\n/g, "<br>")}</p>
       ${linksHtml}
       ${imagesHtml}
     </div>
@@ -618,7 +625,7 @@ function buildRevisionCardWithPreviews(obs, isTop) {
       <span class="priority-badge ${priorityClass}">${escapeHtml((obs.priority || "medium").toUpperCase())}</span>
     </div>
     <div class="revision-card-body">
-      <p class="revision-card-text">${escapeHtml(note).replace(/\n/g, "<br>")}</p>
+      <p class="revision-card-text">${linkifyText(note).replace(/\n/g, "<br>")}</p>
       ${linksHtml}
       ${imagesHtml}
     </div>
@@ -633,7 +640,7 @@ function buildRevisionCardWithPreviews(obs, isTop) {
     const link = mount.previousElementSibling;
     const hasPreview = buildLinkPreviewIfApplicable(mount.dataset.url, mount, () => {
       if (link) link.classList.remove("hidden");
-    });
+    }, mount.dataset.name || "");
     if (hasPreview && link) {
       link.classList.add("hidden");
     } else {

@@ -1836,6 +1836,7 @@
 
       <label>Web links (optional, multiple allowed)</label>
       <div class="obs-links-add-row">
+        <input type="text" class="obs-link-name-input" placeholder="Link name (optional)" />
         <input type="url" class="obs-link-input" placeholder="https://..." />
         <button type="button" class="btn-small btn-small-primary obs-link-add-btn">Add</button>
       </div>
@@ -2111,6 +2112,7 @@
   <!-- ===================== IMAGE LIGHTBOX ===================== -->
   <div id="lightbox" class="modal-overlay hidden">
     <div class="lightbox-content">
+      <div id="lightbox-title" class="lightbox-title hidden"></div>
       <button class="icon-btn lightbox-nav lightbox-prev hidden" id="lightbox-prev" aria-label="Previous image">‹</button>
       <img id="lightbox-img" alt="Full size" />
       <button class="icon-btn lightbox-nav lightbox-next hidden" id="lightbox-next" aria-label="Next image">›</button>

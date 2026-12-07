@@ -2,6 +2,7 @@ import { state } from '../state.js';
 import { db } from '../firebase-init.js';
 import { showToast } from './toast.js';
 import { getDateKey, todayKey } from './date.js';
+import { getLinkUrl, linkifyText } from './image.js';
 
 export async function recordBackupPerformed() {
   if (!state.currentUser) return;
@@ -115,7 +116,7 @@ export async function exportToCSV(filteredObs, filteredTrades) {
         o.starred ? "true" : "false",
         o.archived ? "true" : "false",
         o.text || "",
-        (o.links || []).join("; "),
+        (o.links || []).map(getLinkUrl).filter(Boolean).join("; "),
         (o.tags || []).join(", "),
         o.checklistScore !== undefined ? o.checklistScore : ""
       ]);
@@ -239,8 +240,8 @@ export function exportToPDF(filteredObs, filteredTrades) {
             <span><b>${getDateKey(d)} ${d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</b> | Folder: ${o.folder || "General"}</span>
             <span>Priority: ${o.priority || "medium"}${starredBadge}</span>
           </div>
-          <p style="margin: 8px 0; white-space: pre-wrap; font-size: 13px; line-height: 1.5;">${o.text || ""}</p>
-          ${o.links && o.links.length > 0 ? `<div style="font-size: 11px; color: #3b82f6; margin-top: 4px;">🔗 ${o.links.join(', ')}</div>` : ""}
+          <p style="margin: 8px 0; white-space: pre-wrap; font-size: 13px; line-height: 1.5;">${linkifyText(o.text || "")}</p>
+          ${o.links && o.links.length > 0 ? `<div style="font-size: 11px; color: #3b82f6; margin-top: 4px;">🔗 ${o.links.map(getLinkUrl).filter(Boolean).join(', ')}</div>` : ""}
           ${o.tags && o.tags.length > 0 ? `<div style="font-size: 11px; color: #10b981; margin-top: 4px;">Tags: ${o.tags.map(t => '#' + t).join(' ')}</div>` : ""}
           ${imagesCount ? `<div style="font-size: 11px; color: #6b7280; margin-top: 4px;">${imagesCount}</div>` : ""}
         </div>
