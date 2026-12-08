@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-08T13:31:43+05:30",
+    "timeDisplay": "01:31 PM, Dec 08",
+    "price": "84730",
+    "bias": "bullish",
+    "behavior": "[TUE 13:31] [B1]: Dip into 84,727.76 - 84,778.44 with 5m bullish rejection closing back above 84,780",
+    "tp": "84,979 / 85,011",
+    "sl": "84,680",
+    "status": "na",
+    "spread": "Buy 84,800 CE + Sell 85,000 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T13:31:43+05:30",
+    "timeDisplay": "01:31 PM, Dec 08",
+    "price": "85012",
+    "bias": "bullish",
+    "behavior": "[TUE 13:31] [B2]: Sustained 5m/15m close ABOVE 85,012 clearing the 84,996.46 - 85,011.27 Bearish Supply Base",
+    "tp": "85,150 / 85,231",
+    "sl": "84,940",
+    "status": "na",
+    "spread": "Buy 85,000 CE + Sell 85,200 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T13:31:43+05:30",
+    "timeDisplay": "01:31 PM, Dec 08",
+    "price": "84996",
+    "bias": "bearish",
+    "behavior": "[TUE 13:31] [S1]: Rejection at 84,979.08 - 85,011.27 (-140.39 flush origin) with 5m bearish close below 84,975",
+    "tp": "84,859 / 84,730",
+    "sl": "85,060",
+    "status": "na",
+    "spread": "Buy 85,000 PE + Sell 84,800 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T13:31:43+05:30",
+    "timeDisplay": "01:31 PM, Dec 08",
+    "price": "84727",
+    "bias": "bearish",
+    "behavior": "[TUE 13:31] [S2]: Sustained 5m/15m close BELOW 84,727 breaking the 1H/2H floor and 84,778.44 Daily EQ",
+    "tp": "84,554 / 84,330",
+    "sl": "84,810",
+    "status": "na",
+    "spread": "Buy 84,700 PE + Sell 84,500 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-08T10:30:43+05:30",
     "timeDisplay": "10:30 AM, Dec 08",
     "price": "84773",
@@ -1155,6 +1203,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261208_133145",
+    "timestamp": "2026-12-08T13:31:45+05:30",
+    "timeDisplay": "01:31 PM, Dec 08",
+    "spot": "84807.56",
+    "trigger": "Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (01:30 PM IST - Dec 08, 2026 | Spot: 84807.56 | Trigger: Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Strict Chop Corridor: `84,778.44 - 84,979.08` (centered around the 1H Consolidation Shelf 50% Micro-EQ at `84,859.49`, with Macro 50% Daily Equilibrium at `84,778.44` below and 2H 50% Swing-EQ at `84,979.08` above).\n- Price Action Context: Spot (`84,807.56` / Chart Sync `84,884.51`) is rotating inside the immediate 1H Consolidation Shelf (`84,727.76 - 84,991.21`) during a standard progressive auction without prominent double-tap stop clusters.\n- Execution Rule: Avoid mid-range option buying between `84,780` and `84,975` as theta decay and mean-reversion whipsaws around `84,859.49` dominate until Institutional Power Hour (13:30 - 15:30 IST) breaks either boundary.\n\n4. High Momentum / Explosive Zones:\n- Bullish Breakout Expansion (Above `85,011.27`): Clearing the 1H Consolidation Shelf High (`84,991.21`) and the Parabolic Ignition Bearish Supply Base (`84,996.46 - 85,011.27`, origin of the `-140.39` flush) invalidates overhead supply and opens an upside run toward the 2H Swing High (`85,230.41`) and Macro Day High (`85,230.97`).\n- Bearish Breakdown Acceleration (Below `84,727.76`): A decisive 5m/15m close below the shared 1H/2H range floor (`84,727.76`) and Macro 50% Daily Equilibrium (`84,778.44`) shifts structure back into the morning discount, targeting the 15M ORB High (`84,553.58`) and Macro Day Low (`84,325.91`).\n- Supply Rejection Trap (`84,979.08 - 85,011.27`): Confluence of the 2H 50% Swing-EQ (`84,979.08`), 1H Shelf High (`84,991.21`), and the `-140.39` flush origin (`84,996.46 - 85,011.27`) forms a high-probability institutional supply reaction zone if buyers fail to hold above `85,000`.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (1H Shelf Demand & Daily EQ Reclaim): Dip into `84,727.76 - 84,778.44` followed by a 5m bullish rejection candle closing back above `84,780` (holding `84,727.76`). | TP: `84,979 / 85,011` | SL: `84,680` | 💡 Buy 84,800 CE + Sell 85,000 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Parabolic Supply OB & 85,000 Breakout): Sustained 5m/15m close ABOVE `85,012` clearing the `84,996.46 - 85,011.27` Bearish Supply Base and `84,991.21` 1H Shelf High with expanding momentum. | TP: `85,150 / 85,231` | SL: `84,940` | 💡 Buy 85,000 CE + Sell 85,200 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Parabolic Ignition Supply OB Rejection): Rally into `84,979.08 - 85,011.27` (2H Swing-EQ & `-140.39` flush origin) printing a 5m bearish reversal/engulfing close below `84,975`. | TP: `84,859 / 84,730` | SL: `85,060` | 💡 Buy 85,000 PE + Sell 84,800 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (1H Consolidation Shelf Breakdown): Sustained 5m/15m close BELOW `84,727` breaking the `84,727.76` 1H/2H floor and `84,778.44` Daily Equilibrium. | TP: `84,554 / 84,330` | SL: `84,810` | 💡 Buy 84,700 PE + Sell 84,500 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261208_103046",
     "timestamp": "2026-12-08T10:30:46+05:30",
     "timeDisplay": "10:30 AM, Dec 08",
