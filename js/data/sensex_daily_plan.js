@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-08T09:17:34+05:30",
+    "timeDisplay": "09:17 AM, Dec 08",
+    "price": "84000",
+    "bias": "bullish",
+    "behavior": "[TUE 09:17] [B1]: Pullback into 83,950-84,050 FVG/Order Block with 5m bullish reclaim above 84,020",
+    "tp": "84,300 / 84,550",
+    "sl": "83,880",
+    "status": "na",
+    "spread": "Buy 84,000 CE + Sell 84,200 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T09:17:34+05:30",
+    "timeDisplay": "09:17 AM, Dec 08",
+    "price": "84550",
+    "bias": "bullish",
+    "behavior": "[TUE 09:17] [B2]: Sustained 5m close ABOVE 84,550 with expanding volume confirming absorption of PDH/Nov 26 supply",
+    "tp": "84,850 / 85,050",
+    "sl": "84,370",
+    "status": "na",
+    "spread": "Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T09:17:34+05:30",
+    "timeDisplay": "09:17 AM, Dec 08",
+    "price": "84520",
+    "bias": "bearish",
+    "behavior": "[TUE 09:17] [S1]: Liquidity sweep above 84,505-84,550 followed by 5m bearish CHoCH close back below 84,500",
+    "tp": "84,200 / 84,000",
+    "sl": "84,650",
+    "status": "na",
+    "spread": "Buy 84,500 PE + Sell 84,300 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T09:17:34+05:30",
+    "timeDisplay": "09:17 AM, Dec 08",
+    "price": "83700",
+    "bias": "bearish",
+    "behavior": "[TUE 09:17] [S2]: Decisive 5m close BELOW 83,690 (PDL) with expanding red volume confirming long unwinding",
+    "tp": "83,400 / 83,200",
+    "sl": "83,840",
+    "status": "na",
+    "spread": "Buy 83,700 PE + Sell 83,500 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-07T15:46:22+05:30",
     "timeDisplay": "03:46 PM, Dec 07",
     "price": "83820",
@@ -1059,6 +1107,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261208_091737",
+    "timestamp": "2026-12-08T09:17:37+05:30",
+    "timeDisplay": "09:17 AM, Dec 08",
+    "spot": "3808.80",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "AI Pre-Market Briefing",
+    "text": "1. Global Market Sentiment:\n- US Equities (Dec 7 Close): Wall Street closed sharply lower led by technology and AI weakness ahead of the US Federal Reserve monetary policy decision. The Nasdaq Composite dropped 1.49% to 23,826.04, the S&P 500 fell 1.02% to 7,222.54, and the Dow Jones Industrial Average declined 0.67% (-340.18 pts) to 50,420.61.\n- US Tech & Macro Drivers: Semiconductor stocks slumped (Philadelphia Semiconductor Index down ~4%) as Nvidia fell over 5% following a delayed 10-Q filing and internal control disclosures, while Tesla plunged over 10% after terminating SpaceX merger discussions.\n- Asian Markets (Pre-9:00 AM IST): Trading mixed with a cautious undertone. Japan's Nikkei 225 is down ~0.4% at 59,502.58, while Hong Kong's Hang Seng (+0.5% around 22,538.15), South Korea's Kospi (+0.75% to +1.2%), and Taiwan's Taiex (+0.7%) show selective resilience.\n- Overall Sentiment: Cautious Risk-Off globally due to US tech/Fed jitters, balanced domestically by strong institutional inflows and softer crude oil prices.\n\n2. Overnight Market Moves:\n- GIFT Nifty: Trading in positive territory around 26,020 - 26,028 (+0.06% to +0.09%), signaling a flat-to-mildly positive opening for Indian benchmarks.\n- BSE SENSEX (Previous Close - Dec 7): Closed up 681.19 points (+0.81%) at 84,478.13 (Day High: 84,505.04 | Day Low: 83,694.59 | Open: 83,941.63).\n- NIFTY 50 (Previous Close - Dec 7): Closed up 222.30 points (+0.87%) at 25,921.20.\n- Gold (COMEX): Well-supported around $3,808.80/oz on central bank buying and safe-haven demand amid equity volatility.\n- Crude Oil (WTI / Brent): WTI Crude trades softer near $81.28/bbl and Brent hovers below $90/bbl following IEA surplus forecasts—a macro positive for India as a net importer.\n- USD/INR & India VIX: USD/INR is steady near 92.49, while India VIX eased ~2.9% to 14.53, indicating subdued near-term domestic fear.\n\n3. Major News & Events:\n- Institutional Flows (Dec 7 Provisional): Both FIIs (+₹683.64 Cr) and DIIs (+₹3,344.60 Cr) were net buyers, delivering a combined net institutional inflow of +₹4,028.24 Cr.\n- Sectoral Leadership: Yesterday's rally was propelled by a sharp +4.62% surge in Nifty IT (Tech Mahindra, HCL Tech, TCS, Infosys), alongside strong participation in Metals and Pharma. Watch whether Indian IT holds gains today despite the overnight Nasdaq/Nvidia sell-off.\n- Key Macro Event Ahead: Market participants remain measured ahead of the US Federal Reserve rate decision, keeping aggressive overnight directional bets in check.\n\n4. SENSEX Analysis & Key Levels:\n- Previous Session Price Action: SENSEX staged a strong bullish expansion on Dec 7, rallying from an open of 83,941.63 to close near its intraday high at 84,478.13, reclaiming the Dec 1-2 supply zone and erasing the Dec 2-4 pullback.\n- Current Market Structure: Short-term structure has shifted bullish-to-neutral within a broader 83,000 - 85,021 consolidation band. Immediate upside faces a critical supply cluster at 84,505 - 84,552 (Dec 7 High & Nov 26 High), while 83,950 - 84,050 acts as the first demand cushion.\n- Higher Timeframe (1H / Daily) Extreme Extension Targets: Upside macro target sits at the Nov 30 swing high of 85,021.02 (and 85,250 extension above it). Downside macro demand rests at the Dec 4 swing low of 82,962.25 (and 82,700 deep liquidity base).\n- Bullish vs Bearish Scenarios: Acceptance above 84,550 opens a fast short-covering leg toward 84,850 and 85,021. Conversely, rejection at 84,505 - 84,550 on weak IT/global cues can trigger a mean-reversion rotation back toward 84,000 and 83,700.\n\n| Level | Type (Support/Resistance/Liquidity) | Logic & Significance |\n| :--- | :--- | :--- |\n| 🔴 85,021 | HTF Resistance / Swing High | Nov 30 major daily swing peak and buy-side liquidity pool; extreme upside extension target. |\n| 🔴 84,850 | Resistance / Supply Zone | Dec 1 breakdown origin and intermediate supply shelf before 85,000 psychological barrier. |\n| 🔴 84,550 | Resistance / Breakout Trigger | Confluence of Dec 7 High (84,505) and Nov 26 High (84,551.74); key bull-bear inflection wall. |\n| ⚪ 84,250 - 84,450 | Neutral / Chop Zone | Post-rally equilibrium and expected flat-open consolidation band; avoid premature entries inside. |\n| 🟢 84,000 | Support / Demand Zone | Psychological 84,000 round number and Dec 7 mid-session breakout base (83,950 - 84,050). |\n| 🟢 83,700 | Support / Breakdown Trigger | Confluence of Dec 7 Low (83,694.59) and Nov 26/30 demand floor (83,754 - 83,767). |\n| 🟢 83,200 | HTF Support / Liquidity Pool | Dec 2-3 swing lows (83,215 / 83,001) and Nov 27 low (83,208); deep downside target. |\n\n5. SMC & Session Liquidity Confluence:\n- Buy-Side & Sell-Side Liquidity: Tight buy-side liquidity (BSL) rests directly above 84,505 - 84,555 (Dec 7 & Nov 26 equal-ish highs). Sell-side liquidity (SSL) is stacked below 83,940 (Dec 7 open) and 83,694 (PDL).\n- Order Blocks & FVGs: Yesterday's impulsive rally left a 15-minute bullish Fair Value Gap (FVG) between 84,050 and 84,200, sitting atop an institutional demand Order Block around 83,900 - 84,020.\n- BOS / CHoCH: On the 15M/1H chart, clearing 84,178 (Dec 4 high) confirmed a bullish Break of Structure (BOS). Bears only regain short-term control via a 5M/15M Change of Character (CHoCH) below 83,940.\n- Premium vs Discount: At 84,478, SENSEX opens in the upper premium quadrant of its 82,962 - 85,021 two-week range, favoring either a confirmed breakout above 84,550 or a pullback into the 84,000 discount FVG before buying.\n\n6. 5-Min / 15-Min Action Plan & Index Triggers:\n- [High Momentum / Explosive Zone] (Sustained 5m close ABOVE 84,550): Clearing the Dec 7 and Nov 26 double-top supply wall triggers short-covering toward 84,850 - 85,021.\n- [High Momentum / Explosive Zone] (Decisive 5m close BELOW 83,690): Breaking Dec 7 Low voids yesterday's institutional accumulation and accelerates long unwinding toward 83,400 - 83,200.\n- [15-Min Opening Range Filter]: Do NOT take reversal trades on the 3rd 5-minute candle (09:25 AM). Wait for the full 09:15 - 09:30 AM 15M Opening Range (ORB) to close; require a firm 5m/15m close outside the ORB with expanding volume.\n- [Extreme Gap Contingency (>300-400 pts Gap)]: On a massive gap-up above 84,800, wait for a 15M ORB breakout rather than chasing into 85,021 supply. On a massive gap-down below 84,000, wait for a liquidity sweep and 15M ORB High reclaim before buying CE, or short a failed retest below ORB Low.\n- [No-Trade Zone]: Avoid option buying inside 84,250 - 84,450 if price chops sideways with shrinking volume between yesterday's close and 84,550 resistance.\n- [B1] BUY Setup 1 (Pullback Demand Bounce at 84,000): Dip into 83,950 - 84,050 FVG/Order Block followed by a 5m bullish engulfing or hammer reclaim above 84,020. | TP: 84,300 / 84,550 | SL: 83,880 | 💡 Buy 84,000 CE + Sell 84,200 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Explosive Breakout above PDH): Sustained 5m close ABOVE 84,550 with expanding volume confirming absorption of Nov 26 / Dec 7 supply. | TP: 84,850 / 85,050 | SL: 84,370 | 💡 Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Supply Rejection at 84,520 - 84,580): Liquidity sweep above 84,505 - 84,550 followed by immediate 5m bearish engulfing / CHoCH close back below 84,500. | TP: 84,200 / 84,000 | SL: 84,650 | 💡 Buy 84,500 PE + Sell 84,300 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (Breakdown below PDL 83,700): Decisive 5m close BELOW 83,690 with expanding red volume confirming long unwinding. | TP: 83,400 / 83,200 | SL: 83,840 | 💡 Buy 83,700 PE + Sell 83,500 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%.\n\n7. Risk Warning & Expiry Dynamics:\n- Expiry Status (BSE SENSEX): Today (2026-12-08) is NOT an expiry day; weekly BSE SENSEX expiry is Thursday (next: 2026-12-10). Current-week theta decay will accelerate noticeably from tomorrow onward, making Next-Week 200-pt debit spreads safer for directional holds.\n- Low VIX & Cross-Current Trap: With India VIX compressed at 14.53 and US tech/Nasdaq (-1.49%) clashing with strong domestic FII/DII inflows (+₹4,028 Cr), intraday false breakouts around 84,500 are high-probability.\n- Discipline Reminder: Avoid naked OTM option buying during mid-day consolidation (84,250 - 84,450) and strictly respect the 09:30 AM 15M Opening Range confirmation before deploying capital."
+  },
+  {
     "id": "SENSEX_20261207_154625",
     "timestamp": "2026-12-07T15:46:25+05:30",
     "timeDisplay": "03:46 PM, Dec 07",
