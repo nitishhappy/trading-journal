@@ -1,6 +1,54 @@
 window.dailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-08T10:31:14+05:30",
+    "timeDisplay": "10:31 AM, Dec 08",
+    "price": "26031.03",
+    "bias": "bullish",
+    "behavior": "[TUE 10:31] [B1]: \u2605 PRIMARY (1H Micro-EQ 26031.03 & 5m 9-EMA): [09:45-11:30 / Mid-Day Reclaim] Sweep below 26031.03 into 5m 9-EMA (26027.27) and 5m candle-body reclaim close above 26031.03; 0-DTE Today scalp (ATM/1-ITM, <=15m hold).",
+    "tp": "26100.00 / 26129.85",
+    "sl": "26001.90",
+    "status": "na",
+    "spread": "Buy 26000 CE (15-Dec) @ ~Rs 247 (Delta 0.55, IV 14.6%) | Prem SL ~Rs 231 (-7%) | TP1 ~Rs 286 (+16%) | TP2 ~Rs 304 (+23%) | Option R:R 1:2.4 / 1:3.5 | Theta ~-Rs 2.8/hr | Risk/lot ~Rs 1,060"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T10:31:14+05:30",
+    "timeDisplay": "10:31 AM, Dec 08",
+    "price": "26200.0",
+    "bias": "bullish",
+    "behavior": "[TUE 10:31] [B2]: BACKUP (26200 Call OI Wall): [13:30-15:15 Gamma Window] Firm 5m candle-body close above 26200.00 Call OI wall with Call OI unwinding for gamma-squeeze continuation.",
+    "tp": "26300.00 / 26324.10",
+    "sl": "26172.00",
+    "status": "na",
+    "spread": "Buy 26200 CE (15-Dec) @ ~Rs 223 (Delta 0.53, IV 14.0%) | Prem SL ~Rs 207 (-7%) | TP1 ~Rs 279 (+25%) | TP2 ~Rs 294 (+32%) | Option R:R 1:3.7 / 1:4.7 | Theta ~-Rs 2.7/hr | Risk/lot ~Rs 978"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T10:31:14+05:30",
+    "timeDisplay": "10:31 AM, Dec 08",
+    "price": "26129.85",
+    "bias": "bearish",
+    "behavior": "[TUE 10:31] [S1]: \u2605 PRIMARY (Day High / 1H Shelf High 26129.85): [09:45-13:30 Mean-Reversion] Sweep above 26129.85 followed by 5m candle-body close back below 26129.85 with upper rejection wick; 0-DTE Today scalp (ATM/1-ITM, <=15m hold).",
+    "tp": "26050.00 / 26031.03",
+    "sl": "26156.00",
+    "status": "na",
+    "spread": "Buy 26150 PE (15-Dec) @ ~Rs 184 (Delta 0.49, IV 13.0%) | Prem SL ~Rs 171 (-7%) | TP1 ~Rs 225 (+22%) | TP2 ~Rs 236 (+28%) | Option R:R 1:3.2 / 1:4.1 | Theta ~-Rs 1.8/hr | Risk/lot ~Rs 829"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T10:31:14+05:30",
+    "timeDisplay": "10:31 AM, Dec 08",
+    "price": "26000.0",
+    "bias": "bearish",
+    "behavior": "[TUE 10:31] [S2]: BACKUP (26000 Put OI Floor & Macro 50% Daily EQ): [13:30-15:15 Gamma Window] Firm 5m candle-body close below 26000.00 and Macro EQ (26001.90) with Put OI unwinding.",
+    "tp": "25952.05 / 25900.00",
+    "sl": "26028.00",
+    "status": "na",
+    "spread": "Buy 26000 PE (15-Dec) @ ~Rs 180 (Delta 0.47, IV 13.5%) | Prem SL ~Rs 167 (-7%) | TP1 ~Rs 203 (+13%) | TP2 ~Rs 231 (+28%) | Option R:R 1:1.8 / 1:3.8 | Theta ~-Rs 1.9/hr | Risk/lot ~Rs 857"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-08T10:16:11+05:30",
     "timeDisplay": "10:16 AM, Dec 08",
     "price": "25944.35",
@@ -2259,6 +2307,15 @@ window.dailyPlanData = [
 
 window.dailyPlanSummary = [
 {
+    "id": "NIFTY_20261208_103116",
+    "timestamp": "2026-12-08T10:31:16+05:30",
+    "timeDisplay": "10:31 AM, Dec 08",
+    "spot": "26122.10",
+    "trigger": "Scheduled 10:30 AM Update (True Intraday Option Chain Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ NIFTY 50 Intraday Tactical Update (10:30 AM IST - Dec 08, 2026 | Spot: 26122.10 | Trigger: Scheduled 10:30 AM Update (True Intraday Option Chain Mapping))\n\n> **THETA CRUSH DAY:** India VIX is down -4.34%. Option premiums are melting. Cut your position sizing by 50% and do not hold trades longer than 15 minutes.\n\n3. Live Chop Zone / No-Trade Zone:\n- Pin & Equilibrium Chop Zone (26031.03 - 26100.00): Price is extended ~95 pts above the 5m 9-EMA (26027.27) and sitting between the 1H Micro-EQ (26031.03), Max Pain (26050), and the 26100 Call OI wall (14,844,115; +8,768,760 added today); avoid chasing breakout longs inside this zone during the 11:30-13:30 IST mid-day pinning phase.\n- 0-DTE Theta Crush on OTM Strikes: With India VIX at 14.31 (-0.65 vs open) on Tuesday weekly expiry, OTM option premiums decay rapidly during sideways pauses; avoid naked far-OTM strikes and cap trade holds at 15 minutes with 50% reduced position size.\n- Gamma-Pinning & Whipsaw Risk (26000 - 26200): Heavy Put writing at 26000 (+29,648,190) and 25900 (+28,678,195) versus heavy Call writing at 26100 (+8,768,760), 26150 (+7,438,535), and 26200 (+6,591,585) creates a tight gamma-pinning corridor around round-number 100-pt strikes.\n- Post-1:30 PM Hero-or-Zero Squeeze Risk: Wait for completed 5m candle-body confirmation outside the 26000-26200 walls before committing size; do not anticipate wall breaks early, especially after 13:30 IST when gamma expansion accelerates.\n\n4. High Momentum / Explosive Zones:\n- [Bullish Gamma Squeeze] (5m close above 26200.00 Top Call OI Wall): A firm 5m candle-body close above 26200.00 (17,940,845 Call OI) paired with Call OI unwinding can trigger a rapid 100-150 pt short-covering expansion toward 26300.00 and the 1-sigma upper bound at 26324.10.\n- [Bearish Long Unwinding] (5m close below 26000.00 Put OI Floor / 26001.90 Macro 50% Daily EQ): A decisive 5m candle-body breakdown below 26000.00 (32,220,760 Put OI) forces trapped Put writers to unwind, opening fast mean-reversion toward the 2H Swing-EQ (25952.05) and 25900.00 Put OI floor.\n- [Mean-Reversion Flush] (Sweep & rejection at 26129.85 Day High / 1H Shelf High): Because Spot (26122.10) is stretched ~95 pts above the 5m 9-EMA (26027.27) with StochRSI (73/62) elevated and a green WVF compression bar printing, a failed sweep above 26129.85 can snap back quickly toward Max Pain (26050) and 1H Micro-EQ (26031.03).\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (★ PRIMARY | 1H Micro-EQ 26031.03 & 5m 9-EMA pullback/sweep long): [Morning Trend 09:45-11:30 / Mid-Day Reclaim] Wait for a pullback sweep below 1H Micro-EQ (26031.03) into the 5m 9-EMA (26027.27) followed by a 5m candle-body reclaim close above 26031.03; execute as a quick 0-DTE Today scalp (ATM or 1-strike ITM, max 15-min hold). | TP: 26100.00 / 26129.85 | SL: 26001.90 | 💡 Buy 26000 CE (15-Dec) @ ~Rs 247 (Delta 0.55, IV 14.6%) | Prem SL ~Rs 231 (-7%) | TP1 ~Rs 286 (+16%) | TP2 ~Rs 304 (+23%) | Option R:R 1:2.4 / 1:3.5 | Theta ~-Rs 2.8/hr | Risk/lot ~Rs 1,060\n- [B2] BUY Setup 2 (BACKUP | 26200 Call OI Wall gamma-squeeze breakout long): [Gamma Window 13:30-15:15 IST] Wait for a decisive 5m candle-body close firmly above the 26200.00 Call OI wall with upper-wick absorption and Call OI unwinding (avoid chasing before 13:30 IST). | TP: 26300.00 / 26324.10 | SL: 26172.00 | 💡 Buy 26200 CE (15-Dec) @ ~Rs 223 (Delta 0.53, IV 14.0%) | Prem SL ~Rs 207 (-7%) | TP1 ~Rs 279 (+25%) | TP2 ~Rs 294 (+32%) | Option R:R 1:3.7 / 1:4.7 | Theta ~-Rs 2.7/hr | Risk/lot ~Rs 978\n- [S1] SELL Setup 1 (★ PRIMARY | Day High / 1H Shelf High 26129.85 rejection/sweep short): [Morning Trend 09:45-11:30 / Pinning Phase 11:30-13:30] Wait for a sweep above Day High (26129.85) into the 26150 Call-writing zone followed by a 5m candle-body close back below 26129.85 with an upper rejection wick; execute as a quick 0-DTE Today scalp (ATM or 1-strike ITM, max 15-min hold). | TP: 26050.00 / 26031.03 | SL: 26156.00 | 💡 Buy 26150 PE (15-Dec) @ ~Rs 184 (Delta 0.49, IV 13.0%) | Prem SL ~Rs 171 (-7%) | TP1 ~Rs 225 (+22%) | TP2 ~Rs 236 (+28%) | Option R:R 1:3.2 / 1:4.1 | Theta ~-Rs 1.8/hr | Risk/lot ~Rs 829\n- [S2] SELL Setup 2 (BACKUP | 26000 Put OI Floor & Macro 50% Daily EQ breakdown short): [Gamma Window 13:30-15:15 IST] Wait for a firm 5m candle-body close below the 26000.00 Put OI floor and Macro 50% Daily EQ (26001.90) with Put OI unwinding before entering short. | TP: 25952.05 / 25900.00 | SL: 26028.00 | 💡 Buy 26000 PE (15-Dec) @ ~Rs 180 (Delta 0.47, IV 13.5%) | Prem SL ~Rs 167 (-7%) | TP1 ~Rs 203 (+13%) | TP2 ~Rs 231 (+28%) | Option R:R 1:1.8 / 1:3.8 | Theta ~-Rs 1.9/hr | Risk/lot ~Rs 857"
+  },
+  {
     "id": "NIFTY_20261208_101612",
     "timestamp": "2026-12-08T10:16:12+05:30",
     "timeDisplay": "10:16 AM, Dec 08",
