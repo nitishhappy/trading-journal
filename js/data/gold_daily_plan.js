@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-08T19:18:12+05:30",
+    "timeDisplay": "07:18 PM, Dec 08",
+    "price": "3767.0",
+    "bias": "bullish",
+    "behavior": "[TUE 19:18] [G_B1]: BACKUP (London Low $3766.86 / Deep OTE): 5M/15M close above $3767.00 with a green body and expanding tick volume, holding Asian Low $3761.20 on the retest",
+    "tp": "$3778.50 / $3786.50",
+    "sl": "$3758.00",
+    "status": "na",
+    "spread": "SL $9.00 (1.21x 15m ATR) | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$9.00 | 14D ADR 25% used | VWAP -2.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T19:18:12+05:30",
+    "timeDisplay": "07:18 PM, Dec 08",
+    "price": "3751.0",
+    "bias": "bullish",
+    "behavior": "[TUE 19:18] [G_B2]: BACKUP (PD VAL / $3750 round magnet): wick through $3750 or PDL $3742.60, then a 5M/15M close back above $3751.00",
+    "tp": "$3762.00 / $3769.50",
+    "sl": "$3742.00",
+    "status": "na",
+    "spread": "SL $9.00 (1.21x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 25% used | VWAP -2.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T19:18:12+05:30",
+    "timeDisplay": "07:18 PM, Dec 08",
+    "price": "3768.0",
+    "bias": "bearish",
+    "behavior": "[TUE 19:18] [G_S1]: BACKUP (Deep OTE high / VWAP -1\u03c3 retest): 5M/15M rejection wick or bearish engulfing close below $3768.00 after a retest of the broken London Low",
+    "tp": "$3757.00 / $3749.50",
+    "sl": "$3777.00",
+    "status": "na",
+    "spread": "SL $9.00 (1.21x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 25% used | VWAP -2.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T19:18:12+05:30",
+    "timeDisplay": "07:18 PM, Dec 08",
+    "price": "3756.5",
+    "bias": "bearish",
+    "behavior": "[TUE 19:18] [G_S2]: \u2605 PRIMARY (Day Low $3757.13 / Asian sweep wick): 5M/15M close below $3756.50 with a red body and expanding tick volume, or a failed retest from below",
+    "tp": "$3745.50 / $3738.00",
+    "sl": "$3765.50",
+    "status": "na",
+    "spread": "SL $9.00 (1.21x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 25% used | VWAP -2.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-08T19:01:39+05:30",
     "timeDisplay": "07:01 PM, Dec 08",
     "price": "3749.0",
@@ -339,6 +387,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261208_191816",
+    "timestamp": "2026-12-08T19:18:16+05:30",
+    "timeDisplay": "07:18 PM, Dec 08",
+    "spot": "3763.69",
+    "trigger": "Structural Invalidation (-23.3 pts incremental shift from previous trigger 3786.99",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (07:17 PM IST - Dec 08, 2026 | Spot: $3763.69 | Trigger: Structural Invalidation (-23.3 pts incremental shift from previous trigger 3786.99))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is 104.831 (Day +0.18%, 1H -0.02%). On the inverted DXY panel the line has slid from the 104.6 area to about 104.86 through the day. That is steady USD strength, and it matches gold's lower highs, so there is no DXY divergence.\n- US10Y is 5.00% (Day -0.4 bps, 1H -1.2 bps), which is stable and gives gold no tailwind.\n- XAU/XAG is 83.78. Silver is up 1.22% against gold's +0.01%, so there is no bearish SMT. This is mild silver outperformance and not a reason to buy gold.\n- There are no high-impact USD events left today, so no pre-news restriction applies. The LBMA PM Fix is active (+12m) and the London Close is in 72m, so expect fix-driven wicks.\n- GVZ is 30.28, which is elevated, so expect wide wicks.\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- **Regime (hard gate): TREND DOWN.** Spot is below the Daily VWAP ($3777.55), and ADR is only 25.4% used, so there is plenty of room to run. Shorts may be ★ PRIMARY and both Longs are BACKUP (counter-trend).\n- **Chart read:**\n  - The 15m structure shows lower highs since the 12:00 IST London push.\n  - Price lost the VWAP -1σ ($3770.97) and the London Low ($3766.86), then dumped through the PD POC and Asian Low zone to a $3757.13 wick.\n  - The last bar is a small bounce candle on partial volume.\n  - Price sits at about -2.13σ, which is stretched. Expect a retest of the broken $3766.86 – $3771 area before any real continuation.\n- **Level map:**\n  - Asian Low ($3761.20) was swept earlier and is now being retested from below.\n  - The PD POC at $3758.31 is being absorbed.\n  - PD VAL is $3748.71, the PDL is $3742.60, and the unmitigated SSL equal lows are at $3737.17.\n- **Upside magnets** are the Daily EQ ($3776.25), the 4H EQ ($3779.06), PD VAH ($3787.11), and the London High and Asian High.\n- **Deep OTE:** the bullish Deep OTE is $3765.31 – $3768.41, and it is now acting as resistance.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- 🔴 No-trade zone: **$3757.13 – $3766.86**. That is the day low to the London Low, the PD POC and Asian Low band. Wicks are noisy here, and the latest bar is on 0.18x tick volume.\n- Do not enter inside the zone. Wait for a 5M/15M close outside it.\n- Do not enter blind limit orders at $3737 – $3750. Wait for the sweep wick and a reclaim close first.\n- Avoid fresh entries in the final minutes before the LBMA PM Fix and the London Close.\n\n**4. High Momentum / Explosive Zones:**\n- 🔴 **Breakdown below $3757.13 (day low / Asian sweep wick).** Air pocket to the micro-EQ ($3746.39) and the OB at $3743.64 – $3744.74. A long-liquidation flush is likely, because the $3750 magnet and the $3737.17 SSL are stacked below.\n- 🟢 **Judas Sweep of $3737.17 / $3742.60 (PDL), then a 15m reclaim.** This would fuel a snapback to the PD POC and Asian Low.\n- 🟢 **Reclaim of $3770.97 (VWAP -1σ) with a 15m close and expanding volume.** This would be a trend-failure signal, with a run to the Daily EQ ($3776.25).\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] | 🟢 BACKUP (counter-trend): Reclaim of London Low after the Judas spring | $3767.00 (London Low $3766.86 / Deep OTE low $3765.31 – $3768.41) | Wait for a 5M/15M close above $3767.00 with a green body and expanding tick volume. It must hold the Asian Low ($3761.20) on the retest. | $3778.50 (front-run 4H EQ) / $3786.50 (front-run PD VAH) | $3758.00 (below the $3757.13 sweep wick, $9.00 risk) | 1:1.28 / 1:2.17 |\n| [G_B2] | 🟢 BACKUP (counter-trend): Deep sweep of the $3750 magnet, PDL and SSL, then spring reclaim | $3751.00 (reclaim of the $3750 round number / PD VAL $3748.71) | Needs a wick through $3750 or $3742.60 and a 5M/15M close back above $3751.00. Do not catch the sweep blind. | $3762.00 (above Asian Low) / $3769.50 (front-run $3770) | $3742.00 (below PDL $3742.60, $9.00 risk) | 1:1.22 / 1:2.06 |\n| [G_S1] | 🔴 BACKUP: Rejection of the broken London Low and VWAP -1σ retest | $3768.00 (Deep OTE high $3768.41 / VWAP -1σ $3770.97) | Wait for a 5M/15M rejection wick or bearish engulfing close below $3768.00. If it closes above $3770.97 with volume, abandon the setup. | $3757.00 (below day low, sweep of the low) / $3749.50 (front-run PD VAL) | $3777.00 (above Daily VWAP, $9.00 risk) | 1:1.22 / 1:2.06 |\n| [G_S2] | 🔴 ★ PRIMARY: Breakdown below the day low and Asian sweep wick (trend continuation) | $3756.50 (Day Low $3757.13 / Asian sweep wick $3757.98) | Wait for a 5M/15M close below $3756.50 with a red body and expanding tick volume. A retest from below that fails is the cleaner entry. | $3745.50 (front-run micro-EQ $3746.39) / $3738.00 (front-run SSL $3737.17) | $3765.50 (above Asian Low and London Low area, $9.00 risk) | 1:1.22 / 1:2.06 |\n\n- **Management:** at TP1, book 60% and move the stop to breakeven. Hold the 40% runner to TP2.\n- **Preference:** [G_S2] is the primary play while ADR is under 80%. If price stays inside $3757 – $3767, stand aside."
+  },
+  {
     "id": "GOLD_20261208_190141",
     "timestamp": "2026-12-08T19:01:41+05:30",
     "timeDisplay": "07:01 PM, Dec 08",
