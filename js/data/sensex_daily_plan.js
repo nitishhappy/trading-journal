@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-08T10:30:43+05:30",
+    "timeDisplay": "10:30 AM, Dec 08",
+    "price": "84773",
+    "bias": "bullish",
+    "behavior": "[TUE 10:30] [B1]: Pullback into 84,759.09 - 84,773.46 holding on a 5m bullish close above 84,780",
+    "tp": "85,000 / 85,192",
+    "sl": "84,650",
+    "status": "na",
+    "spread": "Buy 84,800 CE + Sell 85,000 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T10:30:43+05:30",
+    "timeDisplay": "10:30 AM, Dec 08",
+    "price": "85192",
+    "bias": "bullish",
+    "behavior": "[TUE 10:30] [B2]: Sustained 5m close ABOVE 85,192.27 confirming momentum expansion above 85,000",
+    "tp": "85,350 / 85,500",
+    "sl": "85,070",
+    "status": "na",
+    "spread": "Buy 85,200 CE + Sell 85,400 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T10:30:43+05:30",
+    "timeDisplay": "10:30 AM, Dec 08",
+    "price": "84759",
+    "bias": "bearish",
+    "behavior": "[TUE 10:30] [S1]: Rejection of upper range followed by a 5m close BELOW 84,759.09",
+    "tp": "84,593 / 84,413",
+    "sl": "84,880",
+    "status": "na",
+    "spread": "Buy 84,800 PE + Sell 84,600 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-08T10:30:43+05:30",
+    "timeDisplay": "10:30 AM, Dec 08",
+    "price": "84326",
+    "bias": "bearish",
+    "behavior": "[TUE 10:30] [S2]: Sustained 5m close BELOW 84,325.91 after breaching the 84,412.83 1H shelf low",
+    "tp": "84,100 / 83,850",
+    "sl": "84,460",
+    "status": "na",
+    "spread": "Buy 84,300 PE + Sell 84,100 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-08T09:17:34+05:30",
     "timeDisplay": "09:17 AM, Dec 08",
     "price": "84000",
@@ -1107,6 +1155,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261208_103046",
+    "timestamp": "2026-12-08T10:30:46+05:30",
+    "timeDisplay": "10:30 AM, Dec 08",
+    "spot": "85173.87",
+    "trigger": "Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (10:30 AM IST - Dec 08, 2026 | Spot: 85173.87 | Trigger: Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- 84,593.15 – 84,773.46 (1H Micro-EQ to Macro 50% Daily Equilibrium & Equal Highs BSL Shelf): High-risk rotational zone where overlapping 5m wicks and stop-hunt SFP probes around 84,773.46 can whipsaw naked option buyers; wait for a decisive 5m close outside this band.\n- 85,150.00 – 85,192.27 (Immediate Day High Supply Fringe): Avoid chasing extended longs directly into the 85,192.27 intraday high without a confirmed 5m breakout close above resistance.\n\n4. High Momentum / Explosive Zones:\n- [Bullish Breakout Continuation] (Sustained 5m close > 85,192.27): Clearing the Day High at 85,192.27 above the 85,000 psychological handle triggers short-covering expansion toward 85,350 and 85,500.\n- [Bullish Flip / Demand Retest] (Pullback hold > 84,759.09 – 84,773.46): A controlled retest of the broken Equal Highs BSL (84,773.46) and Macro 50% Daily Equilibrium (84,759.09) with bullish 5m absorption confirms institutional support for a continuation leg back toward 85,192.27.\n- [Bearish SFP / Mean Reversion] (5m close < 84,759.09): Losing the 84,773.46 BSL shelf and closing below the Macro 50% Daily Equilibrium (84,759.09) signals a failed expansion and opens rapid mean reversion toward the 1H Micro-EQ (84,593.15) and 15M ORB High (84,553.58).\n- [Bearish Breakdown Acceleration] (5m close < 84,325.91): Breaking below the 1H Consolidation Shelf Low (84,412.83) and Day Low / 15M ORB Low (84,325.91) invalidates the morning rally and accelerates selling toward the 2H Swing-EQ (84,285.20) and Bullish Ignition Base (83,796.94).\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (Flipped BSL & Macro 50% EQ Retest): Pullback into 84,759.09 – 84,773.46 holding on a 5m bullish close above 84,780. | TP: 85,000 / 85,192 | SL: 84,650 | 💡 Buy 84,800 CE + Sell 85,000 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Day High Breakout Continuation): Sustained 5m close above 85,192.27 confirming momentum expansion above 85,000. | TP: 85,350 / 85,500 | SL: 85,070 | 💡 Buy 85,200 CE + Sell 85,400 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Macro 50% EQ & BSL Failure): Rejection of upper range followed by a 5m close below 84,759.09. | TP: 84,593 / 84,413 | SL: 84,880 | 💡 Buy 84,800 PE + Sell 84,600 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (15M ORB Low & Day Low Breakdown): Sustained 5m close below 84,325.91 after breaching the 84,412.83 1H shelf low. | TP: 84,100 / 83,850 | SL: 84,460 | 💡 Buy 84,300 PE + Sell 84,100 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261208_091737",
     "timestamp": "2026-12-08T09:17:37+05:30",
     "timeDisplay": "09:17 AM, Dec 08",
