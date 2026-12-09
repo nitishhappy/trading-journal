@@ -1,13 +1,90 @@
 window.sp500DailyPlanData = [
 {
     "source": "AI",
-    "timestamp": "2026-12-09T19:01:32+05:30",
-    "timeDisplay": "07:01 PM, Dec 09",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
     "price": "7204.89",
     "bias": "bullish",
-    "behavior": "[WED 19:01] [SP_B1]: Dec 08 PDL sweep (7200.67-7205.00) with 5m bullish engulfing reclaim",
-    "tp": "7235.39 / 7265.00",
+    "behavior": "[WED 20:01] [SP_B1]: PDL (7204.89) & 48H Low sweep recovery with 5m CHoCH reclaim above 7208.00",
+    "tp": "7235.39 / 7256.78",
     "sl": "7192.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "price": "7239.39",
+    "bias": "bullish",
+    "behavior": "[WED 20:01] [SP_B2]: 15m close above Day High / ORH (7239.39) targeting gap-fill 7256.78 and PDH 7270.10",
+    "tp": "7256.78 / 7270.10",
+    "sl": "7228.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "price": "7270.1",
+    "bias": "bearish",
+    "behavior": "[WED 20:01] [SP_S1]: PDH (7270.10) BSL sweep & 5m bearish displacement rejection back below 7264.00",
+    "tp": "7240.00 / 7222.57",
+    "sl": "7282.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "price": "7200.67",
+    "bias": "bearish",
+    "behavior": "[WED 20:01] [SP_S2]: Impulsive 5m/15m close below 48H SSL (7200.67) with failed retest of 7204.89",
+    "tp": "7180.00 / 7165.00",
+    "sl": "7211.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "price": "7222.57",
+    "bias": "bullish",
+    "behavior": "[WED 20:01] [SP_KB2]: Prior NY session base and lower boundary of the 7223 - 7240 chop zone",
+    "tp": "7239.39 / 7256.78",
+    "sl": "7214.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "price": "7200.67",
+    "bias": "bullish",
+    "behavior": "[WED 20:01] [SP_KB3]: Dec 07 structural swing low & key institutional stop-hunt bounce level",
+    "tp": "7230.00 / 7256.78",
+    "sl": "7190.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "price": "7180.0",
+    "bias": "bullish",
+    "behavior": "[WED 20:01] [SP_KB4]: Psychological round-number extension & downside measured target below 7200.67 SSL",
+    "tp": "7200.67 / 7222.57",
+    "sl": "7168.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T20:01:19+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "price": "7200.0",
+    "bias": "bearish",
+    "behavior": "[WED 20:01] [SP_KS2]: Psychological & structural breakdown trigger beneath 7200.67 48H SSL",
+    "tp": "7180.00 / 7165.00",
+    "sl": "7211.00",
     "status": "na"
   },
   {
@@ -19,39 +96,6 @@ window.sp500DailyPlanData = [
     "behavior": "[WED 19:01] [SP_B2]: 15m candle close above Dec 08 PDH (7270.10) clearing 48H BSL",
     "tp": "7297.00 / 7335.00",
     "sl": "7252.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T19:01:32+05:30",
-    "timeDisplay": "07:01 PM, Dec 09",
-    "price": "7270.1",
-    "bias": "bearish",
-    "behavior": "[WED 19:01] [SP_S1]: PDH (7270.10) liquidity sweep and 5m bearish displacement rejection",
-    "tp": "7235.39 / 7210.00",
-    "sl": "7284.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T19:01:32+05:30",
-    "timeDisplay": "07:01 PM, Dec 09",
-    "price": "7200.67",
-    "bias": "bearish",
-    "behavior": "[WED 19:01] [SP_S2]: 15m close below 48H range floor (7200.67) triggering SSL cascade",
-    "tp": "7172.00 / 7138.93",
-    "sl": "7218.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T19:01:32+05:30",
-    "timeDisplay": "07:01 PM, Dec 09",
-    "price": "7200.67",
-    "bias": "bullish",
-    "behavior": "[WED 19:01] [SP_KB2]: Dec 07 swing low and 48H structural floor",
-    "tp": "7235.00 / 7260.00",
-    "sl": "7188.00",
     "status": "na"
   },
   {
@@ -74,17 +118,6 @@ window.sp500DailyPlanData = [
     "behavior": "[WED 19:01] [SP_KB4]: Nov 25 RTH open deep structural demand base",
     "tp": "7110.00 / 7140.00",
     "sl": "7035.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T19:01:32+05:30",
-    "timeDisplay": "07:01 PM, Dec 09",
-    "price": "7200.0",
-    "bias": "bearish",
-    "behavior": "[WED 19:01] [SP_KS2]: Psychological and 48H SSL breakdown trigger below 7200.67",
-    "tp": "7172.00 / 7138.93",
-    "sl": "7218.00",
     "status": "na"
   },
   {
@@ -179,33 +212,11 @@ window.sp500DailyPlanData = [
     "source": "AI",
     "timestamp": "2026-12-08T20:01:47+05:30",
     "timeDisplay": "08:01 PM, Dec 08",
-    "price": "7222.57",
-    "bias": "bullish",
-    "behavior": "[TUE 20:01] [SP_KB1]: Previous Day Close (PDC) & primary intraday mean-reversion support",
-    "tp": "7236.62 / 7241.88",
-    "sl": "7214.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-08T20:01:47+05:30",
-    "timeDisplay": "08:01 PM, Dec 08",
     "price": "7208.5",
     "bias": "bullish",
     "behavior": "[TUE 20:01] [SP_KB2]: Dec 07 midday 15M consolidation base & pre-close pivot support",
     "tp": "7222.57 / 7233.15",
     "sl": "7199.50",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-08T20:01:47+05:30",
-    "timeDisplay": "08:01 PM, Dec 08",
-    "price": "7180.0",
-    "bias": "bullish",
-    "behavior": "[TUE 20:01] [SP_KB4]: Deep structural demand extension if 7200 SSL cascade exhausts",
-    "tp": "7200.67 / 7215.00",
-    "sl": "7168.00",
     "status": "na"
   },
   {
@@ -234,6 +245,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261209_200121",
+    "timestamp": "2026-12-09T20:01:21+05:30",
+    "timeDisplay": "08:01 PM, Dec 09",
+    "spot": "7230.92",
+    "trigger": "Scheduled 08:00 PM IST Update (US Initial Balance & True Trend Confirmation",
+    "source": "SP500-AI",
+    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (08:00 PM IST - Dec 09, 2026 | Spot: $7,230.92 | Trigger: Scheduled 08:00 PM IST Update (US Initial Balance & True Trend Confirmation))\n\n> **Data Feed Note:** The injected prompt context contained `0` / `N/A` placeholders for spot and futures prices. Per the workspace Canonical Multi-Asset Market Data Hierarchy, live `^GSPC` spot OHLC data was fetched directly from the **Yahoo Finance Spot Mirror** (`Spot: 7230.92`, `Day High: 7239.39`, `Day Low: 7230.92`, `PDH: 7270.10`, `PDL: 7204.89`, `Prev Close: 7256.78`, `48H Range: 7200.67 – 7270.10`, `48H Equilibrium: 7235.39`). ES and NQ futures remain `N/A`.\n\n## 1. Global Macro & US Intermarket Dynamics:\n* **Volatility & Rates Regime:** VIX sits at **15 (Normal)**, signaling contained implied volatility and a balanced two-way intraday tape rather than a panic-driven liquidation regime. DXY is steady at **104 (Neutral)** while the US 10Y Yield holds at **4.3%**, creating a neutral-to-mildly restrictive backdrop for equity multiples without an acute rate shock.\n* **Macro Calendar & Opening Tone:** With the **US Macro News Guard** showing a **Clean Calendar**, price discovery at the 08:00 PM IST (09:30 AM EST) cash open is driven purely by technical liquidity and Initial Balance (IB) positioning. `^GSPC` opened with a modest gap down from `7256.78` (previous close) to `7237.59` and immediately tested `7230.92`, trading just below the 48H Equilibrium (`7235.39`).\n\n## 2. SMC & Session Liquidity Confluence:\n* **48H Range & Equilibrium:** `^GSPC` is rotating inside a well-defined 48-hour range bounded by the **Dec 07 Swing Low (`7200.67`)** and **PDH (`7270.10`)**, putting **48H Equilibrium at `7235.39`**. Trading at `7230.92` places spot slightly in the **Discount** half of the 48H range, directly beneath the opening gap (`7237.59 – 7256.78`).\n* **Buy-Side Liquidity (BSL) & Supply POIs:** Stacked BSL rests above the intraday opening high (`7239.39`), the **Prev Close / Gap-Fill (`7256.78`)**, and **PDH (`7270.10`)**, with a larger multi-day supply overhang at `7302.13 – 7305.80` (Dec 04–05 breakdown origin).\n* **Sell-Side Liquidity (SSL) & Demand POIs:** Immediate SSL sits below `7222.57` (prior session base), **PDL (`7204.89`)**, and the **Dec 07 Swing Low (`7200.67`)**. A sweep of `7200.67 – 7204.89` followed by rapid reclaim is the highest-conviction mean-reversion long POI.\n\n## 3. Live Chop Zone / No-Trade Zone:\n* **Chop Zone Boundaries:** **`7223.00 – 7240.00`** (centered around the **48H Equilibrium at `7235.39`** and the early cash open range `7230.92 – 7239.39`).\n* **Execution Rule:** Avoid initiating mid-range directional trades inside `7223.00 – 7240.00` while VIX is at 15 and the 15-minute Initial Balance is still forming. Wait for either a clean sweep of `PDL (7204.89)` / `7200.67` or a decisive 15m close outside `7239.39` (up) / `7222.57` (down) with expanding volume.\n\n## 4. High Momentum / Explosive Zones:\n* **Bullish Expansion Trigger (`> 7240.00` / `> 7270.10`):** Reclaiming `7239.39` (Day High / ORH) opens a clean Fair Value Gap / opening-gap fill toward `7256.78` and `7270.10` (PDH). A confirmed 5m/15m breakout above `7270.10` targets the `7302.13` Dec 04–05 supply zone.\n* **Bearish Liquidation Trigger (`< 7200.67`):** A high-volume breakdown and 5m/15m close below `7200.67` (Dec 07 Swing Low / 48H SSL) invalidates the two-day accumulation floor and triggers stop-run acceleration toward `7180.00`.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | High-Probability Long / Liquidity Sweep Recovery (Demand OB / PDL Sweep) | `7204.89` (`7200.67 – 7205.00`) | Sweep of PDL (`7204.89`) / 48H Low (`7200.67`) followed by 5m bullish engulfing or CHoCH reclaim above `7208.00` | `7235.39` / `7256.78` | `7192.00` | 1 : 2.4 |\n| **[SP_B2]** | High-Momentum Breakout Long (Day High / BSL Clearance) | `7239.39` (`7240.00`) | 15m candle close firmly above `7239.39` (Day High / ORH) with higher-low retest holding above `7235.39` | `7256.78` / `7270.10` | `7228.00` | 1 : 2.7 |\n| **[SP_S1]** | High-Probability Short / Supply Rejection (Supply OB / PDH Rejection) | `7270.10` (`7268.00 – 7272.00`) | Liquidity sweep above PDH (`7270.10`) followed by 5m bearish pin bar / displacement close back below `7264.00` | `7240.00` / `7222.57` | `7282.00` | 1 : 2.5 |\n| **[SP_S2]** | High-Momentum Breakdown Short (Day Low / SSL Liquidation Cascade) | `7200.67` (`7200.00`) | Impulsive 5m/15m close below `7200.67` (48H SSL) with failed retest of `7204.89` acting as resistance | `7180.00` / `7165.00` | `7211.00` | 1 : 2.0 |\n\n### Key Trading Levels Summary\n\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **7204.89** | Primary Support / PDL | `[SP_KB1]` | Previous Day Low (Dec 08) & primary demand sweep zone for intraday reversal longs | `7235.39 / 7256.78` | `7192.00` |\n| **7222.57** | Intraday Demand Base | `[SP_KB2]` | Prior NY session base; lower boundary of the `7223 – 7240` chop zone | `7239.39 / 7256.78` | `7214.00` |\n| **7200.67** | 48H Swing Low / Major SSL | `[SP_KB3]` | Dec 07 structural swing low; key institutional stop-hunt & last-line bounce level | `7230.00 / 7256.78` | `7190.00` |\n| **7180.00** | Deep Structural Demand | `[SP_KB4]` | Psychological round-number extension & downside measured target below `7200.67` SSL | `7200.67 / 7222.57` | `7168.00` |\n| **7270.10** | Primary Resistance / PDH | `[SP_KS1]` | Previous Day High & 48H range ceiling; primary BSL sweep & supply rejection zone | `7240.00 / 7222.57` | `7282.00` |\n| **7200.00** | Breakdown Floor / SSL | `[SP_KS2]` | Psychological & structural breakdown trigger beneath `7200.67` 48H SSL | `7180.00 / 7165.00` | `7211.00` |"
+  },
+  {
     "id": "SP500_20261209_190134",
     "timestamp": "2026-12-09T19:01:34+05:30",
     "timeDisplay": "07:01 PM, Dec 09",
