@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-09T10:31:08+05:30",
+    "timeDisplay": "10:31 AM, Dec 09",
+    "price": "3740.5",
+    "bias": "bullish",
+    "behavior": "[WED 10:31] [G_B1]: BACKUP (Asian Low / -2\u03c3 turtle soup): Sweep of $3737.05 or lower, then a 15m reclaim close above $3740.79",
+    "tp": "$3755.00 / $3763.00",
+    "sl": "$3730.00",
+    "status": "na",
+    "spread": "SL $10.50 (1.19x 15m ATR) | R:R 1:1.4 / 1:2.1 | Risk/0.01 lot ~$10.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:31:08+05:30",
+    "timeDisplay": "10:31 AM, Dec 09",
+    "price": "3765.5",
+    "bias": "bullish",
+    "behavior": "[WED 10:31] [G_B2]: BACKUP (1H shelf high / Daily VWAP): 15m close above $3765.30 and VWAP, with a hold on retest",
+    "tp": "$3779.50 / $3789.50",
+    "sl": "$3755.00",
+    "status": "na",
+    "spread": "SL $10.50 (1.19x 15m ATR) | R:R 1:1.3 / 1:2.3 | Risk/0.01 lot ~$10.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:31:08+05:30",
+    "timeDisplay": "10:31 AM, Dec 09",
+    "price": "3771.0",
+    "bias": "bearish",
+    "behavior": "[WED 10:31] [G_S1]: BACKUP (PD VAL / deep premium OTE): Sweep of $3774 or higher, then a 5M/15M close back below $3770.76",
+    "tp": "$3756.50 / $3746.50",
+    "sl": "$3782.80",
+    "status": "na",
+    "spread": "SL $11.80 (1.33x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$11.80 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:31:08+05:30",
+    "timeDisplay": "10:31 AM, Dec 09",
+    "price": "3750.0",
+    "bias": "bearish",
+    "behavior": "[WED 10:31] [G_S2]: \u2605 PRIMARY (-1\u03c3 / 4H EQ breakdown): 15m close below $3750 with a failed retest from below on expanding red tick volume",
+    "tp": "$3738.00 / $3724.50",
+    "sl": "$3759.50",
+    "status": "na",
+    "spread": "SL $9.50 (1.07x 15m ATR) | R:R 1:1.3 / 1:2.7 | Risk/0.01 lot ~$9.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-09T10:16:15+05:30",
     "timeDisplay": "10:16 AM, Dec 09",
     "price": "3756.0",
@@ -483,6 +531,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261209_103110",
+    "timestamp": "2026-12-09T10:31:10+05:30",
+    "timeDisplay": "10:31 AM, Dec 09",
+    "spot": "3781.57",
+    "trigger": "Level Exhaustion Breakout (GOLD Spot $3781.57 > Max Plan Target $3769.50 + Buffer $3.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (10:30 AM IST - Dec 09, 2026 | Spot: $3781.57 | Trigger: Level Exhaustion Breakout (GOLD Spot $3781.57 > Max Plan Target $3769.50 + Buffer $3.00))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is flat at 104.735 and sits below its 9/21 EMA, a mild tailwind for gold. US10Y is 5.00% (+1.5 bps in the last hour).\n- GVZ is 29.64, so volatility is elevated, but 15m ATR is compressed at 0.76x average.\n- There are no Tier-1 USD events and no London/COMEX fix within 90 minutes, so there is no news gate.\n- The XAU/XAG ratio shows no SMT divergence. Silver (+1.50%) is outrunning gold (+0.26%).\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- **Regime:** the hard regime is TREND DOWN. Spot is below Daily VWAP $3763.72 and ADR consumed is 48%, so only Shorts may be ★ PRIMARY.\n- **Chart structure:**\n  - Price rejected the PD VAH/POC zone ($3781–3782) and the Asian High.\n  - It then fell back below Daily VWAP and the -1σ band ($3752.26) and sits near the 4H EQ ($3755.68).\n  - Sellers still hold the VWAP.\n- **Bullish CRT:** the bullish 4H CRT turtle-soup (sweep of $3740.41 to $3737.05, then reclaim) is a counter-trend bounce, which is why the Longs are BACKUP.\n- **Deep premium OTE** for shorts is $3770.97–3774.92, next to PD VAL $3770.76.\n- **Volume and DXY:** tick volume is fading and the DXY panel is flat, so there is no divergence to lean on.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- **$3752.50–$3765.30:** this is the 1H shelf plus the -1σ to VWAP band, with 4H EQ $3755.68 and Micro-EQ $3762.76 inside it. Do not trade inside it.\n- The SSL ($3760.22, 8 taps) and BSL ($3765.30, 6 taps) are likely stop-hunt probes.\n- Do not enter on a lone marubozu, and wait for a close after the sweep.\n\n**4. High Momentum / Explosive Zones:**\n- **Breakdown:** a 15m close below $3750 with expanding volume opens the air pocket to the Asian Low ($3737.05) and then the Asian Fib 1.272 ($3723.91).\n- **Sweep-and-reclaim:** a sweep of the Asian Low or -2σ ($3740.79) that reclaims back above is a squeeze up to the 4H EQ and VWAP.\n- **Upside:** a close above $3765.30 and VWAP could run toward the $3780 round number and PD POC.\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_S2] ★ PRIMARY | Breakdown short below -1σ and 4H EQ (trend continuation) | $3750.00 (below -1σ $3752.26) | 15m close below $3750 with a failed retest from below, on expanding red tick volume | $3738.00 / $3724.50 | $3759.50 ($9.50) | 1.26 / 2.68 |\n| [G_S1] BACKUP (the ★ short is S2 while ADR < 80%) | Fade of the deep premium OTE and PD VAL | $3771.00 (PD VAL $3770.76 / OTE) | Sweep of $3774 or higher, then a 5M/15M close back below $3770.76 | $3756.50 / $3746.50 | $3782.80 ($11.80, beyond PD VAH) | 1.23 / 2.08 |\n| [G_B1] BACKUP (counter-trend) | Turtle-soup reclaim at the Asian Low and -2σ | $3740.50 | Sweep of $3737.05 or lower, then a 15m reclaim close above $3740.79 | $3755.00 / $3763.00 | $3730.00 ($10.50) | 1.38 / 2.14 |\n| [G_B2] BACKUP (counter-trend) | Reclaim above the 1H shelf high and VWAP | $3765.50 | 15m close above $3765.30 and VWAP, with a hold on retest | $3779.50 / $3789.50 | $3755.00 ($10.50) | 1.33 / 2.29 |\n\n- **Counter-trend Longs:** both Longs are BACKUP under the hard regime. Trade them only after a completed sweep and reclaim.\n- **Stops and targets:** every stop sits inside the $8.85–$11.95 corridor. TP1 front-runs the named levels by about $0.50–$1.00.\n\n`"
+  },
+  {
     "id": "GOLD_20261209_101618",
     "timestamp": "2026-12-09T10:16:18+05:30",
     "timeDisplay": "10:16 AM, Dec 09",
