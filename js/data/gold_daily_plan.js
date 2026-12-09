@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-09T10:16:15+05:30",
+    "timeDisplay": "10:16 AM, Dec 09",
+    "price": "3756.0",
+    "bias": "bullish",
+    "behavior": "[WED 10:16] [G_B1]: BACKUP (SSL $3754.30 / 4H EQ Judas Spring): Sweep wick below $3754.30 then 5M/15M close back above $3754.30 with volume; counter-trend under hard regime gate",
+    "tp": "$3770.00 / $3779.50",
+    "sl": "$3746.50",
+    "status": "na",
+    "spread": "SL $9.50 (1.05x 15m ATR) | R:R 1:1.5 / 1:2.5 | Risk/0.01 lot ~$9.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:16:15+05:30",
+    "timeDisplay": "10:16 AM, Dec 09",
+    "price": "3744.0",
+    "bias": "bullish",
+    "behavior": "[WED 10:16] [G_B2]: BACKUP (Ignition OB $3742.17-$3742.60 / Asian Low sweep): Sweep to Asian Low $3735.22 or OB then 15m close above $3742.60 with long lower wick; counter-trend",
+    "tp": "$3759.00 / $3769.50",
+    "sl": "$3733.50",
+    "status": "na",
+    "spread": "SL $10.50 (1.16x 15m ATR) | R:R 1:1.4 / 1:2.4 | Risk/0.01 lot ~$10.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:16:15+05:30",
+    "timeDisplay": "10:16 AM, Dec 09",
+    "price": "3769.5",
+    "bias": "bearish",
+    "behavior": "[WED 10:16] [G_S1]: BACKUP (Deep Premium OTE $3769.68-$3773.48 / BSL $3765.30 SFP): Wick into OTE then 5M/15M close back below $3769.50 with bearish body",
+    "tp": "$3754.80 / $3748.00",
+    "sl": "$3779.00",
+    "status": "na",
+    "spread": "SL $9.50 (1.05x 15m ATR) | R:R 1:1.5 / 1:2.3 | Risk/0.01 lot ~$9.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:16:15+05:30",
+    "timeDisplay": "10:16 AM, Dec 09",
+    "price": "3752.0",
+    "bias": "bearish",
+    "behavior": "[WED 10:16] [G_S2]: \u2605 PRIMARY (SSL $3754.30 / 1H shelf low breakdown below Daily VWAP): 15m close below $3754.30, then failed retest of $3754-$3756 with 5M bearish close",
+    "tp": "$3739.00 / $3723.00",
+    "sl": "$3762.50",
+    "status": "na",
+    "spread": "SL $10.50 (1.16x 15m ATR) | R:R 1:1.2 / 1:2.8 | Risk/0.01 lot ~$10.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-09T10:01:32+05:30",
     "timeDisplay": "10:01 AM, Dec 09",
     "price": "3741.0",
@@ -435,6 +483,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261209_101618",
+    "timestamp": "2026-12-09T10:16:18+05:30",
+    "timeDisplay": "10:16 AM, Dec 09",
+    "spot": "3782.48",
+    "trigger": "Level Exhaustion Breakout (GOLD Spot $3782.48 > Max Plan Target $3763.00 + Buffer $3.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (10:15 AM IST - Dec 09, 2026 | Spot: $3782.48 | Trigger: Level Exhaustion Breakout (GOLD Spot $3782.48 > Max Plan Target $3763.00 + Buffer $3.00))\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- DXY is 104.738 (+0.09% on the day, flat on the 1H). The inverted DXY panel is flat and shows no divergence, so macro is neutral.\n- US10Y is 5.00% (+1.5 bps on the 1H), which is a mild headwind. Gold is up +0.60% against silver +2.07% (XAU/XAG 83.57), so silver is leading. The bullish SMT divergence from the 4H low sweep is only a BACKUP long thesis.\n- GVZ is 29.64 and elevated, but the 15m ATR is only 0.77x average and tick volume is 0.43x, so price is coiling.\n- There are no USD Tier-1 events and no fixings in the next 90 minutes. No news block applies.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- Spot is $3754.54, below Daily VWAP $3763.40 and its −1σ $3752.09 (z −0.78σ). ADR consumed is 48%, so there is room to run and the hard regime is TREND DOWN.\n- Price failed at the Asian High $3783.53, PD VAH $3782.28 and PD POC $3781.13. It was rejected from the $3801 spike and now sits below PD VAL $3770.76.\n- The 4H EQ at $3753.85 is acting as a magnet.\n- The 4H CRT swept the 4H Low ($3738.58) and reclaimed it. That is the bullish counter-argument, but it is not enough to flip the regime while price is under VWAP.\n- Deep Premium OTE for Shorts is $3769.68–$3773.48. Deep Discount OTE for Longs is $3746.64–$3750.44.\n- Liquidity pools: SSL (2 taps) at $3754.30 and BSL (6 taps) at $3765.30.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **Chop zone:** the 1H shelf $3754.30–$3765.30, with its Micro-EQ at $3759.80 and Daily EQ at $3760.06.\n- Do not initiate trades between $3754.30 and $3765.30 without a sweep-wick plus 5M/15M reclaim close.\n- The last 15m candles have tiny bodies on low volume, so this is a compression phase and entries here are noise.\n- Do not buy or sell blindly at $3760. It is the chop anchor.\n\n## 4. High Momentum / Explosive Zones:\n- **Downside:** a 15m close below $3754.30 with expanding red volume. That sweeps the SSL and 4H EQ and opens $3746–$3750 (Deep OTE), then $3742.17 (Ignition OB) and $3736.59 (Day Low). Asian Fib 1.272 is $3722.08.\n- **Upside:** a 15m close above $3765.30 (the BSL) opens VWAP $3763.40 and PD VAL $3770.76.\n- **Upside extension:** above $3770.76 the next targets are $3780 and then $3790.\n- A trap risk exists on both sides, so require the reclaim close.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] | BACKUP – Counter-trend Judas Spring Long (SSL $3754.30 / 4H EQ sweep) | $3756.00 (reclaim of $3754.30) | Sweep wick below $3754.30 toward about $3748, then a 5M/15M close back above $3754.30 with volume. SL goes $1.50–$2.50 beyond the wick. | $3770.00 / $3779.50 | $3746.50 ($9.50) | 1:1.47 / 1:2.47 |\n| [G_B2] | BACKUP – Deep Discount Long (Ignition OB $3742.17–$3742.60, Asian Low sweep) | $3744.00 | Sweep to the Asian Low $3735.22 or the OB, then a 15m close above $3742.60 with a long lower wick. | $3759.00 / $3769.50 | $3733.50 ($10.50) | 1:1.43 / 1:2.43 |\n| [G_S1] | BACKUP – Premium OTE Fade Short (BSL $3765.30 SFP, Deep Premium OTE) | $3769.50 | Wick into $3769.68–$3773.48, then a 5M/15M close back below $3769.50 with a bearish body. SL $1.50–$2.50 above the wick. | $3754.80 / $3748.00 | $3779.00 ($9.50) | 1:1.55 / 1:2.26 |\n| [G_S2] | ★ PRIMARY – Breakdown Short (SSL $3754.30 / 1H shelf low, below VWAP) | $3752.00 | A 15m close below $3754.30, then a retest of $3754–$3756 that fails with a 5M bearish close. Do not short into the −1σ band without the retest. | $3739.00 / $3723.00 | $3762.50 ($10.50) | 1:1.24 / 1:2.76 |\n\nThe $3754.30 level is the pivot. Closing below it favours S2. A sweep and reclaim above it favours B1, which is only a BACKUP long because of the regime gate.\n\n`"
+  },
+  {
     "id": "GOLD_20261209_100136",
     "timestamp": "2026-12-09T10:01:36+05:30",
     "timeDisplay": "10:01 AM, Dec 09",
