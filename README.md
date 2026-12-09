@@ -178,6 +178,13 @@ The app is static (HTML/CSS/JS) — no build step. Can be hosted on:
 
 ## Changelog
 
+### v2.3.101 - 09 Dec 2026 - Observation Draft Auto-Save (New Mode)
+- **LocalStorage Auto-Save & Restore for New Observations** ([js/ui/dashboard.js](js/ui/dashboard.js)):
+  - Automatically saves in-progress **New Observation** drafts to `localStorage` (`tradelog_obs_draft_v1`) on input/change (250ms debounce), link/image/tag updates, `beforeunload`, and when closing the modal via backdrop click or `✕` (displaying a `"Draft saved"` toast).
+  - Preserves all observation fields (`entryType`, `entryName`, `docLink`, `text`, `links`, `images`, `imagePending`, `tags`, `folder`, `priority`, and `journalDate`), with a graceful fallback that omits oversized base64 images if `localStorage` quota is exceeded.
+  - Automatically restores any non-empty draft when reopening **New Observation** with an `"📝 Unsaved draft restored"` banner and a **Discard Draft** button.
+  - Explicitly clears the draft on **Cancel**, **Discard Draft**, or successful **Save** / **+ Add another**; **Edit Observation** mode remains untouched.
+
 ### v2.3.100 - 07 Dec 2026 - Observation Link Names in Lightbox & Auto-Hyperlinked Observation Text
 - **Named Observation Links & Lightbox Header**:
   - Added an optional **Link name** input (`.obs-link-name-input`) alongside the URL input in the observation create/edit modal ([index.html](index.html), [js/ui/dashboard.js](js/ui/dashboard.js)), storing `{ url, name }` objects in `obs.links` with full backward compatibility for legacy plain-string links.

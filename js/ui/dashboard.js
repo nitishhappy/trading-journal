@@ -960,22 +960,20 @@ if (fabAdd) {
   fabAdd.addEventListener("click", () => openCreateModal());
 }
 
-if (obsModalClose) obsModalClose.addEventListener("click", () => {
-  obsModal.classList.add("hidden");
-  state.journalPendingDate = null;
-});
-if (obsCancelBtn) obsCancelBtn.addEventListener("click", () => {
-  obsModal.classList.add("hidden");
-  state.journalPendingDate = null;
-});
+if (obsModalClose) obsModalClose.addEventListener("click", () => closeObsModal({ preserveDraft: true }));
+if (obsCancelBtn) obsCancelBtn.addEventListener("click", () => closeObsModal({ preserveDraft: false }));
 if (obsModal) {
   obsModal.addEventListener("click", (e) => {
     if (e.target === obsModal) {
-      obsModal.classList.add("hidden");
-      state.journalPendingDate = null;
+      closeObsModal({ preserveDraft: true });
     }
   });
 }
+window.addEventListener("beforeunload", () => {
+  if (obsModal && !obsModal.classList.contains("hidden") && !state.editingObsId) {
+    saveObsDraftNow();
+  }
+});
 if (obsSaveBtn) {
   obsSaveBtn.addEventListener("click", () => saveModalObservation(false));
 }
@@ -1469,6 +1467,7 @@ function createObsEntry() {
       if (radio && !radio.checked) {
         radio.checked = true;
         updateTypeUI(radio.value);
+        scheduleObsDraftSave();
       }
     });
   });
@@ -1508,6 +1507,7 @@ function createObsEntry() {
     renderEntryLinks(linksList, [...getEntryLinks(linksList), item]);
     linkInput.value = "";
     if (linkNameInput) linkNameInput.value = "";
+    scheduleObsDraftSave();
   };
   linkAddBtn.addEventListener("click", addLink);
   if (linkNameInput) {
@@ -1545,6 +1545,7 @@ function createObsEntry() {
       }
     }
     renderEntryImages(imageGrid, entry);
+    scheduleObsDraftSave();
   };
 
   imageZone.addEventListener("click", (e) => {
@@ -1571,6 +1572,7 @@ function createObsEntry() {
       const base64 = await resizeImageToBase64(file);
       entry._images.push(base64);
       renderEntryImages(imageGrid, entry);
+      scheduleObsDraftSave();
     } catch (err) {
       console.error("Paste image error", err);
       showToast("Failed to process clipboard image");
@@ -1591,6 +1593,9 @@ function createObsEntry() {
   });
 
   attachTagAutocomplete(entry);
+
+  entry.addEventListener("input", () => scheduleObsDraftSave());
+  entry.addEventListener("change", () => scheduleObsDraftSave());
 
   entry.querySelector(".obs-entry-remove").addEventListener("click", () => entry.remove());
 
@@ -1625,6 +1630,7 @@ function applyTagSuggestion(input, tag) {
   const caret = prefix.length + insertion.length;
   input.focus();
   input.setSelectionRange(caret, caret);
+  input.dispatchEvent(new Event("input", { bubbles: true }));
 }
 
 function attachTagAutocomplete(entry) {
@@ -1742,6 +1748,7 @@ function renderEntryLinks(container, links) {
     div.querySelector(".remove-link-btn").addEventListener("click", () => {
       normalized.splice(i, 1);
       renderEntryLinks(container, normalized);
+      scheduleObsDraftSave();
     });
     container.appendChild(div);
   });
@@ -1759,23 +1766,173 @@ function renderEntryImages(container, entry) {
     div.querySelector(".obs-modal-image-remove").addEventListener("click", () => {
       entry._images.splice(idx, 1);
       renderEntryImages(container, entry);
+      scheduleObsDraftSave();
     });
     container.appendChild(div);
   });
 }
 
+// ===================== Observation Draft (New Mode Only) =====================
+const OBS_DRAFT_STORAGE_KEY = "tradelog_obs_draft_v1";
+let obsDraftTimer = null;
+let obsDraftQuotaWarned = false;
+
+function readObsEntryDraftData(entry) {
+  const entryType = entry.querySelector('.obs-type-chip input[type="radio"]:checked')?.value || "default";
+  return {
+    entryType,
+    entryName: entry.querySelector(".obs-name-input")?.value || "",
+    docLink: entry.querySelector(".obs-doc-input")?.value || "",
+    text: entry.querySelector(".obs-text")?.value || "",
+    links: getEntryLinks(entry.querySelector(".obs-links-list")),
+    images: [...(entry._images || [])],
+    imagePending: !!entry.querySelector(".obs-image-pending")?.checked,
+    tags: entry.querySelector(".obs-tags")?.value || "",
+    folder: entry.querySelector(".obs-folder")?.value || state.folders[0],
+    priority: entry.querySelector(".obs-priority")?.value || "medium",
+    journalDate: state.journalPendingDate || null,
+    updatedAt: Date.now()
+  };
+}
+
+function hasObsDraftContent(draft) {
+  if (!draft) return false;
+  return Boolean(
+    draft.text?.trim() ||
+    draft.entryName?.trim() ||
+    draft.docLink?.trim() ||
+    (draft.links && draft.links.length > 0) ||
+    (draft.images && draft.images.length > 0) ||
+    draft.tags?.trim() ||
+    draft.imagePending ||
+    (draft.entryType && draft.entryType !== "default")
+  );
+}
+
+function clearObsDraft() {
+  clearTimeout(obsDraftTimer);
+  obsDraftTimer = null;
+  obsDraftQuotaWarned = false;
+  try {
+    localStorage.removeItem(OBS_DRAFT_STORAGE_KEY);
+  } catch (err) {
+    console.warn("Could not clear observation draft:", err);
+  }
+}
+
+function loadObsDraft() {
+  try {
+    const raw = localStorage.getItem(OBS_DRAFT_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (err) {
+    console.warn("Could not load observation draft:", err);
+    return null;
+  }
+}
+
+function saveObsDraftNow() {
+  if (state.editingObsId) return false;
+  const entry = obsModalBody?.querySelector(".obs-entry");
+  if (!entry) return false;
+
+  const draft = readObsEntryDraftData(entry);
+  if (!hasObsDraftContent(draft)) {
+    clearObsDraft();
+    return false;
+  }
+
+  try {
+    localStorage.setItem(OBS_DRAFT_STORAGE_KEY, JSON.stringify(draft));
+    return true;
+  } catch (err) {
+    // Fallback without images if base64 payloads exceed localStorage quota
+    try {
+      const compact = { ...draft, images: [], imagesOmitted: draft.images.length > 0 };
+      localStorage.setItem(OBS_DRAFT_STORAGE_KEY, JSON.stringify(compact));
+      if (!obsDraftQuotaWarned && compact.imagesOmitted) {
+        obsDraftQuotaWarned = true;
+        showToast("Draft saved (images too large for browser storage)");
+      }
+      return true;
+    } catch (innerErr) {
+      console.warn("Failed to save observation draft:", innerErr);
+      return false;
+    }
+  }
+}
+
+function scheduleObsDraftSave() {
+  if (state.editingObsId) return;
+  clearTimeout(obsDraftTimer);
+  obsDraftTimer = setTimeout(() => {
+    saveObsDraftNow();
+  }, 250);
+}
+
+function closeObsModal({ preserveDraft }) {
+  if (!state.editingObsId) {
+    if (preserveDraft) {
+      const saved = saveObsDraftNow();
+      if (saved) showToast("Draft saved");
+    } else {
+      clearObsDraft();
+    }
+  }
+  obsModal.classList.add("hidden");
+  state.journalPendingDate = null;
+}
+
 export function openCreateModal(opts = {}) {
   state.editingObsId = null;
-  state.journalPendingDate = opts.journalDate || null;
+  const draft = loadObsDraft();
+  const restoringDraft = hasObsDraftContent(draft);
+
+  state.journalPendingDate = restoringDraft
+    ? (draft.journalDate ?? opts.journalDate ?? null)
+    : (opts.journalDate || null);
+
   obsModalTitle.textContent = "New Observation";
   obsModalBody.innerHTML = "";
 
   const entry = createObsEntry();
-  entry.querySelector(".obs-folder").value = state.activeFolder !== "all" ? state.activeFolder : state.folders[0];
   entry.querySelector(".obs-entry-header").classList.add("hidden");
 
-  if (opts.entryType && entry._setType) {
-    entry._setType(opts.entryType, opts.entryName || "", opts.docLink || "");
+  if (restoringDraft) {
+    if (entry._setType) {
+      entry._setType(draft.entryType || "default", draft.entryName || "", draft.docLink || "");
+    }
+    entry.querySelector(".obs-text").value = draft.text || "";
+    entry.querySelector(".obs-tags").value = draft.tags || "";
+    entry.querySelector(".obs-priority").value = draft.priority || "medium";
+    entry.querySelector(".obs-image-pending").checked = !!draft.imagePending;
+    if (draft.folder && state.folders.includes(draft.folder)) {
+      entry.querySelector(".obs-folder").value = draft.folder;
+    } else {
+      entry.querySelector(".obs-folder").value = state.activeFolder !== "all" ? state.activeFolder : state.folders[0];
+    }
+    renderEntryLinks(entry.querySelector(".obs-links-list"), draft.links || []);
+    entry._images = [...(draft.images || [])];
+    renderEntryImages(entry.querySelector(".obs-image-grid"), entry);
+
+    const banner = document.createElement("div");
+    banner.id = "obs-draft-banner";
+    banner.className = "suggestion-banner";
+    banner.innerHTML = `
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+        <span class="suggestion-text">📝 Unsaved draft restored${draft.imagesOmitted ? " (images couldn't be cached)" : ""}</span>
+        <button type="button" class="btn-small" id="obs-discard-draft-btn">Discard Draft</button>
+      </div>
+    `;
+    banner.querySelector("#obs-discard-draft-btn").addEventListener("click", () => {
+      clearObsDraft();
+      openCreateModal(opts);
+    });
+    obsModalBody.appendChild(banner);
+  } else {
+    entry.querySelector(".obs-folder").value = state.activeFolder !== "all" ? state.activeFolder : state.folders[0];
+    if (opts.entryType && entry._setType) {
+      entry._setType(opts.entryType, opts.entryName || "", opts.docLink || "");
+    }
   }
 
   obsModalBody.appendChild(entry);
@@ -1786,7 +1943,8 @@ export function openCreateModal(opts = {}) {
 
   obsModal.classList.remove("hidden");
   setTimeout(() => {
-    if (opts.entryType && opts.entryType !== "default") {
+    const activeType = restoringDraft ? (draft.entryType || "default") : (opts.entryType || "default");
+    if (activeType !== "default") {
       const nameInput = entry.querySelector(".obs-name-input");
       if (nameInput) nameInput.focus();
     } else {
@@ -1891,7 +2049,9 @@ async function saveModalObservation(addAnother) {
   obsSaveBtn.textContent = "Saving…";
 
   try {
+    const isNewObs = !state.editingObsId;
     await saveObservation(state.editingObsId, data);
+    if (isNewObs) clearObsDraft();
     showToast(state.editingObsId ? "Observation updated" : "Observation saved");
     
     if (addAnother) {
