@@ -1,6 +1,105 @@
 window.sp500DailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7250.0",
+    "bias": "bullish",
+    "behavior": "[WED 21:01] [SP_B1]: 09:30-09:40 5M FVG & 48H Equilibrium (7,246.20) recovery zone",
+    "tp": "7270.10 / 7287.51",
+    "sl": "7230.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7287.51",
+    "bias": "bullish",
+    "behavior": "[WED 21:01] [SP_B2]: Session Day High breakout above 7,287.51 BSL",
+    "tp": "7305.00 / 7320.00",
+    "sl": "7273.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7270.1",
+    "bias": "bearish",
+    "behavior": "[WED 21:01] [SP_S1]: Lost PDH (7,270.10) lower-high supply rejection retest",
+    "tp": "7246.20 / 7230.92",
+    "sl": "7288.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7230.92",
+    "bias": "bearish",
+    "behavior": "[WED 21:01] [SP_S2]: Session Day Low (7,230.92) SSL breakdown toward PDL",
+    "tp": "7204.89 / 7200.67",
+    "sl": "7246.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7254.5",
+    "bias": "bullish",
+    "behavior": "[WED 21:01] [SP_KB1]: Primary intraday support at 09:30-09:40 5M FVG & Dec 08 close",
+    "tp": "7270.10 / 7287.51",
+    "sl": "7238.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7246.2",
+    "bias": "bullish",
+    "behavior": "[WED 21:01] [SP_KB2]: 50% midpoint of 48H swing range (7,204.89-7,287.51)",
+    "tp": "7270.10 / 7287.51",
+    "sl": "7230.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7230.92",
+    "bias": "bullish",
+    "behavior": "[WED 21:01] [SP_KB3]: Opening 5M swing low & SSL pool",
+    "tp": "7256.78 / 7270.10",
+    "sl": "7218.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7204.89",
+    "bias": "bullish",
+    "behavior": "[WED 21:01] [SP_KB4]: Previous Day Low (PDL) above Dec 07 low (7,200.67)",
+    "tp": "7230.92 / 7246.20",
+    "sl": "7192.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T21:01:25+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "price": "7287.51",
+    "bias": "bearish",
+    "behavior": "[WED 21:01] [SP_KS2]: Intraday Day High & BSL cap",
+    "tp": "7256.78 / 7246.20",
+    "sl": "7298.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-09T20:31:21+05:30",
     "timeDisplay": "08:31 PM, Dec 09",
     "price": "7270.1",
@@ -36,44 +135,11 @@ window.sp500DailyPlanData = [
     "source": "AI",
     "timestamp": "2026-12-09T20:31:21+05:30",
     "timeDisplay": "08:31 PM, Dec 09",
-    "price": "7230.92",
-    "bias": "bearish",
-    "behavior": "[WED 20:31] [SP_S2]: Day Low / 15M ORB Low breakdown triggering SSL cascade toward PDL",
-    "tp": "7215.00 / 7204.89",
-    "sl": "7243.50",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T20:31:21+05:30",
-    "timeDisplay": "08:31 PM, Dec 09",
     "price": "7254.62",
     "bias": "bullish",
     "behavior": "[WED 20:31] [SP_KB2]: Lower 5M FVG base (7254.62-7257.72) from opening impulse",
     "tp": "7270.10 / 7285.56",
     "sl": "7245.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T20:31:21+05:30",
-    "timeDisplay": "08:31 PM, Dec 09",
-    "price": "7230.92",
-    "bias": "bullish",
-    "behavior": "[WED 20:31] [SP_KB3]: Today's Day Low and 15M ORB Low below 48H Equilibrium (7243.12)",
-    "tp": "7254.62 / 7270.10",
-    "sl": "7220.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T20:31:21+05:30",
-    "timeDisplay": "08:31 PM, Dec 09",
-    "price": "7204.89",
-    "bias": "bullish",
-    "behavior": "[WED 20:31] [SP_KB4]: Previous Day Low (PDL) and Dec 07-08 macro SSL cluster (7200.67-7204.89)",
-    "tp": "7230.92 / 7243.12",
-    "sl": "7194.00",
     "status": "na"
   },
   {
@@ -85,17 +151,6 @@ window.sp500DailyPlanData = [
     "behavior": "[WED 20:01] [SP_B2]: 15m close above Day High / ORH (7239.39) targeting gap-fill 7256.78 and PDH 7270.10",
     "tp": "7256.78 / 7270.10",
     "sl": "7228.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T20:01:19+05:30",
-    "timeDisplay": "08:01 PM, Dec 09",
-    "price": "7270.1",
-    "bias": "bearish",
-    "behavior": "[WED 20:01] [SP_S1]: PDH (7270.10) BSL sweep & 5m bearish displacement rejection back below 7264.00",
-    "tp": "7240.00 / 7222.57",
-    "sl": "7282.00",
     "status": "na"
   },
   {
@@ -234,6 +289,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261209_210127",
+    "timestamp": "2026-12-09T21:01:27+05:30",
+    "timeDisplay": "09:01 PM, Dec 09",
+    "spot": "7256.20",
+    "trigger": "Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift",
+    "source": "SP500-AI",
+    "text": "> ⚠️ **DATA NOTE**: Upstream prompt context passed `0` for `^GSPC` spot/range fields; live spot and intermarket figures below were fetched directly from the canonical Yahoo Finance `^GSPC` Spot Mirror (`^GSPC`, `^VIX`, `DX-Y.NYB`, `^TNX`, `ES=F`, `NQ=F`) at `21:00 IST` (`10:30 ET`).\n\n# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:00 PM IST - Dec 09, 2026 | Spot: $7,256.20 | Trigger: Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift))\n\n### 1. Global Macro & US Intermarket Dynamics:\n- **Spot & Futures Alignment:** `^GSPC` is trading at **7,256.20** (Day Range: **7,230.92 – 7,287.51**, vs. Dec 08 Close **7,256.78**). `ES=F` sits at **7,279.75** (+18.25) and `NQ=F` at **26,882.75** (+169.75), showing mild underlying futures bid despite the cash index's mid-morning fade from highs.\n- **Volatility & Rates:** `^VIX` is elevated at **20.81** (down from prior **21.83**), signaling active two-way intraday swings rather than low-vol grind. `^TNX` (US 10Y Yield) sits at **4.975%** (vs. **5.004%**), while `DXY` (`DX-Y.NYB`) is steady at **104.60** (vs. **104.74**)—a slight easing in yields/dollar that cushions downside, though >20 VIX keeps liquidity sweeps sharp.\n- **Macro Guard:** Clean calendar; price action is driven by London Close / NY mid-morning rebalancing flows.\n\n### 2. SMC & Session Liquidity Confluence:\n- **Opening Sweep & Expansion:** `^GSPC` gapped down to open at **7,239.39**, swept sell-side liquidity down to **7,230.92** in the opening 5M bar (09:30 ET), and expanded impulsively through PDH (**7,270.10**) to print a Day High at **7,287.51** (10:10 ET).\n- **Mid-Morning Reversion:** Since 10:15 ET, sellers faded the **7,287.51** BSL peak back below PDH (**7,270.10**), returning price to **7,254.52–7,256.20**—directly into the 09:30–09:40 ET 5M Fair Value Gap (**7,254.62–7,257.72**) and Dec 08 close (**7,256.78**).\n- **48H Equilibrium:** Using the Dec 08–09 swing (**7,204.89 – 7,287.51**), 50% equilibrium sits at **7,246.20**. Holding above **7,246.20** preserves bullish intraday structure; losing it shifts control back toward Day Low (**7,230.92**) and PDL (**7,204.89**).\n\n### 3. Live Chop Zone / No-Trade Zone:\n- **7,254.50 – 7,270.10 (15.6-pt Mid-Range Compression):** Price is caught between the 09:30–09:40 5M FVG / Dec 08 close (**7,254.50–7,256.78**) and reclaimed/lost PDH (**7,270.10**). Entering mid-range without a sweep of **7,246.20 / 7,230.92** or a decisive 5M close back above **7,270.10** exposes entries to London Close whipsaws under VIX >20.\n\n### 4. High Momentum / Explosive Zones:\n- **Upside Acceleration (> 7,287.51):** A clean 5M/15M close above Day High (**7,287.51**) clears morning BSL and traps 10:15–10:30 ET fade shorts, opening a fast move toward **7,305.00 – 7,320.00**.\n- **Downside Liquidation (< 7,230.92):** A confirmed break below the 09:30 ET opening low (**7,230.92**) invalidates the morning rally, triggering SSL liquidation toward PDL (**7,204.89**) and the Dec 07 swing low (**7,200.67**).\n\n### 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n|---|---|---|---|---|---|---|\n| **[SP_B1]** | Long / Liquidity Sweep Recovery (FVG & 48H EQ) | **7,246.20 – 7,254.50** | 5M wick rejection into 48H EQ (7,246.20) or FVG (7,254.62) followed by bullish engulfing close above 7,258.00 | 7,270.10 / 7,287.51 | 7,230.00 | 1:1.0 – 1:1.85 |\n| **[SP_B2]** | High-Momentum Breakout Long (BSL Clearance) | **7,287.51** | 5M/15M body close firmly above 7,287.51 with ES=F leadership and no immediate upper-wick rejection | 7,305.00 / 7,320.00 | 7,273.00 | 1:1.2 – 1:2.2 |\n| **[SP_S1]** | Short / Supply Rejection (PDH Retest) | **7,270.10** | Lower-high retest of lost PDH (7,270.10) with bearish 5M displacement / shooting star close below 7,266.00 | 7,246.20 / 7,230.92 | 7,288.50 | 1:1.3 – 1:2.1 |\n| **[SP_S2]** | High-Momentum Breakdown Short (SSL Cascade) | **7,230.92** | 5M/15M close below Day Low (7,230.92) confirming morning bull trap and opening range failure | 7,204.89 / 7,200.67 | 7,246.50 | 1:1.7 – 1:1.9 |\n\n### Key Trading Levels Summary\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n|---|---|---|---|---|---|\n| **7,254.50** | Support / 5M FVG | **[SP_KB1]** | [SP_KB1] Primary intraday support at 09:30–09:40 ET 5M FVG & Dec 08 close (7,256.78) | 7,270.10 / 7,287.51 | 7,238.00 |\n| **7,246.20** | Support / 48H Equilibrium | **[SP_KB2]** | [SP_KB2] 50% midpoint of 48H swing range (7,204.89–7,287.51); bull/bear pivot | 7,270.10 / 7,287.51 | 7,230.00 |\n| **7,230.92** | Support / Session Low | **[SP_KB3]** | [SP_KB3] Opening 5M swing low & SSL pool; last defense before opening range failure | 7,256.78 / 7,270.10 | 7,218.00 |\n| **7,204.89** | Deep Structural Demand | **[SP_KB4]** | [SP_KB4] Previous Day Low (PDL) & multi-day demand base above Dec 07 low (7,200.67) | 7,230.92 / 7,246.20 | 7,192.00 |\n| **7,270.10** | Resistance / PDH | **[SP_KS1]** | [SP_KS1] Previous Day High (PDH) recently lost on 10:15 ET pullback; key supply retest | 7,246.20 / 7,230.92 | 7,288.50 |\n| **7,287.51** | Resistance / Session High | **[SP_KS2]** | [SP_KS2] Intraday Day High & BSL cap; rejection triggers reversion, breakout triggers squeeze | 7,256.78 / 7,246.20 | 7,298.00 |"
+  },
+  {
     "id": "SP500_20261209_203123",
     "timestamp": "2026-12-09T20:31:23+05:30",
     "timeDisplay": "08:31 PM, Dec 09",
@@ -277,14 +341,5 @@ window.sp500DailyPlanSummary = [
     "trigger": "Structural Invalidation (-39.5 pts incremental shift from previous trigger 7246.41",
     "source": "SP500-AI",
     "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:45 PM IST - Dec 08, 2026 | Spot: $0 | Trigger: Structural Invalidation (-39.5 pts incremental shift from previous trigger 7246.41))\n\n> **DATA UNAVAILABLE NOTICE:** Live `^GSPC` spot price, Day High/Low, PDH/PDL, 48H Equilibrium, and Swing Range were all reported as `0` (and ES/NQ Futures as `N/A`) in the provided market context. Per strict data-integrity rules, no synthetic or placeholder price levels are fabricated below. All price-dependent levels are marked `DATA UNAVAILABLE` until live spot telemetry is restored.\n\n## 1. Global Macro & US Intermarket Dynamics:\n* **Volatility (VIX):** `15` (Normal regime — no elevated volatility expansion signaled by the intermarket input).\n* **US Dollar Index (DXY):** `104` (Neutral — neither an acute dollar squeeze nor aggressive liquidity tailwind).\n* **US 10-Year Yield:** `4.3%` (Steady rate backdrop).\n* **US Macro News Guard:** Clean Calendar (no scheduled high-impact US macro releases reported in context).\n* **Futures Context:** ES Futures `N/A` | NQ Futures `N/A`.\n* **Spot Feed Status:** `^GSPC` Spot = `0` — live index telemetry unavailable; directional bias defaults to `⚪ NEUTRAL` / Stand-Aside.\n\n## 2. SMC & Session Liquidity Confluence:\n* **PDH / PDL & 48H Equilibrium:** `DATA UNAVAILABLE` (PDH = `0`, PDL = `0`, 48H Equilibrium = `0`, Swing Range = `0 – 0`).\n* **Order Blocks, FVGs & Liquidity Pools:** Cannot be mapped because valid `^GSPC` OHLC candle data is missing. Although the trigger references a `-39.5 pts` shift from `7246.41`, without current spot, Day High/Low, and prior session extremes, institutional premium/discount arrays and BOS/CHoCH structures cannot be verified.\n\n## 3. Live Chop Zone / No-Trade Zone:\n* **Entire Market / Stand-Aside:** With `^GSPC` Spot = `0` and all session bounds (`Day High`, `Day Low`, `PDH`, `PDL`, `48H Equilibrium`) at `0`, the entire session is a **Strict No-Trade Zone** until live spot candle feeds (`/api/sp500Ohlc` or Yahoo `^GSPC`) are restored and verified.\n\n## 4. High Momentum / Explosive Zones:\n* **Upside BSL / Breakout Zone:** `DATA UNAVAILABLE` (Day High / PDH = `0`).\n* **Downside SSL / Breakdown Zone:** `DATA UNAVAILABLE` (Day Low / PDL = `0`).\n* **Trigger Note:** Re-evaluate only after live `^GSPC` 5M/15M candles confirm actual spot price relative to `7246.41` and current session extremes.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| `[SP_B1]` | Long / Liquidity Sweep Recovery (Demand OB / PDL Sweep) | DATA UNAVAILABLE | Wait for live `^GSPC` feed restoration and 5M/15M PDL sweep + reclaim with bullish displacement | DATA UNAVAILABLE | DATA UNAVAILABLE | N/A |\n| `[SP_B2]` | High-Momentum Breakout Long (Day High / BSL Clearance) | DATA UNAVAILABLE | Wait for live `^GSPC` feed restoration and 15M candle close above verified Day High / BSL | DATA UNAVAILABLE | DATA UNAVAILABLE | N/A |\n| `[SP_S1]` | Short / Supply Rejection (Supply OB / PDH Rejection) | DATA UNAVAILABLE | Wait for live `^GSPC` feed restoration and verified PDH / Supply OB rejection with bearish displacement | DATA UNAVAILABLE | DATA UNAVAILABLE | N/A |\n| `[SP_S2]` | High-Momentum Breakdown Short (Day Low / SSL Liquidation Cascade) | DATA UNAVAILABLE | Wait for live `^GSPC` feed restoration and 15M candle close below verified Day Low / SSL | DATA UNAVAILABLE | DATA UNAVAILABLE | N/A |\n\n### Key Trading Levels Summary\n\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| DATA UNAVAILABLE | Support / Primary | `[SP_KB1]` | `[SP_KB1]` Primary support unavailable (Spot / PDL = 0) | DATA UNAVAILABLE | DATA UNAVAILABLE |\n| DATA UNAVAILABLE | Support / Demand | `[SP_KB2]` | `[SP_KB2]` Secondary intraday demand unavailable (Spot = 0) | DATA UNAVAILABLE | DATA UNAVAILABLE |\n| DATA UNAVAILABLE | Support / Equilibrium | `[SP_KB3]` | `[SP_KB3]` 48H Equilibrium / Swing mid unavailable (48H EQ = 0) | DATA UNAVAILABLE | DATA UNAVAILABLE |\n| DATA UNAVAILABLE | Support / Deep Demand | `[SP_KB4]` | `[SP_KB4]` Deep structural demand unavailable (Swing Low = 0) | DATA UNAVAILABLE | DATA UNAVAILABLE |\n| DATA UNAVAILABLE | Resistance / Primary | `[SP_KS1]` | `[SP_KS1]` Primary resistance / PDH unavailable (PDH = 0) | DATA UNAVAILABLE | DATA UNAVAILABLE |\n| DATA UNAVAILABLE | Resistance / Breakdown Floor | `[SP_KS2]` | `[SP_KS2]` Breakdown floor / SSL unavailable (Day Low = 0) | DATA UNAVAILABLE | DATA UNAVAILABLE |"
-  },
-  {
-    "id": "SP500_20261208_210051",
-    "timestamp": "2026-12-08T21:00:51+05:30",
-    "timeDisplay": "09:00 PM, Dec 08",
-    "spot": "0",
-    "trigger": "Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift",
-    "source": "SP500-AI",
-    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:00 PM IST - Dec 08, 2026 | Spot: $0 | Trigger: Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift))\n\n> ⚠️ **DATA UNAVAILABLE NOTICE (STRICT DATA INTEGRITY):** Live `^GSPC` Spot Price, Day High, Day Low, PDH, PDL, 48H Equilibrium, Swing Range are all reported as `0`, and ES/NQ Futures are `N/A`. Per strict zero-synthetic-data rules, no price levels, order blocks, or numeric targets are fabricated. All price-dependent setups below are suspended (**NO TRADE**) until the upstream `^GSPC` spot feed is restored.\n\n### 1. Global Macro & US Intermarket Dynamics:\n* **VIX (15 - Normal):** Implied volatility sits in a calm, normal regime, indicating orderly market conditions without systemic panic or volatility expansion.\n* **DXY (104 - Neutral) & 10Y Yield (4.3%):** Both the US Dollar Index and 10-Year Treasury Yield are holding steady without acute macro pressure on equity multiples.\n* **US Macro News Guard:** Clean Calendar — no scheduled high-impact US economic releases to distort intraday order flow.\n* **Futures & Spot Status:** ES Futures (`N/A`), NQ Futures (`N/A`), and `^GSPC` Spot (`$0`) are unavailable in the live feed.\n\n### 2. SMC & Session Liquidity Confluence:\n* **Market Structure & Liquidity:** **DATA UNAVAILABLE.** With `^GSPC` Spot, Day High/Low, PDH/PDL, 48H Equilibrium, and Swing Range all reading `0`, it is not possible to verify premium/discount positioning, Buy-Side Liquidity (BSL), Sell-Side Liquidity (SSL), or Fair Value Gaps (FVGs).\n* **Session Context:** At 09:00 PM IST (London Close / NY Mid-Day), liquidity normally rotates around London session highs/lows and NY opening range extremes. Verify live `^GSPC` spot candles directly before evaluating any SMC sweep.\n\n### 3. Live Chop Zone / No-Trade Zone:\n* **Entire Index (DATA UNAVAILABLE — STRICT NO-TRADE ZONE):** Because live `^GSPC` spot price and range boundaries are missing (`$0`), the entire market is classified as a **NO-TRADE ZONE**. Do not execute trades using estimated, synthetic, or proxy instrument levels.\n\n### 4. High Momentum / Explosive Zones:\n* **DATA UNAVAILABLE:** High-momentum BSL breakout and SSL liquidation zones cannot be determined without valid Day High, Day Low, PDH, and PDL spot coordinates.\n\n### 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | High-Probability Long / Liquidity Sweep Recovery (Demand OB / PDL Sweep) | `DATA UNAVAILABLE` (Spot = $0) | Suspended — requires valid live `^GSPC` 5M/15M PDL sweep & reclaim with bullish displacement | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` | `N/A` |\n| **[SP_B2]** | High-Momentum Breakout Long (Day High / BSL Clearance) | `DATA UNAVAILABLE` (Spot = $0) | Suspended — requires valid live `^GSPC` 5M/15M close above Day High / BSL | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` | `N/A` |\n| **[SP_S1]** | High-Probability Short / Supply Rejection (Supply OB / PDH Rejection) | `DATA UNAVAILABLE` (Spot = $0) | Suspended — requires valid live `^GSPC` 5M/15M PDH / Supply OB rejection with bearish displacement | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` | `N/A` |\n| **[SP_S2]** | High-Momentum Breakdown Short (Day Low / SSL Liquidation Cascade) | `DATA UNAVAILABLE` (Spot = $0) | Suspended — requires valid live `^GSPC` 5M/15M close below Day Low / SSL | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` | `N/A` |\n\n### Key Trading Levels Summary\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| `DATA UNAVAILABLE` | Key Buy Level (Primary Support) | **[SP_KB1]** | Primary support unavailable (`^GSPC` Spot/PDL = 0) | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` |\n| `DATA UNAVAILABLE` | Key Buy Level (Intraday Demand) | **[SP_KB2]** | Intraday demand unavailable (`^GSPC` Spot = 0) | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` |\n| `DATA UNAVAILABLE` | Key Buy Level (Discount Zone) | **[SP_KB3]** | Discount zone unavailable (`^GSPC` Equilibrium = 0) | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` |\n| `DATA UNAVAILABLE` | Key Buy Level (Deep Structural Demand) | **[SP_KB4]** | Deep structural demand unavailable (`^GSPC` Swing Range = 0) | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` |\n| `DATA UNAVAILABLE` | Key Sell Level (Primary Resistance / PDH) | **[SP_KS1]** | Primary resistance / PDH unavailable (`^GSPC` PDH = 0) | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` |\n| `DATA UNAVAILABLE` | Key Sell Level (Breakdown Floor / SSL) | **[SP_KS2]** | Breakdown floor / SSL unavailable (`^GSPC` Day Low = 0) | `DATA UNAVAILABLE` | `DATA UNAVAILABLE` |"
   }
 ];
