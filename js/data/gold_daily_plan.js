@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-09T10:01:32+05:30",
+    "timeDisplay": "10:01 AM, Dec 09",
+    "price": "3741.0",
+    "bias": "bullish",
+    "behavior": "[WED 10:01] [G_B1]: BACKUP (Asian Low $3737.40 / -2\u03c3): wick sweeps below $3737.40, then a 5M/15M green close back above $3741.00",
+    "tp": "$3755.20 / $3763.00",
+    "sl": "$3730.50",
+    "status": "na",
+    "spread": "SL $10.50 (1.16x 15m ATR) | R:R 1:1.4 / 1:2.1 | Risk/0.01 lot ~$10.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:01:32+05:30",
+    "timeDisplay": "10:01 AM, Dec 09",
+    "price": "3757.0",
+    "bias": "bullish",
+    "behavior": "[WED 10:01] [G_B2]: BACKUP (4H EQ $3756.03 / Micro-EQ): 15m close above $3757.50 with expanding volume and a holding retest",
+    "tp": "$3769.50 / $3778.50",
+    "sl": "$3746.80",
+    "status": "na",
+    "spread": "SL $10.20 (1.13x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$10.20 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:01:32+05:30",
+    "timeDisplay": "10:01 AM, Dec 09",
+    "price": "3763.0",
+    "bias": "bearish",
+    "behavior": "[WED 10:01] [G_S1]: BACKUP (Daily VWAP / BSL $3765.30): wick above $3765.30, then a 5M/15M red close back below $3763.00",
+    "tp": "$3750.20 / $3741.50",
+    "sl": "$3773.50",
+    "status": "na",
+    "spread": "SL $10.50 (1.16x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$10.50 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:01:32+05:30",
+    "timeDisplay": "10:01 AM, Dec 09",
+    "price": "3748.5",
+    "bias": "bearish",
+    "behavior": "[WED 10:01] [G_S2]: \u2605 PRIMARY (1H shelf low $3749.72 / deep OTE): 15m close below $3749.72, then a retest rejection with a 5M red close below $3748.50",
+    "tp": "$3736.00 / $3724.50",
+    "sl": "$3758.50",
+    "status": "na",
+    "spread": "SL $10.00 (1.10x 15m ATR) | R:R 1:1.2 / 1:2.4 | Risk/0.01 lot ~$10.00 | 14D ADR 48% used | VWAP -0.8\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-09T09:46:10+05:30",
     "timeDisplay": "09:46 AM, Dec 09",
     "price": "3750.6",
@@ -387,6 +435,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261209_100136",
+    "timestamp": "2026-12-09T10:01:36+05:30",
+    "timeDisplay": "10:01 AM, Dec 09",
+    "spot": "3782.80",
+    "trigger": "Level Exhaustion Breakout (GOLD Spot $3782.80 > Max Plan Target $3764.00 + Buffer $3.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (10:00 AM IST - Dec 09, 2026 | Spot: $3782.80 | Trigger: Level Exhaustion Breakout (GOLD Spot $3782.80 > Max Plan Target $3764.00 + Buffer $3.00))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is 104.72 (+0.08% on the day, flat on the 1H). The inverted DXY panel on the chart has been flat for hours, so there is no fresh macro push either way.\n- US10Y is 5.00% (+1.5 bps on the 1H), a mild headwind for gold.\n- XAU/XAG is 83.58 and silver is outperforming (+2.01% vs gold +0.55%), which supports the bullish SMT divergence behind the BACKUP longs.\n- GVZ is 29.64, high enough to cause stop-hunt wicks.\n- There are no high-impact USD events today and no London or COMEX fix within 90 minutes. Price action alone drives the next move.\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- Spot (~$3754.5) is below Daily VWAP ($3763.02, z -0.77σ). The chart shows the VWAP rejecting the bounce from $3737, so the hard regime is TREND DOWN.\n- 4H CRT turtle soup is active (swept $3740.76, reclaimed), but the reclaim stalled at the 4H EQ ($3756.03). Price is coiling just below it.\n- The 1H shelf is $3749.72–$3765.30. Equal highs (BSL) at $3765.30 are a stop-hunt magnet.\n- PD value is $3770.76–$3782.28, so the PD VAL at $3770.76 now acts as overhead supply.\n- Below price, -1σ is $3751.95, deep OTE is $3747.10–$3751.08, and -2σ is $3740.87 next to the Asian Low at $3737.40.\n- ADR is 48% consumed, so there is room for expansion.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- **$3751.95–$3757.51** is the chop zone. It covers the -1σ line, the Micro-EQ and the 4H EQ.\n- Latest 15m tick volume is 0.44x average and ATR is 0.77x, so price is coiling.\n- Do not enter inside this zone. Wait for a close outside it, or a sweep wick followed by a reclaim close.\n\n**4. High Momentum / Explosive Zones:**\n- A 15m close below **$3749.72** (1H shelf low and OTE top) can run down through -2σ to the Asian Low ($3737.40) and then Fib 1.272 ($3724.26).\n- A sweep of **$3765.30** (equal highs) and a rejection back below VWAP gives a fast snap toward $3750.\n- On the upside, a close above **$3770.76** (PD VAL) turns bias neutral and opens $3781–$3785.\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] | BACKUP – Counter-trend Long: Asian Low sweep and reclaim (bullish SMT, -2σ) | $3741.00 (Asian Low $3737.40 / -2σ $3740.87) | Wick sweeps below $3737.40, then a 5M/15M close back above $3741 with a green body. | $3755.20 / $3763.00 | $3730.50 | 1:1.35 / 1:2.1 |\n| [G_B2] | BACKUP – Counter-trend Long: 4H EQ reclaim | $3757.00 (4H EQ $3756.03 / Micro-EQ $3757.51) | 15m closes above $3757.50 with expanding volume, and a retest holds above the EQ. | $3769.50 / $3778.50 | $3746.80 | 1:1.23 / 1:2.1 |\n| [G_S1] | BACKUP – Fade Short: sweep of equal highs at VWAP | $3763.00 (Daily VWAP $3763.02 / BSL $3765.30) | Wick above $3765.30, then a 5M/15M close back below $3763 with a red body. | $3750.20 / $3741.50 | $3773.50 | 1:1.22 / 1:2.05 |\n| [G_S2] | ★ PRIMARY – Breakdown Short (with trend) | $3748.50 (1H shelf low $3749.72 / deep OTE) | 15m closes below $3749.72, then a retest rejection that closes below $3748.50 with red volume. | $3736.00 / $3724.50 | $3758.50 | 1:1.25 / 1:2.4 |\n\n- Preferred trade: [G_S2]. Do not trade it inside the chop zone.\n- Longs are counter-trend today. Take them only on a full sweep and reclaim.\n\n`"
+  },
+  {
     "id": "GOLD_20261209_094612",
     "timestamp": "2026-12-09T09:46:12+05:30",
     "timeDisplay": "09:46 AM, Dec 09",
