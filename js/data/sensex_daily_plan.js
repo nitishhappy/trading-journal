@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-09T10:30:53+05:30",
+    "timeDisplay": "10:30 AM, Dec 09",
+    "price": "84645",
+    "bias": "bullish",
+    "behavior": "[WED 10:30] [B1]: Sweep of 84,606 SSL then 5m close back above 84,606 with the 84,645-84,654 ignition OB holding",
+    "tp": "84,764 / 84,921",
+    "sl": "84,575",
+    "status": "na",
+    "spread": "Buy 84,600 CE + Sell 84,800 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:30:53+05:30",
+    "timeDisplay": "10:30 AM, Dec 09",
+    "price": "84926",
+    "bias": "bullish",
+    "behavior": "[WED 10:30] [B2]: Sustained 5m close ABOVE 84,925.69 (day high / shelf high) with expanding volume and a retest hold",
+    "tp": "85,050 / 85,200",
+    "sl": "84,840",
+    "status": "na",
+    "spread": "Buy 84,900 CE + Sell 85,100 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:30:53+05:30",
+    "timeDisplay": "10:30 AM, Dec 09",
+    "price": "84606",
+    "bias": "bearish",
+    "behavior": "[WED 10:30] [S1]: 5m close BELOW 84,606 equal lows with no reclaim and a failed retest from below",
+    "tp": "84,523 / 84,478",
+    "sl": "84,690",
+    "status": "na",
+    "spread": "Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T10:30:53+05:30",
+    "timeDisplay": "10:30 AM, Dec 09",
+    "price": "84921",
+    "bias": "bearish",
+    "behavior": "[WED 10:30] [S2]: Wick above 84,921-84,926 that closes back below 84,880 on a 5m candle with red volume",
+    "tp": "84,764 / 84,700",
+    "sl": "84,960",
+    "status": "na",
+    "spread": "Buy 84,900 PE + Sell 84,700 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-09T09:45:48+05:30",
     "timeDisplay": "09:45 AM, Dec 09",
     "price": "84810",
@@ -1299,6 +1347,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261209_103056",
+    "timestamp": "2026-12-09T10:30:56+05:30",
+    "timeDisplay": "10:30 AM, Dec 09",
+    "spot": "84531.51",
+    "trigger": "Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (10:30 AM IST - Dec 09, 2026 | Spot: 84531.51 | Trigger: Scheduled 10:30 AM Update (True Intraday Option Chain & Structure Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Strict Chop Zone (84,606 – 84,921): This is the 1H shelf. The 50% micro-EQ at 84,764 is the anchor, and it sits close to the daily EQ (84,724) and the swing-EQ (84,700). Avoid fresh entries between 84,700 and 84,790.\n- 15M ORB (84,523 – 84,792): Price is still inside the range. Only a 5m close outside it counts as a breakout.\n- Do not trade the 84,700–84,790 stack of EQ levels. Wait for a sweep or a close outside the shelf.\n\n4. High Momentum / Explosive Zones:\n- Liquidity Sweep / Spring (Sweep of 84,606 SSL, 2 equal-low taps, then 5m close back above): A Judas probe toward 84,580–84,600 that reclaims the level can run into the 84,645–84,654 ignition OB and then to 84,764 and 84,921.\n- Bearish Breakdown (5m close below 84,606 with no reclaim): The SSL is taken and the shelf fails. This opens a fast move to the day low at 84,523, then to the swing low at 84,478.\n- Explosive Breakout (5m close above 84,925.69 on expanding volume): This clears the day high and the shelf high at 84,921.78 together. Buy stops sit above and can drive a move to 85,050–85,200.\n- Supply Trap (Wick above 84,921 that closes back below 84,880): This is a failed breakout and a sweep of buy-side liquidity. It can rotate down to the EQ cluster at 84,764 and 84,700.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (Spring Reclaim at Ignition OB): Wait for a sweep below 84,606, then a 5m close back above 84,606 with the OB at 84,645–84,654 holding. Enter on the reclaim. | TP: 84,764 / 84,921 | SL: 84,575 (5m close below) | 💡 Buy 84,600 CE + Sell 84,800 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Day-High Breakout): Sustained 5m close above 84,925.69 with expanding volume and a hold on the retest. | TP: 85,050 / 85,200 | SL: 84,840 | 💡 Buy 84,900 CE + Sell 85,100 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (SSL Breakdown): 5m close below 84,606 with no reclaim, followed by a failed retest from below. | TP: 84,523 / 84,478 | SL: 84,690 | 💡 Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (Shelf-High Rejection): A sweep of 84,921–84,926 that closes back below 84,880 on a 5m candle, with red volume. | TP: 84,764 / 84,700 | SL: 84,960 | 💡 Buy 84,900 PE + Sell 84,700 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261209_094551",
     "timestamp": "2026-12-09T09:45:51+05:30",
     "timeDisplay": "09:45 AM, Dec 09",
