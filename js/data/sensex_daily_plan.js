@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-09T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 09",
+    "price": "84484",
+    "bias": "bullish",
+    "behavior": "[WED 13:30] [B1]: 5m/15m bullish reclaim above 84,447.56 SSL and 84,483.95 Ignition OB after Judas Sweep near Day Low",
+    "tp": "84,559.57 / 84,646.26 / 84,671.58",
+    "sl": "84,365.00",
+    "status": "na",
+    "spread": "Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 09",
+    "price": "84672",
+    "bias": "bullish",
+    "behavior": "[WED 13:30] [B2]: Sustained 5m/15m close ABOVE 84,671.58 Equal Highs (BSL) and Macro 50% EQ confirming breakout toward ORB High",
+    "tp": "84,791.67 / 84,925.69",
+    "sl": "84,559.00",
+    "status": "na",
+    "spread": "Buy 84,700 CE + Sell 84,900 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 09",
+    "price": "84646",
+    "bias": "bearish",
+    "behavior": "[WED 13:30] [S1]: Liquidity sweep above 84,671.58 BSL followed by 5m/15m bearish close back BELOW 84,646.26 Macro 50% Daily EQ",
+    "tp": "84,559.57 / 84,447.56",
+    "sl": "84,740.00",
+    "status": "na",
+    "spread": "Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 09",
+    "price": "84367",
+    "bias": "bearish",
+    "behavior": "[WED 13:30] [S2]: Sustained 5m/15m close BELOW 84,366.84 Macro Day Low confirming failed SSL spring reclaim",
+    "tp": "84,200.00 / 84,050.00",
+    "sl": "84,484.00",
+    "status": "na",
+    "spread": "Buy 84,400 PE + Sell 84,200 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-09T10:30:53+05:30",
     "timeDisplay": "10:30 AM, Dec 09",
     "price": "84645",
@@ -1347,6 +1395,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261209_133101",
+    "timestamp": "2026-12-09T13:31:01+05:30",
+    "timeDisplay": "01:31 PM, Dec 09",
+    "spot": "84371.99",
+    "trigger": "Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (01:30 PM IST - Dec 09, 2026 | Spot: 84371.99 | Trigger: Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Current Spot (`84,371.99`) is testing just above the Macro Day Low (`84,366.84`) after slipping below the Immediate 1H/2H Consolidation Shelf Low and Equal Lows (SSL) at `84,447.56`.\n- Strict Chop / No-Trade Zone: `84,447.56 – 84,671.58`, anchored around the 50% Micro-EQ / Swing-EQ at `84,559.57` and overlapping the 15M ORB Low (`84,523.06`). Avoid random entries near `84,559.57` during the 13:30–15:30 IST Institutional Power Hour until a directional sweep-and-reclaim or clean range expansion confirms.\n- Macro 50% Daily Equilibrium sits at `84,646.26` between Day Low (`84,366.84`) and Day High (`84,925.69`), acting as the upper intraday balance pivot ahead of the 15M ORB High (`84,791.67`).\n\n4. High Momentum / Explosive Zones:\n- Bullish Spring / Judas Sweep Reversal (Reclaim above 84,483.95): Spot has probed beneath the 2-tap Equal Lows (SSL) at `84,447.56` toward `84,366.84`; a sharp 5m/15m reclaim through the Parabolic Ignition Order Block (`84,480.47 – 84,483.95`, origin of a prior +110.48 pt expansion) triggers short-covering toward `84,559.57` and `84,646.26`.\n- Bearish Day-Low Breakdown (Acceptance below 84,366.84): Failure to reclaim `84,447.56` followed by a sustained 5m/15m close below Macro Day Low (`84,366.84`) confirms institutional distribution and opens Power Hour downside liquidation toward `84,200` and `84,050`.\n- Bullish Range Expansion (Breakout above 84,671.58): Acceptance above the 2-tap Equal Highs (BSL) at `84,671.58` and Macro 50% Equilibrium (`84,646.26`) clears resting buy-side stops, accelerating momentum toward the 15M ORB High (`84,791.67`) and Day High (`84,925.69`).\n- Bearish Stop-Hunt SFP Trap (Rejection at 84,671.58): A wick sweep above `84,671.58` (BSL) that fails to hold and closes back below `84,646.26` signals a classic Stop-Hunt SFP, rotating price back down to the `84,559.57` Micro-EQ and `84,447.56` SSL shelf.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (SSL Judas Sweep & Parabolic Ignition OB Reclaim): 5m/15m bullish close reclaiming `84,447.56` SSL and `84,483.95` Ignition OB after probing Day Low (`84,366.84`). | TP: `84,559.57 / 84,646.26 / 84,671.58` | SL: `84,365.00` | 💡 Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (BSL & 15M ORB Expansion Breakout): Sustained 5m/15m close above `84,671.58` Equal Highs (BSL) with expanding momentum above Macro 50% EQ (`84,646.26`). | TP: `84,791.67 / 84,925.69` | SL: `84,559.00` | 💡 Buy 84,700 CE + Sell 84,900 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (BSL Stop-Hunt SFP Mean Reversion): Liquidity sweep above `84,671.58` followed by a 5m/15m bearish rejection candle closing back below `84,646.26` (Macro 50% EQ). | TP: `84,559.57 / 84,447.56` | SL: `84,740.00` | 💡 Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (Macro Day Low Breakdown): Sustained 5m/15m close below `84,366.84` (Macro Day Low) confirming failed spring reclaim beneath `84,447.56` SSL. | TP: `84,200.00 / 84,050.00` | SL: `84,484.00` | 💡 Buy 84,400 PE + Sell 84,200 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261209_103056",
     "timestamp": "2026-12-09T10:30:56+05:30",
     "timeDisplay": "10:30 AM, Dec 09",
