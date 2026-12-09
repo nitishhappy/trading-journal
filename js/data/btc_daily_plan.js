@@ -1,6 +1,50 @@
 window.btcDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-09T13:31:30+05:30",
+    "timeDisplay": "01:31 PM, Dec 09",
+    "price": "47985.79",
+    "bias": "bullish",
+    "behavior": "[WED 13:31] [B1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep below $47,985.79 (SSL/Demand Shelf inside 1H Bullish FVG) followed by an immediate 5M candle body close back ABOVE $47,985.79 with positive Spot CVD absorption",
+    "tp": "48,538.11 / 48,869.50",
+    "sl": "47,709.63",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T13:31:30+05:30",
+    "timeDisplay": "01:31 PM, Dec 09",
+    "price": "48576.77",
+    "bias": "bullish",
+    "behavior": "[WED 13:31] [B2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively ABOVE $48,576.77 (24H/Asian High BSL) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze)",
+    "tp": "49,152.09 / 49,497.28",
+    "sl": "48,289.11",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T13:31:30+05:30",
+    "timeDisplay": "01:31 PM, Dec 09",
+    "price": "48691.83",
+    "bias": "bearish",
+    "behavior": "[WED 13:31] [S1]: \u26a0\ufe0f BACKUP \u2014 5M Liquidity Sweep above $48,691.83 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $48,691.83 with negative Taker Delta",
+    "tp": "48,139.51 / 47,808.12",
+    "sl": "48,967.99",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-09T13:31:30+05:30",
+    "timeDisplay": "01:31 PM, Dec 09",
+    "price": "47328.09",
+    "bias": "bearish",
+    "behavior": "[WED 13:31] [S2]: \u26a0\ufe0f BACKUP \u2014 15M full-body candle close decisively BELOW $47,328.09 (00:00 UTC Daily Open SSL Structural Floor) confirming a long-liquidation cascade",
+    "tp": "46,752.77 / 46,407.58",
+    "sl": "47,615.75",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-09T13:01:28+05:30",
     "timeDisplay": "01:01 PM, Dec 09",
     "price": "47990.02",
@@ -8,17 +52,6 @@ window.btcDailyPlanData = [
     "behavior": "[WED 13:01] [B1]: \u2605 A+ PRIMARY \u2014 5M Liquidity Sweep below $47,990.02 (SSL / 15M Bullish FVG top) followed by an immediate 5M candle body close back ABOVE $47,990.02 with positive Spot CVD absorption.",
     "tp": "48,515.90 / 48,831.43",
     "sl": "47,727.08",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-09T13:01:28+05:30",
-    "timeDisplay": "01:01 PM, Dec 09",
-    "price": "48576.77",
-    "bias": "bullish",
-    "behavior": "[WED 13:01] [B2]: \u2605 A+ PRIMARY \u2014 15M full-body candle close decisively ABOVE $48,576.77 (BSL / Asian High) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze).",
-    "tp": "49,124.57 / 49,453.25",
-    "sl": "48,302.87",
     "status": "na"
   },
   {
@@ -289,6 +322,15 @@ window.btcDailyPlanData = [
 
 window.btcDailyPlanSummary = [
 {
+    "id": "BTC_20261209_133132",
+    "timestamp": "2026-12-09T13:31:32+05:30",
+    "timeDisplay": "01:31 PM, Dec 09",
+    "spot": "48247.15",
+    "trigger": "London Open (European Session Start",
+    "source": "BTC-AI",
+    "text": "# ₿ Bitcoin (BTC/USD) Tactical Update (01:30 PM IST - Dec 09, 2026 | Spot: $48247.15 | Trigger: London Open (European Session Start))\n\n- **Daily Market Bias:** ⚪ **NEUTRAL** | **Bias Score:** `-0.2 / +6.0` | **Confidence:** Neutral / Rotational\n- **00:00 UTC Daily Open:** `$47,328.09` (`05:30 AM IST`) | **Prior Day Range:** `$46,191.05` (PDL) – `$48,168.00` (PDH) | **Prior Day Close:** `$47,328.08`\n- **Live Spot Context:** `$48,247.15` | **Day High:** `$48,485.99` | **Day Low:** `$46,805.96`\n- **Bias Invalidation Reference:** Range Boundaries (`$46,191.05` PDL – `$48,168.00` PDH | `00:00 UTC` Open Pivot: `$47,328.09`)\n- **Tactical Directives:** Rotational Range / Liquidity Sweep Regime. Avoid mid-range breakout chasing inside the equilibrium box; prioritize **★ A+ PRIMARY** setups aligned with **Institutional Spot Accumulation** (`[B1]` 5M SSL sweep at `$47,985.79` or `[B2]` 15M BSL breakout above `$48,576.77`).\n\n---\n\n## 1. Market Structure, HTF CRT & Crypto-Native Orderflow Telemetry (v2)\n\n- **Live Spot & Intraday Momentum:** BTC/USD Spot is trading at `$48,247.15` (prediction snapshot `$48,238.93`), holding above the 15M 9 EMA (`$48,025.52`), 15M 21 EMA (`$47,776.45`), and 15M 200 EMA (`$47,161.70`). 15M ATR is `$230.13` with ADX at `44.7`, indicating strong intraday trend momentum above the `00:00 UTC` Daily Open (`$47,328.09`).\n- **Multi-Timeframe Structure:**\n  - **4-Hour Macro Trend:** Neutral Rotational (`4H 9 EMA: $47,477.34`, `4H Range: $47,605.30–$48,576.77`).\n  - **1-Hour Macro Trend:** Bullish (trading firmly above `1H 9 EMA: $47,755.91`).\n- **True Institutional Session Anchors:**\n  - `00:00 UTC` Daily Open (`05:30 AM IST`): `$47,328.09`\n  - **Asian Range (`00:00–08:00 UTC`):** `$46,830.64 – $48,576.77`\n  - **Active Session:** **London Session (`08:00–13:30 UTC`)** — European sweep of Asian extremes / expansion setup.\n  - **US Spot BTC ETF Window (`13:30–20:00 UTC`, IBIT/FBTC):** Prior window range `$46,191.05 – $47,888.26` (Close: `$47,735.42`).\n- **Real-Time Taker CVD (Spot vs. Perp Orderflow):**\n  - **1H Spot CVD:** `+29.3 BTC` | **4H Spot CVD:** `+299.2 BTC`\n  - **1H Perp CVD:** `-122.7 BTC` | **4H Perp CVD:** `+2,932.6 BTC`\n  - **Active Orderflow Regime:** 🐋 **Institutional Spot Accumulation** — Spot buyers are absorbing while 1H Perp takers press short, creating a constructive bullish spring dynamic if SSL holds.\n- **4-Quadrant Open Interest (OI Δ%) + Price + Funding Regime & Spot-Perp Basis:**\n  - **OI Regime:** **Consolidation / Equilibrium Coil** (`1H Price: +0.02%`, `1H OI Δ: +0.33%` [`+362 BTC`]; `4H OI Δ: +1.31%` [`+1,423 BTC`]). Active OI stands at `110,355 BTC` (`$5.32B`), with Top Trader L/S Ratio at `1.56` (`60.9%` Long).\n  - **Funding Rate:** `+0.0043%` (Neutral / Healthy Reset within the `0.000%–0.010%` baseline).\n  - **Spot-Perp Basis:** **Spot Premium** (`$-21.0` / `-0.044%`), reflecting institutional spot bidding alongside perp hedging.\n- **Intermarket & BTC/ETH Intraday SMT Divergence:**\n  - **BTC/ETH SMT:** ⚪ **No Active SMT Divergence** (BTC leading; ETH at `$1,437.07`, `+1.14%` 4H, lagging BTC by `-0.57%` over 4H).\n  - **Macro Intermarket:** `NQ=F` `$26,494.75` (Consolidating Nasdaq-100), `DXY` `$104.76` (Consolidating Dollar Index), `ES=F` `$7,227.75` (Bullish S&P 500 — tailwind for BTC).\n- **Macro Sentiment & News Guard:** Fear & Greed Index at `5/100` (Extreme Fear); `USDT.D` `9.84%`; `BTC.D` `55.62%`; CME Last `$48,350.00` (Spread `$-111.07` vs. `$48,238.93`). 🔴 **High-Impact News:** BlackRock Bitcoin ETF filing flags quantum risk not mentioned by its CFO.\n\n---\n\n## 2. SMC, Volume Profile & Liquidation Pool Magnets\n\n- **Buy-Side Liquidity (BSL) & Short Liquidation Pools:**\n  - Resting stops above `$48,576.77` (24H/Asian High Ceiling) and PDH (`$48,168.00`, already swept intraday).\n  - **50x Short Liquidation Magnet:** `$49,451.15`\n  - **25x Short Liquidation Pool:** `$50,325.53`\n- **Sell-Side Liquidity (SSL) & Long Liquidation Pools:**\n  - Resting stops below `$47,985.79` (Session/Demand Floor) and PDL (`$46,191.05`).\n  - **50x Long Liquidation Magnet:** `$45,987.69`\n  - **25x Long Liquidation Pool:** `$42,874.89`\n- **24H Volume Profile & Institutional Benchmarks:**\n  - **POC:** `$47,521.82` | **VAH:** `$47,776.46` | **VAL:** `$47,121.66`\n  - **`00:00 UTC` VWAP:** `$47,594.47`\n- **True Unmitigated Fair Value Gaps (FVG):**\n  - **Bullish Demand:** Unfilled **1H Bullish FVG (`$47,743.95 – $48,237.39`)**, currently acting as the active institutional demand cushion right under Spot.\n  - **Bearish Supply:** **No unfilled 15M/1H Bearish FVG** above current price — use VAH (`$47,776.46`) on breakdown or the Asian High (`$48,576.77`) Order Block as structural supply references.\n\n---\n\n## 3. Live Intraday Chop Zone / No-Trade Zone\n\n- **Chop / Equilibrium Box:** **`$47,283.09 – $47,639.47`** (encompassing the 24H POC at `$47,521.82`, `00:00 UTC` VWAP at `$47,594.47`, and `00:00 UTC` Daily Open at `$47,328.09`).\n- **Execution Rule:** Avoid initiating unconfirmed market orders inside this mid-range equilibrium band where 4H rotational chop and perp hedging dominate. Wait for price to test outer liquidity boundaries (`$47,985.79` SSL demand shelf or `$48,576.77` / `$48,691.83` BSL extremes) with Spot/Perp CVD confirmation.\n\n---\n\n## 4. High Momentum / Explosive Zones\n\n- **Upside Short-Covering Squeeze (`> $48,576.77` Spot):** A **15M full-body candle close above `$48,576.77`** backed by expanding OI (`> +0.33%` 1H) and positive Spot CVD forces trapped 1H perp shorts to cover, accelerating toward `$49,152.09` (TP1) and the **50x Short Liquidation Pool at `$49,451.15`–`$49,497.28`** (TP2), with `$50,325.53` (25x pool) as an extended macro magnet.\n- **Downside Long-Liquidation Cascade (`< $47,328.09` Spot):** A **15M full-body candle close below `$47,328.09`** (`00:00 UTC` Daily Open) breaks the daily pivot and 24H POC/VWAP equilibrium, triggering leveraged long liquidations (`60.9%` Top Trader Longs) toward `$46,752.77` and `$46,407.58`, and exposing the **50x Long Liquidation Magnet at `$45,987.69`**.\n\n---\n\n## 5. 5-Min / 15-Min Action Plan & Triggers\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[B1]** | 🟢 **Long (★ A+ PRIMARY — Demand SSL Sweep)** | **$47,985.79** | ★ A+ PRIMARY — 5M Liquidity Sweep below `$47,985.79` (SSL / 1H Bullish FVG mid-demand shelf) followed by an immediate 5M candle body close back ABOVE `$47,985.79` with positive Spot CVD absorption. | **TP1:** `$48,538.11`<br>**TP2:** `$48,869.50` | **$47,709.63** | 1:2.0 / 1:3.2 |\n| **[B2]** | 🟢 **Long (★ A+ PRIMARY — 15M BSL Breakout)** | **$48,576.77** | ★ A+ PRIMARY — 15M full-body candle close decisively ABOVE `$48,576.77` (24H/Asian High BSL) backed by `>1.2x` volume and expanding Open Interest (Short-Covering Squeeze toward 50x pool). | **TP1:** `$49,152.09`<br>**TP2:** `$49,497.28` | **$48,289.11** | 1:2.0 / 1:3.2 |\n| **[S1]** | 🔴 **Short (⚠️ BACKUP — Supply BSL Sweep)** | **$48,691.83** | ⚠️ BACKUP — 5M Liquidity Sweep above `$48,691.83` (BSL / Supply Zone above Asian High) followed by an immediate 5M shooting-star/rejection close back BELOW `$48,691.83` with negative Taker Delta. | **TP1:** `$48,139.51`<br>**TP2:** `$47,808.12` | **$48,967.99** | 1:2.0 / 1:3.2 |\n| **[S2]** | 🔴 **Short (⚠️ BACKUP — 15M SSL Breakdown)** | **$47,328.09** | ⚠️ BACKUP — 15M full-body candle close decisively BELOW `$47,328.09` (`00:00 UTC` Daily Open SSL floor) with expanding OI confirming a long-liquidation cascade. | **TP1:** `$46,752.77`<br>**TP2:** `$46,407.58` | **$47,615.75** | 1:2.0 / 1:3.2 |\n\n### Key Trading Levels Summary\n\n| Level / Zone | Type | Setup Tag | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **🟢 $47,985.79** | Demand SSL Sweep (★ A+ PRIMARY) | **[B1]** | ★ A+ PRIMARY — 5M Liquidity Sweep below `$47,985.79` (SSL/Demand Shelf inside 1H Bullish FVG) + 5M body close back ABOVE `$47,985.79` with positive Spot CVD absorption. | `$48,538.11 / $48,869.50` | `$47,709.63` |\n| **🟢 $48,576.77** | 15M BSL Breakout (★ A+ PRIMARY) | **[B2]** | ★ A+ PRIMARY — 15M full-body candle close decisively ABOVE `$48,576.77` (24H/Asian High BSL) backed by `>1.2x` volume and expanding OI (Short-Covering Squeeze). | `$49,152.09 / $49,497.28` | `$48,289.11` |\n| **🔴 $48,691.83** | Supply BSL Sweep (⚠️ BACKUP) | **[S1]** | ⚠️ BACKUP — 5M Liquidity Sweep above `$48,691.83` (BSL/Supply Zone) + 5M rejection close back BELOW `$48,691.83` with negative Taker Delta. | `$48,139.51 / $47,808.12` | `$48,967.99` |\n| **🔴 $47,328.09** | 15M SSL Breakdown (⚠️ BACKUP) | **[S2]** | ⚠️ BACKUP — 15M full-body candle close decisively BELOW `$47,328.09` (`00:00 UTC` Daily Open SSL floor) confirming a long-liquidation cascade. | `$46,752.77 / $46,407.58` | `$47,615.75` |\n\n``"
+  },
+  {
     "id": "BTC_20261209_130130",
     "timestamp": "2026-12-09T13:01:30+05:30",
     "timeDisplay": "01:01 PM, Dec 09",
