@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-10T13:31:04+05:30",
+    "timeDisplay": "01:31 PM, Dec 10",
+    "price": "84215",
+    "bias": "bullish",
+    "behavior": "[THU 13:31] [B1]: 13:30-15:15 IST Gamma/Squeeze Zone: Sweep below 84,205.84 / 84,132.85 followed by 5m bullish close back ABOVE 84,215 (0-DTE quick scalp, 15-45 min hold)",
+    "tp": "84,290 / 84,375",
+    "sl": "84,120",
+    "status": "na",
+    "spread": "Buy 84,100 CE + Sell 84,300 CE (0-DTE Today) | R:R: ~1.80 (est.) | Risk: ~15-20% (est., high theta/gamma risk) | TP1: +25% (est.) | TP2: +45% (est.)"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-10T13:31:04+05:30",
+    "timeDisplay": "01:31 PM, Dec 10",
+    "price": "84500",
+    "bias": "bullish",
+    "behavior": "[THU 13:31] [B2]: 13:30-15:15 IST Gamma/Squeeze Zone: Sustained 5m close ABOVE 84,500 (9.76M Call OI wall) with Call OI unwinding confirming gamma squeeze",
+    "tp": "84,779 / 84,950",
+    "sl": "84,370",
+    "status": "na",
+    "spread": "Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-10T13:31:04+05:30",
+    "timeDisplay": "01:31 PM, Dec 10",
+    "price": "84130",
+    "bias": "bearish",
+    "behavior": "[THU 13:31] [S1]: 13:30-15:15 IST Gamma/Squeeze Zone: Sustained 5m close BELOW 84,130 (Day Low 84,132.85 & 84,100 Put floor) without spring reclaim (0-DTE quick scalp)",
+    "tp": "84,020 / 83,950",
+    "sl": "84,215",
+    "status": "na",
+    "spread": "Buy 84,200 PE + Sell 84,000 PE (0-DTE Today) | R:R: ~1.85 (est.) | Risk: ~15-20% (est., high theta/gamma risk) | TP1: +25% (est.) | TP2: +45% (est.)"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-10T13:31:04+05:30",
+    "timeDisplay": "01:31 PM, Dec 10",
+    "price": "84000",
+    "bias": "bearish",
+    "behavior": "[THU 13:31] [S2]: 13:30-15:15 IST Gamma/Squeeze Zone: Sustained 5m close BELOW 84,000 (10.12M Put OI floor) with Put OI unwinding triggering long-unwinding flush",
+    "tp": "83,650 / 83,500",
+    "sl": "84,140",
+    "status": "na",
+    "spread": "Buy 84,000 PE + Sell 83,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-10T10:31:10+05:30",
     "timeDisplay": "10:31 AM, Dec 10",
     "price": "84384",
@@ -913,54 +961,6 @@ window.sensexDailyPlanData = [
   },
   {
     "source": "AI",
-    "timestamp": "2026-12-03T13:31:30+05:30",
-    "timeDisplay": "01:31 PM, Dec 03",
-    "price": "83050",
-    "bias": "bullish",
-    "behavior": "[THU 13:31] [B1]: 13:30-15:15 IST Gamma Zone: Sweep below 83,001.21 Equal Lows SSL followed by 5m bullish reclaim close ABOVE 83,050; quick 15-45m 0-DTE scalp with tight premium SL",
-    "tp": "83,180 / 83,295",
-    "sl": "82,970",
-    "status": "na",
-    "spread": "Buy 83,000 CE + Sell 83,200 CE (0-DTE Today) | R:R: ~2.10 (est.) | Risk: ~12.0% (est.) | TP1: +15.0% | TP2: +25.0%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-03T13:31:30+05:30",
-    "timeDisplay": "01:31 PM, Dec 03",
-    "price": "83475",
-    "bias": "bullish",
-    "behavior": "[THU 13:31] [B2]: 13:30-15:15 IST Gamma Zone: Sustained 5m close ABOVE 83,475 clearing the 83,471.70-83,472.07 Bearish Supply Base into the 83,500 Call wall",
-    "tp": "83,590 / 83,870",
-    "sl": "83,380",
-    "status": "na",
-    "spread": "Buy 83,400 CE + Sell 83,600 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-03T13:31:30+05:30",
-    "timeDisplay": "01:31 PM, Dec 03",
-    "price": "83360",
-    "bias": "bearish",
-    "behavior": "[THU 13:31] [S1]: 13:30-15:15 IST Gamma Zone: Bearish rejection 5m close BELOW 83,360 after testing 83,360-83,472 supply; quick 15-45m 0-DTE scalp with tight premium SL",
-    "tp": "83,180 / 83,030",
-    "sl": "83,440",
-    "status": "na",
-    "spread": "Buy 83,400 PE + Sell 83,200 PE (0-DTE Today) | R:R: ~2.15 (est.) | Risk: ~11.5% (est.) | TP1: +15.5% | TP2: +26.0%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-03T13:31:30+05:30",
-    "timeDisplay": "01:31 PM, Dec 03",
-    "price": "83000",
-    "bias": "bearish",
-    "behavior": "[THU 13:31] [S2]: 13:30-15:15 IST Gamma Zone: Sustained 5m close BELOW 83,000 breaking 83,001.21 Day Low SSL and 83,000 Put OI floor (7.74M OI)",
-    "tp": "82,750 / 82,500",
-    "sl": "83,120",
-    "status": "na",
-    "spread": "Buy 83,000 PE + Sell 82,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
-  },
-  {
-    "source": "AI",
     "timestamp": "2026-12-03T12:16:06+05:30",
     "timeDisplay": "12:16 PM, Dec 03",
     "price": "83188",
@@ -1491,6 +1491,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261210_133107",
+    "timestamp": "2026-12-10T13:31:07+05:30",
+    "timeDisplay": "01:31 PM, Dec 10",
+    "spot": "84180.8",
+    "trigger": "Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (01:30 PM IST - Dec 10, 2026 | Spot: 84180.8 | Trigger: Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Pin & Chop Core (84,200 - 84,300): Spot (84,180.8) is hovering right beneath the 1H Consolidation Shelf Low (84,205.84), 15M ORB Low (84,214.56), and 0-DTE Max Pain (84,200). The 50% Micro-EQ at 84,290.70 and heavy 84,300 Call OI wall (7,372,980 OI; +7,083,880 added today) form a tight mean-reversion magnet—avoid chasing mid-range breakouts inside 84,200 - 84,335 (2H Swing-EQ: 84,334.54).\n- Macro Pin Envelope (84,000 - 84,500): Large 500-pt round-number walls anchor both ends—Put floor at 84,000 (10,125,340 OI; +8,566,420 today) and Call wall at 84,500 (9,759,880 OI; +8,372,200 today) with PCR at 0.77. Expect aggressive gamma-pinning and whipsaws between 84,100 (5,550,980 Put OI) and 84,300 unless a decisive 5m wall breach occurs.\n- 0-DTE Theta Crush Warning: Today is Thursday BSE Sensex Weekly Expiry. OTM options face rapid afternoon theta decay; never buy naked far-OTM lottery strikes, and stick to ATM or 1-strike ITM spreads for any 0-DTE scalps.\n- Post-1:30 PM Hero-or-Zero Squeeze Risk: Entering the 13:30 - 15:15 IST Gamma/Squeeze Zone, dealer hedging can trigger violent, fast-moving spikes or fakeout wicks around Equal Lows (84,205.84) and Equal Highs (84,375.56). Prefer waiting for confirmed 5m candle closes and reduce position size on expiry day.\n\n4. High Momentum / Explosive Zones:\n- [Judas Sweep & Spring Reclaim] (84,132.85 - 84,205.84 SSL Cluster): Four equal-low taps near 84,205.84 invite a stop-run flush toward the Day Low (84,132.85) and 84,100 Put floor; a sharp rejection wick and 5m reclaim back above 84,215 can fuel a rapid short-covering snapback toward 84,290.70 and 84,375.56.\n- [Stop-Hunt SFP / Bearish Supply Base] (84,375.46 - 84,396.77): Origin of the -104.66 flush with 4-tap Equal Highs (BSL) at 84,375.56 and heavy Call writing at 84,300 (+7.08M) and 84,400 (+6.68M); a sweep above 84,375 that fails to hold is a prime mean-reversion trap.\n- [Gamma-Squeeze Upside Trigger] (Above 84,500 Largest Call Wall): A sustained 5m close above 84,500 (9,759,880 Call OI) accompanied by Call OI unwinding opens an explosive 400-600 pt (indicative) gamma-squeeze runway toward the 15M ORB High (84,779.36) and Day High (84,804.73).\n- [Long-Unwinding Downside Trigger] (Below 84,000 Largest Put Floor): A sustained 5m close below 84,000 (10,125,340 Put OI) accompanied by Put OI unwinding triggers forced long-unwinding momentum with a 400-600 pt (indicative) downside extension risk.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (0-DTE Scalp - Spring Reclaim | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sweep below 84,205.84 / Day Low 84,132.85 followed by a 5m bullish close back ABOVE 84,215 (reclaiming 1H shelf & 15M ORB low) with rising volume; quick 15-45 min hold. | TP: 84,290 / 84,375 | SL: 84,120 (or tight ~15-20% premium SL) | 💡 Buy 84,100 CE + Sell 84,300 CE (0-DTE Today) | R:R: ~1.80 (est.) | Risk: ~15-20% (est., high 0-DTE theta/gamma risk) | TP1: +25% (est.) | TP2: +45% (est.).\n- [B2] BUY Setup 2 (Gamma-Squeeze Breakout | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sustained 5m close ABOVE 84,500 (clearing Bearish Supply Base 84,396.77 and largest Call OI wall 84,500 with Call OI unwinding). | TP: 84,779 / 84,950 | SL: 84,370 | 💡 Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (0-DTE Scalp - Day Low Breakdown | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sustained 5m close BELOW 84,130 (breaking Day Low 84,132.85 and 84,100 Put floor) without immediate spring reclaim; quick 15-45 min hold. | TP: 84,020 / 83,950 | SL: 84,215 (or tight ~15-20% premium SL) | 💡 Buy 84,200 PE + Sell 84,000 PE (0-DTE Today) | R:R: ~1.85 (est.) | Risk: ~15-20% (est., high 0-DTE theta/gamma risk) | TP1: +25% (est.) | TP2: +45% (est.).\n- [S2] SELL Setup 2 (Long-Unwinding Breakdown | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sustained 5m close BELOW 84,000 (breaching largest Put OI floor 10,125,340 with Put OI unwinding). | TP: 83,650 / 83,500 | SL: 84,140 | 💡 Buy 84,000 PE + Sell 83,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261210_103114",
     "timestamp": "2026-12-10T10:31:14+05:30",
     "timeDisplay": "10:31 AM, Dec 10",
