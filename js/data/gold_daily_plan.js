@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-10T21:47:02+05:30",
+    "timeDisplay": "09:47 PM, Dec 10",
+    "price": "3748.0",
+    "bias": "bullish",
+    "behavior": "[THU 21:47] [G_B1]: \u2605 PRIMARY (London/Asian Low & Deep OTE): Hold/retest of reclaimed London Low ($3748.36) and Asian Low ($3747.31) with bullish 5M/15M close above $3750.00",
+    "tp": "$3777.00 / $3793.00",
+    "sl": "$3729.00",
+    "status": "na",
+    "spread": "SL $19.00 (0.84x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$19.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-10T21:47:02+05:30",
+    "timeDisplay": "09:47 PM, Dec 10",
+    "price": "3764.5",
+    "bias": "bullish",
+    "behavior": "[THU 21:47] [G_B2]: BACKUP (PD VAL & 1H FVG): Clean 5M/15M breakout close above PD VAL ($3763.66) and -1\u03c3 VWAP ($3758.98) clearing 1H FVG supply",
+    "tp": "$3793.00 / $3805.50",
+    "sl": "$3746.50",
+    "status": "na",
+    "spread": "SL $18.00 (0.79x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.6 / 1:2.3 | Risk/0.01 lot ~$18.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-10T21:47:02+05:30",
+    "timeDisplay": "09:47 PM, Dec 10",
+    "price": "3763.5",
+    "bias": "bearish",
+    "behavior": "[THU 21:47] [G_S1]: \u2605 PRIMARY (PD VAL & London 50% EQ): Sweep of PD VAL ($3763.66) / London 50% EQ ($3765.01) followed by 5M/15M bearish rejection close below -1\u03c3 VWAP ($3758.98)",
+    "tp": "$3736.50 / $3719.50",
+    "sl": "$3783.50",
+    "status": "na",
+    "spread": "SL $20.00 (0.88x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.2 | Risk/0.01 lot ~$20.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-10T21:47:02+05:30",
+    "timeDisplay": "09:47 PM, Dec 10",
+    "price": "3735.0",
+    "bias": "bearish",
+    "behavior": "[THU 21:47] [G_S2]: BACKUP (-2\u03c3 VWAP Breakdown): Decisive 5M/15M close below -2\u03c3 VWAP ($3735.52) with failed retest confirming downside continuation",
+    "tp": "$3714.50 / $3700.50",
+    "sl": "$3751.00",
+    "status": "na",
+    "spread": "SL $16.00 (0.70x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-10T21:31:18+05:30",
     "timeDisplay": "09:31 PM, Dec 10",
     "price": "3729.5",
@@ -483,6 +531,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261210_214704",
+    "timestamp": "2026-12-10T21:47:04+05:30",
+    "timeDisplay": "09:47 PM, Dec 10",
+    "spot": "3750.64",
+    "trigger": "Extreme Price Shift ($15.96 >= $15.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (09:45 PM IST - Dec 10, 2026 | Spot: $3750.64 | Trigger: Extreme Price Shift ($15.96 >= $15.00))\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- **Regime & ADR Budget:** 14-Day ADR is `$127.73` and today's range is `$136.27` (`$3717.85–$3854.12`), putting ADR consumed at **106.7% (`EXHAUSTION / MEAN-REVERSION`)**. With >100% ADR already spent, chasing mid-range breakouts carries high snapback risk; favor fading liquidity sweeps at session extremes and Value Area boundaries.\n- **DXY & US10Y Macro Delta:** DXY is firm at `105.450` (`+0.76%` Day / `+0.09%` 1H), trading above its 9/21 EMAs as a clear macro headwind, though the inverted DXY 15m panel shows DXY pausing/flattening near `105.45` after its post-CPI surge. US10Y is slightly softer at `4.93%` (`-0.4 bps` Day / `-1.0 bps` 1H). Gold (`-0.91%`) and Silver (`-1.97%`) are moving in sync (`XAU/XAG` `84.52`), with no SMT divergence.\n- **Volatility & News Clock:** Gold VIX (`^GVZ`) is elevated at `29.54` (`+1.23%`), and 15m ATR(14) is expanding at `$22.74` (`1.47x` avg), requiring a strict **`$15.00–$22.74`** post-sweep stop corridor. All Tier-1 USD events (FOMC at 00:30–01:00 IST and US CPI at 19:00 IST) have already printed (`-166m` to `-1276m`), and no London/COMEX fixings fall within the next 90 minutes.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- **VWAP & Value Area Positioning:** Spot (`$3750.64`) sits at a **`-1.34σ`** VWAP z-score, well below Daily VWAP (`$3782.44`), `PD POC` (`$3777.69`), and `PD VAL` (`$3763.66`), and just below `-1σ` VWAP (`$3758.98`).\n- **Visual Chart Structure (15m):** After sweeping `Asian High` (`$3815.81`), `PDH` (`$3806.20`), and `+2σ` VWAP (`$3829.35`) during the 19:00 IST CPI spike (`$3829.09`), Gold flushed aggressively through `PD VAL` (`$3763.66`) and swept both `London Low` (`$3748.36`) and `Asian Low` (`$3747.31`), tapping `-2σ` VWAP (`$3735.52`) down to `$3727.24–$3730.89`. The latest 15m candles show a sharp bullish reclaim back above `$3747.31–$3748.36` and the `$3750.00` round-number magnet, with an unmitigated 1H FVG supply band overhead between `$3756` and `$3766`.\n- **4H CRT & OTE Alignment:** 4H CRT remains bearish (`Spot < 4H 9-EMA $3769.82 <= 21-EMA $3773.10`), while Spot currently sits inside the Deep Discount OTE pocket (`$3741.16–$3752.80`) after executing a bullish Judas Spring below Asian/London Lows.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **Primary Chop / Indecision Band (`$3752.80 – $3763.00`):** Sits directly between the `$3750.00` round-number magnet / Deep Discount OTE top (`$3752.80`) and the `-1σ` VWAP (`$3758.98`) / `PD VAL` (`$3763.66`) overhead 1H FVG supply zone. Entering mid-zone without a sweep or clean 15m close invites two-way whip.\n- **Secondary Micro-EQ Chop Anchor (`$3728.70`):** 50% midpoint of the immediate 1H consolidation shelf (`$3713.88–$3743.52`); avoid initiating fresh shorts directly into `$3728.70–$3735.52` (`-2σ` VWAP) without a confirmed breakdown close.\n\n## 4. High Momentum / Explosive Zones:\n- **Upside Acceleration (`> $3764.50`):** A 15m candle close above `PD VAL` (`$3763.66`) and the 1H FVG clears nearby short-term supply, opening a fast mean-reversion vacuum toward `PD POC` (`$3777.69`) and Daily VWAP (`$3782.44`) / Daily 50% EQ (`$3782.26`).\n- **Downside Acceleration (`< $3735.00`):** A decisive 5m/15m close below `-2σ` VWAP (`$3735.52`) and the `$3730.89` sweep low invalidates the bullish Judas Spring and triggers rapid continuation into `Asian Fib 1.272/1.414` (`$3728.68 / $3718.95`) and the `1H Consolidation Low` (`$3713.88`).\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[G_B1]** | **★ PRIMARY** Bullish Judas Spring Reclaim | **$3748.00** (London/Asian Low & Deep OTE) | Hold/retest of reclaimed `London Low` (`$3748.36`) / `Asian Low` (`$3747.31`) with a bullish 5m/15m engulfing or pin-bar close above `$3750.00` and DXY stalling near `105.45`. | **$3777.00 / $3793.00** | **$3729.00** (`$19.00` risk) | **1.53R / 2.37R** |\n| **[G_B2]** | **BACKUP** Bullish PD VAL & 1H FVG Breakout | **$3764.50** (PD VAL & -1σ VWAP) | Clean 5m/15m candle close above `PD VAL` (`$3763.66`) and `-1σ` VWAP (`$3758.98`), clearing the 1H FVG supply zone with expanding green volume. | **$3793.00 / $3805.50** | **$3746.50** (`$18.00` risk) | **1.58R / 2.28R** |\n| **[G_S1]** | **★ PRIMARY** Bearish PD VAL / 1H FVG Rejection | **$3763.50** (PD VAL & London 50% EQ) | Sweep into `PD VAL` (`$3763.66`) / `London 50% EQ` (`$3765.01`) & 1H FVG followed by a 5m/15m bearish rejection wick/engulfing close back below `-1σ` VWAP (`$3758.98`). | **$3736.50 / $3719.50** | **$3783.50** (`$20.00` risk) | **1.35R / 2.20R** |\n| **[G_S2]** | **BACKUP** Bearish -2σ VWAP Breakdown | **$3735.00** (-2σ VWAP & Sweep Low) | Decisive 5m/15m close below `-2σ` VWAP (`$3735.52`) and failure to hold `$3735.00` on retest, confirming DXY-driven continuation toward macro demand. | **$3714.50 / $3700.50** | **$3751.00** (`$16.00` risk) | **1.28R / 2.16R** |"
+  },
+  {
     "id": "GOLD_20261210_213120",
     "timestamp": "2026-12-10T21:31:20+05:30",
     "timeDisplay": "09:31 PM, Dec 10",
