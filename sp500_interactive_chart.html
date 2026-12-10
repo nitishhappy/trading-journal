@@ -2935,11 +2935,11 @@
                 }
             });
 
-            // Sort chronologically (earliest -> latest)
+            // Sort reverse-chronologically (latest -> oldest) so latest appears first on the left
             const sortedRuns = [...aiBriefingTimes].sort((a, b) => {
                 const aTime = a.timestamp ? new Date(a.timestamp).getTime() : (a.time * 1000);
                 const bTime = b.timestamp ? new Date(b.timestamp).getTime() : (b.time * 1000);
-                return aTime - bTime;
+                return bTime - aTime;
             });
 
             sortedRuns.forEach((run) => {

@@ -2998,7 +2998,12 @@
             }
             container.style.display = 'flex';
 
-            const runsReversed = [...aiBriefingTimes].reverse();
+            // Sort reverse-chronologically (latest -> oldest) so latest appears first on the left
+            const runsReversed = [...aiBriefingTimes].sort((a, b) => {
+                const aTime = a.timestamp ? new Date(a.timestamp).getTime() : (a.time * 1000);
+                const bTime = b.timestamp ? new Date(b.timestamp).getTime() : (b.time * 1000);
+                return bTime - aTime;
+            });
             runsReversed.forEach((run, idx) => {
                 const btn = document.createElement('button');
                 btn.className = 'briefing-pill-btn';

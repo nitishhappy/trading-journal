@@ -2991,11 +2991,11 @@
             // Find true latest run (newest timestamp)
             let latestRun = getLatestBriefingRun() || aiBriefingTimes[0];
 
-            // Sort chronologically (earliest -> latest)
+            // Sort reverse-chronologically (latest -> oldest) so latest appears first on the left
             const sortedRuns = [...aiBriefingTimes].sort((a, b) => {
                 const aTime = a.timestamp ? new Date(a.timestamp).getTime() : (a.time * 1000);
                 const bTime = b.timestamp ? new Date(b.timestamp).getTime() : (b.time * 1000);
-                return aTime - bTime;
+                return bTime - aTime;
             });
 
             // Check if runs span multiple dates
@@ -3207,6 +3207,15 @@
                 showHighRROnly = (saved === 'true');
             }
             updateHighRRFilterUI();
+        }
+
+        function getMinLevelDisplayRR() {
+            const niftyParams = (window.APP_CONFIG && window.APP_CONFIG.assetParamsConfig && window.APP_CONFIG.assetParamsConfig.nifty)
+                || (window.assetParamsConfig && window.assetParamsConfig.nifty);
+            if (niftyParams && typeof niftyParams.MIN_LEVEL_DISPLAY_RR === 'number' && niftyParams.MIN_LEVEL_DISPLAY_RR > 0) {
+                return niftyParams.MIN_LEVEL_DISPLAY_RR;
+            }
+            return 1.5;
         }
 
         function getHighRRBaseline() {
@@ -3422,6 +3431,10 @@
                     : (isSolid ? 0 : (isDotted ? 1 : 2));
 
                 const rrInfo        = getLevelRiskReward(lvl.price, lvl.sl, lvl.tp);
+                const minDisplayRR  = getMinLevelDisplayRR();
+                if (!rrInfo || rrInfo.rr1 < minDisplayRR) {
+                    return;
+                }
                 const isHighRR      = Boolean(rrInfo && rrInfo.isHighRR);
                 const isPrimary     = /\bPRIMARY\b/i.test(lvl.behavior || '') || /\bPRIMARY\b/i.test(fullConfirmationLogic || '');
                 const isBackup      = !isPrimary && (/\bBACKUP\b/i.test(lvl.behavior || '') || /\bBACKUP\b/i.test(fullConfirmationLogic || ''));
@@ -3503,7 +3516,7 @@
                 if (showHighRROnly) {
                     lCount.innerText = `${matchingCount} High R:R Levels`;
                 } else {
-                    lCount.innerText = `${levelsData.levels.length} Levels`;
+                    lCount.innerText = `${matchingCount} Levels`;
                 }
             }
 
@@ -3514,6 +3527,13 @@
                             <div style="font-size: 1.8rem; margin-bottom: 0.5rem;">⭐</div>
                             <div>No High R:R setups (TP1 ≥ 1:${getHighRRBaseline()}) found in this briefing run.</div>
                             <button class="btn btn-high-rr" onclick="toggleHighRROnly()" style="margin: 0.85rem auto 0; display: inline-flex; padding: 0.35rem 0.85rem; font-size: 0.78rem;">Show All Levels</button>
+                        </div>
+                    `;
+                } else if (levelsData.levels.length > 0) {
+                    levelsListEl.innerHTML = `
+                        <div style="padding: 2.5rem 1rem; text-align: center; color: #94a3b8; font-size: 0.85rem;">
+                            <div style="font-size: 1.8rem; margin-bottom: 0.5rem;">📊</div>
+                            <div>No levels meet the minimum R:R ≥ 1:${getMinLevelDisplayRR()} threshold in this briefing run.</div>
                         </div>
                     `;
                 }

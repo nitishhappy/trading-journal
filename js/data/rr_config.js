@@ -16,7 +16,8 @@ window.assetParamsConfig = {
         "SPREAD_WIDTH": 50,
         "STRIKE_INTERVAL": 50,
         "AI_EVAL_COOLDOWN_MINS": 30,
-        "MIN_AI_TRADE_RR": 2
+        "MIN_AI_TRADE_RR": 2,
+        "MIN_LEVEL_DISPLAY_RR": 1.5
     },
     "sensex": {
         "LEVEL_PROXIMITY_MARGIN": 50,
