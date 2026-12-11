@@ -300,6 +300,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261211_222800",
+    "timestamp": "2026-12-11T22:28:00+05:30",
+    "timeDisplay": "10:28 PM, Dec 11",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**Data Unavailable — Cannot Generate Valid `^GSPC` Price Levels**\n\nPer the **Strict Data Integrity** and **Constraint & Skipping Transparency** rules, I cannot fabricate price levels, support/resistance zones, or trade setups when live market data is missing or zeroed out.\n\n### Missing / Invalid Market Data in Request\nThe provided **LIVE SPOT MARKET CONTEXT (S&P 500 / ^GSPC)** contains zeroed/unavailable price fields:\n- **Current Spot Price:** `0`\n- **Day High / Day Low:** `0` / `0`\n- **Previous Day High (PDH) / Previous Day Low (PDL):** `0` / `0`\n- **48H Equilibrium / Swing Range:** `0` / `0 – 0`\n- **ES Futures / NQ Futures:** `N/A` / `N/A`\n\n### What Is Being Skipped & Why\nBecause no valid spot OHLC or structural range is available, the following sections cannot be safely generated without fabricating prices:\n- **Section 2 (SMC & Session Liquidity Confluence)** — cannot determine premium/discount, PDH/PDL sweeps, or order blocks without valid levels.\n- **Section 3 (Live Chop Zone / No-Trade Zone)** — cannot define numeric chop boundaries.\n- **Section 4 (High Momentum / Explosive Zones)** — cannot identify breakout/breakdown trigger levels.\n- **Section 5 (Action Plan & Triggers)** & **Key Trading Levels Summary** — cannot assign `Trigger Level`, `TP`, or `SL` prices for `[SP_B1]`, `[SP_B2]`, `[SP_S1]`, `[SP_S2]`, `[SP_KB1–4]`, or `[SP_KS1–2]`.\n- **`json:app-data` Block** — omitted to prevent syncing `0` or fabricated levels into the Trading Journal PWA.\n\n*(Available intermarket context noted: VIX `15` (Normal), DXY `104` (Neutral), 10Y Yield `4.3%`, US Macro News Guard `Clean Calendar`, previous trigger `7075.25`.)*\n\n### Next Step\nPlease verify/fix the upstream `^GSPC` market data feed (or provide the live Spot Price, Day High/Low, PDH/PDL, and 48H Equilibrium) and re-run the request so I can generate the complete tactical update and `json:app-data` payload."
+  },
+  {
     "id": "SP500_20261211_213231",
     "timestamp": "2026-12-11T21:32:31+05:30",
     "timeDisplay": "09:32 PM, Dec 11",
