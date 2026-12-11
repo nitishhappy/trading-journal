@@ -1,15 +1,15 @@
 window.goldDailyPlanData = [
-  {
+{
     "source": "AI",
     "timestamp": "2026-12-11T19:09:36+05:30",
     "timeDisplay": "07:09 PM, Dec 11",
     "price": "3693.98",
     "bias": "bullish",
-    "behavior": "[FRI 19:09] [G_B1]: ★ PRIMARY (Daily VWAP / Asian High): Sweep into Macro 50% Daily EQ ($3690.74) or London Deep OTE ($3684.85-$3690.54) followed by 5M/15M bullish reclaim close above Daily VWAP ($3693.98)",
+    "behavior": "[FRI 19:09] [G_B1]: \u2605 PRIMARY (Daily VWAP / Asian High): Sweep into Macro 50% Daily EQ ($3690.74) or London Deep OTE ($3684.85-$3690.54) followed by 5M/15M bullish reclaim close above Daily VWAP ($3693.98)",
     "tp": "$3709.25 / $3729.25",
     "sl": "$3684.50",
     "status": "na",
-    "spread": "SL $9.48 (1.22x 15m ATR) | R:R 1:1.6 / 1:3.7 | Risk/0.01 lot ~$9.48 | 14D ADR 126% used | VWAP +1.0σ | Spread $0.21"
+    "spread": "SL $9.48 (1.22x 15m ATR) | R:R 1:1.6 / 1:3.7 | Risk/0.01 lot ~$9.48 | 14D ADR 126% used | VWAP +1.0\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -21,7 +21,7 @@ window.goldDailyPlanData = [
     "tp": "$3759.25 / $3781.80",
     "sl": "$3730.50",
     "status": "na",
-    "spread": "SL $9.52 (1.23x 15m ATR) | R:R 1:2.0 / 1:4.4 | Risk/0.01 lot ~$9.52 | 14D ADR 126% used | VWAP +1.0σ | Spread $0.21"
+    "spread": "SL $9.52 (1.23x 15m ATR) | R:R 1:2.0 / 1:4.4 | Risk/0.01 lot ~$9.52 | 14D ADR 126% used | VWAP +1.0\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -29,11 +29,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "07:09 PM, Dec 11",
     "price": "3740.02",
     "bias": "bearish",
-    "behavior": "[FRI 19:09] [G_S1]: ★ PRIMARY (London High / 4H CRT Sweep): Stop-hunt wick above London High ($3740.02) followed by 5M/15M bearish CHoCH/reclaim close back below $3740.02",
+    "behavior": "[FRI 19:09] [G_S1]: \u2605 PRIMARY (London High / 4H CRT Sweep): Stop-hunt wick above London High ($3740.02) followed by 5M/15M bearish CHoCH/reclaim close back below $3740.02",
     "tp": "$3720.75 / $3697.50",
     "sl": "$3749.80",
     "status": "na",
-    "spread": "SL $9.78 (1.26x 15m ATR) | R:R 1:2.0 / 1:4.3 | Risk/0.01 lot ~$9.78 | 14D ADR 126% used | VWAP +1.0σ | Spread $0.21"
+    "spread": "SL $9.78 (1.26x 15m ATR) | R:R 1:2.0 / 1:4.3 | Risk/0.01 lot ~$9.78 | 14D ADR 126% used | VWAP +1.0\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -45,7 +45,7 @@ window.goldDailyPlanData = [
     "tp": "$3710.75 / $3697.50",
     "sl": "$3732.13",
     "status": "na",
-    "spread": "SL $9.00 (1.16x 15m ATR) | R:R 1:1.4 / 1:2.8 | Risk/0.01 lot ~$9.00 | 14D ADR 126% used | VWAP +1.0σ | Spread $0.21"
+    "spread": "SL $9.00 (1.16x 15m ATR) | R:R 1:1.4 / 1:2.8 | Risk/0.01 lot ~$9.00 | 14D ADR 126% used | VWAP +1.0\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -53,11 +53,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "07:08 PM, Dec 11",
     "price": "3681.5",
     "bias": "bullish",
-    "behavior": "[FRI 19:08] [G_B1]: ★ PRIMARY (Daily VWAP & London Deep OTE $3677.57-$3681.44): Wait for sweep of shallow IDM trap ($3686.82-$3697.53) into Bullish Ignition Base ($3680.77) and 5M/15M bullish reclaim close above $3681.50.",
+    "behavior": "[FRI 19:08] [G_B1]: \u2605 PRIMARY (Daily VWAP & London Deep OTE $3677.57-$3681.44): Wait for sweep of shallow IDM trap ($3686.82-$3697.53) into Bullish Ignition Base ($3680.77) and 5M/15M bullish reclaim close above $3681.50.",
     "tp": "$3699.20 / $3714.50",
     "sl": "$3669.50",
     "status": "na",
-    "spread": "SL $12.00 (1.17x 15m ATR) | R:R 1:1.5 / 1:2.8 | Risk/0.01 lot ~$12.00 | 14D ADR 130% used | VWAP +0.8σ | Spread $0.21"
+    "spread": "SL $12.00 (1.17x 15m ATR) | R:R 1:1.5 / 1:2.8 | Risk/0.01 lot ~$12.00 | 14D ADR 130% used | VWAP +0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -65,11 +65,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "07:08 PM, Dec 11",
     "price": "3721.0",
     "bias": "bullish",
-    "behavior": "[FRI 19:08] [G_B2]: BACKUP (+1σ VWAP $3719.53 & Broken PDL $3720.67): Require decisive 15M close above $3720.67 and 5M/15M higher-low retest holding $3721.00 before targeting +2σ VWAP.",
+    "behavior": "[FRI 19:08] [G_B2]: BACKUP (+1\u03c3 VWAP $3719.53 & Broken PDL $3720.67): Require decisive 15M close above $3720.67 and 5M/15M higher-low retest holding $3721.00 before targeting +2\u03c3 VWAP.",
     "tp": "$3739.20 / $3755.00",
     "sl": "$3709.00",
     "status": "na",
-    "spread": "SL $12.00 (1.17x 15m ATR) | R:R 1:1.5 / 1:2.8 | Risk/0.01 lot ~$12.00 | 14D ADR 130% used | VWAP +0.8σ | Spread $0.21"
+    "spread": "SL $12.00 (1.17x 15m ATR) | R:R 1:1.5 / 1:2.8 | Risk/0.01 lot ~$12.00 | 14D ADR 130% used | VWAP +0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -77,11 +77,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "07:08 PM, Dec 11",
     "price": "3719.0",
     "bias": "bearish",
-    "behavior": "[FRI 19:08] [G_S1]: ★ PRIMARY (+1σ VWAP $3719.53 / PDL $3720.67 / 4H 9-EMA $3717.10): Wait for sweep above London High ($3715.05) into $3719-$3722 followed by 5M/15M bearish SFP rejection close back below $3719.00.",
+    "behavior": "[FRI 19:08] [G_S1]: \u2605 PRIMARY (+1\u03c3 VWAP $3719.53 / PDL $3720.67 / 4H 9-EMA $3717.10): Wait for sweep above London High ($3715.05) into $3719-$3722 followed by 5M/15M bearish SFP rejection close back below $3719.00.",
     "tp": "$3700.80 / $3684.00",
     "sl": "$3731.50",
     "status": "na",
-    "spread": "SL $12.50 (1.22x 15m ATR) | R:R 1:1.5 / 1:2.8 | Risk/0.01 lot ~$12.50 | 14D ADR 130% used | VWAP +0.8σ | Spread $0.21"
+    "spread": "SL $12.50 (1.22x 15m ATR) | R:R 1:1.5 / 1:2.8 | Risk/0.01 lot ~$12.50 | 14D ADR 130% used | VWAP +0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -93,7 +93,7 @@ window.goldDailyPlanData = [
     "tp": "$3647.50 / $3636.50",
     "sl": "$3674.50",
     "status": "na",
-    "spread": "SL $12.00 (1.17x 15m ATR) | R:R 1:1.2 / 1:2.2 | Risk/0.01 lot ~$12.00 | 14D ADR 130% used | VWAP +0.8σ | Spread $0.21"
+    "spread": "SL $12.00 (1.17x 15m ATR) | R:R 1:1.2 / 1:2.2 | Risk/0.01 lot ~$12.00 | 14D ADR 130% used | VWAP +0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -101,11 +101,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "01:59 PM, Dec 11",
     "price": "3647.66",
     "bias": "bullish",
-    "behavior": "[FRI 13:59] [G_B1]: ★ PRIMARY (VWAP -1σ / Asian Low $3646.27): Wait for sweep wick below $3646.27 and 5M/15M bullish reclaim close above $3647.66 before entry",
+    "behavior": "[FRI 13:59] [G_B1]: \u2605 PRIMARY (VWAP -1\u03c3 / Asian Low $3646.27): Wait for sweep wick below $3646.27 and 5M/15M bullish reclaim close above $3647.66 before entry",
     "tp": "$3679.50 / $3689.50",
     "sl": "$3633.16",
     "status": "na",
-    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:2.2 / 1:2.9 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8σ | Spread $0.21"
+    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:2.2 / 1:2.9 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -113,11 +113,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "01:59 PM, Dec 11",
     "price": "3720.5",
     "bias": "bullish",
-    "behavior": "[FRI 13:59] [G_B2]: BACKUP (PDL $3719.00 / VWAP +1σ $3719.38): Require 15M candle close and retest hold above $3719.38 with expanding green tick volume",
+    "behavior": "[FRI 13:59] [G_B2]: BACKUP (PDL $3719.00 / VWAP +1\u03c3 $3719.38): Require 15M candle close and retest hold above $3719.38 with expanding green tick volume",
     "tp": "$3739.50 / $3755.00",
     "sl": "$3706.00",
     "status": "na",
-    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:1.3 / 1:2.4 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8σ | Spread $0.21"
+    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:1.3 / 1:2.4 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -125,11 +125,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "01:59 PM, Dec 11",
     "price": "3719.0",
     "bias": "bearish",
-    "behavior": "[FRI 13:59] [G_S1]: ★ PRIMARY (PDL $3719.00 / VWAP +1σ $3719.38): Wait for stop-hunt wick into $3719.00-$3722.00 and 5M/15M bearish reclaim close below $3719.00",
+    "behavior": "[FRI 13:59] [G_S1]: \u2605 PRIMARY (PDL $3719.00 / VWAP +1\u03c3 $3719.38): Wait for stop-hunt wick into $3719.00-$3722.00 and 5M/15M bearish reclaim close below $3719.00",
     "tp": "$3689.50 / $3666.00",
     "sl": "$3733.50",
     "status": "na",
-    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:2.0 / 1:3.7 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8σ | Spread $0.21"
+    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:2.0 / 1:3.7 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -141,7 +141,7 @@ window.goldDailyPlanData = [
     "tp": "$3646.50 / $3634.50",
     "sl": "$3680.20",
     "status": "na",
-    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8σ | Spread $0.21"
+    "spread": "SL $14.50 (1.02x 15m ATR) | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$14.50 | 14D ADR 130% used | VWAP -0.8\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -149,11 +149,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "06:31 AM, Dec 11",
     "price": "3654.5",
     "bias": "bullish",
-    "behavior": "[FRI 06:31] [G_B1]: ★ PRIMARY (Asian Low / -1.5σ to -2σ VWAP): Sweep below Asian Low $3654.54 into $3650.57 Ignition Base followed by a 5M/15M bullish reclaim close above $3654.50",
+    "behavior": "[FRI 06:31] [G_B1]: \u2605 PRIMARY (Asian Low / -1.5\u03c3 to -2\u03c3 VWAP): Sweep below Asian Low $3654.54 into $3650.57 Ignition Base followed by a 5M/15M bullish reclaim close above $3654.50",
     "tp": "$3669.00 / $3681.00",
     "sl": "$3645.50",
     "status": "na",
-    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.6 / 1:2.9 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.6σ | Spread $0.21"
+    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.6 / 1:2.9 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.6\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -165,7 +165,7 @@ window.goldDailyPlanData = [
     "tp": "$3699.00 / $3703.50",
     "sl": "$3673.00",
     "status": "na",
-    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.9 / 1:2.4 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.6σ | Spread $0.21"
+    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.9 / 1:2.4 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.6\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -173,11 +173,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "06:31 AM, Dec 11",
     "price": "3703.5",
     "bias": "bearish",
-    "behavior": "[FRI 06:31] [G_S1]: ★ PRIMARY (Daily VWAP / 4H EQ / Deep Premium OTE): Sweep into Daily VWAP $3703.78, 4H EQ $3702.02, and Deep OTE $3703.26-$3708.86 with 5M/15M bearish rejection close below $3703.50",
+    "behavior": "[FRI 06:31] [G_S1]: \u2605 PRIMARY (Daily VWAP / 4H EQ / Deep Premium OTE): Sweep into Daily VWAP $3703.78, 4H EQ $3702.02, and Deep OTE $3703.26-$3708.86 with 5M/15M bearish rejection close below $3703.50",
     "tp": "$3690.50 / $3681.50",
     "sl": "$3712.50",
     "status": "na",
-    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.4 / 1:2.4 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.6σ | Spread $0.21"
+    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.4 / 1:2.4 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.6\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -185,11 +185,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "06:31 AM, Dec 11",
     "price": "3642.0",
     "bias": "bearish",
-    "behavior": "[FRI 06:31] [G_S2]: BACKUP (Equal Lows SSL / -2σ VWAP Breakdown): 5M/15M breakdown close below Equal Lows $3642.42 and -2σ VWAP $3644.53 on expanding tick volume with failed reclaim retest",
+    "behavior": "[FRI 06:31] [G_S2]: BACKUP (Equal Lows SSL / -2\u03c3 VWAP Breakdown): 5M/15M breakdown close below Equal Lows $3642.42 and -2\u03c3 VWAP $3644.53 on expanding tick volume with failed reclaim retest",
     "tp": "$3631.00 / $3621.00",
     "sl": "$3650.50",
     "status": "na",
-    "spread": "SL $8.50 (1.11x 15m ATR) | R:R 1:1.3 / 1:2.5 | Risk/0.01 lot ~$8.50 | 14D ADR 118% used | VWAP -1.6σ | Spread $0.21"
+    "spread": "SL $8.50 (1.11x 15m ATR) | R:R 1:1.3 / 1:2.5 | Risk/0.01 lot ~$8.50 | 14D ADR 118% used | VWAP -1.6\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -197,11 +197,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "06:04 AM, Dec 11",
     "price": "3655.7",
     "bias": "bullish",
-    "behavior": "[FRI 06:04] [G_B1]: ★ PRIMARY (Asian Low / VWAP -2σ Reclaim): Sweep of $3647.74-$3650.00 followed by 5M/15M bullish reclaim close above Asian Low $3655.69",
+    "behavior": "[FRI 06:04] [G_B1]: \u2605 PRIMARY (Asian Low / VWAP -2\u03c3 Reclaim): Sweep of $3647.74-$3650.00 followed by 5M/15M bullish reclaim close above Asian Low $3655.69",
     "tp": "$3669.00 / $3677.00",
     "sl": "$3646.50",
     "status": "na",
-    "spread": "SL $9.20 (1.21x 15m ATR) | R:R 1:1.4 / 1:2.3 | Risk/0.01 lot ~$9.20 | 14D ADR 118% used | VWAP -1.7σ | Spread $0.21"
+    "spread": "SL $9.20 (1.21x 15m ATR) | R:R 1:1.4 / 1:2.3 | Risk/0.01 lot ~$9.20 | 14D ADR 118% used | VWAP -1.7\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -213,7 +213,7 @@ window.goldDailyPlanData = [
     "tp": "$3689.00 / $3702.50",
     "sl": "$3661.50",
     "status": "na",
-    "spread": "SL $9.60 (1.26x 15m ATR) | R:R 1:1.9 / 1:3.3 | Risk/0.01 lot ~$9.60 | 14D ADR 118% used | VWAP -1.7σ | Spread $0.21"
+    "spread": "SL $9.60 (1.26x 15m ATR) | R:R 1:1.9 / 1:3.3 | Risk/0.01 lot ~$9.60 | 14D ADR 118% used | VWAP -1.7\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -221,11 +221,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "06:04 AM, Dec 11",
     "price": "3671.1",
     "bias": "bearish",
-    "behavior": "[FRI 06:04] [G_S1]: ★ PRIMARY (Asian High / 1H FVG SFP): Sweep above Asian High $3671.07 into VWAP -1σ $3677.04 followed by 5M/15M bearish rejection close below $3671.07",
+    "behavior": "[FRI 06:04] [G_S1]: \u2605 PRIMARY (Asian High / 1H FVG SFP): Sweep above Asian High $3671.07 into VWAP -1\u03c3 $3677.04 followed by 5M/15M bearish rejection close below $3671.07",
     "tp": "$3656.50 / $3650.00",
     "sl": "$3680.50",
     "status": "na",
-    "spread": "SL $9.40 (1.23x 15m ATR) | R:R 1:1.6 / 1:2.2 | Risk/0.01 lot ~$9.40 | 14D ADR 118% used | VWAP -1.7σ | Spread $0.21"
+    "spread": "SL $9.40 (1.23x 15m ATR) | R:R 1:1.6 / 1:2.2 | Risk/0.01 lot ~$9.40 | 14D ADR 118% used | VWAP -1.7\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -237,7 +237,7 @@ window.goldDailyPlanData = [
     "tp": "$3643.00 / $3635.50",
     "sl": "$3663.50",
     "status": "na",
-    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.7σ | Spread $0.21"
+    "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.7\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -245,11 +245,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:47 PM, Dec 10",
     "price": "3748.0",
     "bias": "bullish",
-    "behavior": "[THU 21:47] [G_B1]: ★ PRIMARY (London/Asian Low & Deep OTE): Hold/retest of reclaimed London Low ($3748.36) and Asian Low ($3747.31) with bullish 5M/15M close above $3750.00",
+    "behavior": "[THU 21:47] [G_B1]: \u2605 PRIMARY (London/Asian Low & Deep OTE): Hold/retest of reclaimed London Low ($3748.36) and Asian Low ($3747.31) with bullish 5M/15M close above $3750.00",
     "tp": "$3777.00 / $3793.00",
     "sl": "$3729.00",
     "status": "na",
-    "spread": "SL $19.00 (0.84x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$19.00 | 14D ADR 107% used | VWAP -1.3σ | Spread $0.21"
+    "spread": "SL $19.00 (0.84x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$19.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -257,11 +257,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:47 PM, Dec 10",
     "price": "3764.5",
     "bias": "bullish",
-    "behavior": "[THU 21:47] [G_B2]: BACKUP (PD VAL & 1H FVG): Clean 5M/15M breakout close above PD VAL ($3763.66) and -1σ VWAP ($3758.98) clearing 1H FVG supply",
+    "behavior": "[THU 21:47] [G_B2]: BACKUP (PD VAL & 1H FVG): Clean 5M/15M breakout close above PD VAL ($3763.66) and -1\u03c3 VWAP ($3758.98) clearing 1H FVG supply",
     "tp": "$3793.00 / $3805.50",
     "sl": "$3746.50",
     "status": "na",
-    "spread": "SL $18.00 (0.79x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.6 / 1:2.3 | Risk/0.01 lot ~$18.00 | 14D ADR 107% used | VWAP -1.3σ | Spread $0.21"
+    "spread": "SL $18.00 (0.79x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.6 / 1:2.3 | Risk/0.01 lot ~$18.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -269,11 +269,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:47 PM, Dec 10",
     "price": "3763.5",
     "bias": "bearish",
-    "behavior": "[THU 21:47] [G_S1]: ★ PRIMARY (PD VAL & London 50% EQ): Sweep of PD VAL ($3763.66) / London 50% EQ ($3765.01) followed by 5M/15M bearish rejection close below -1σ VWAP ($3758.98)",
+    "behavior": "[THU 21:47] [G_S1]: \u2605 PRIMARY (PD VAL & London 50% EQ): Sweep of PD VAL ($3763.66) / London 50% EQ ($3765.01) followed by 5M/15M bearish rejection close below -1\u03c3 VWAP ($3758.98)",
     "tp": "$3736.50 / $3719.50",
     "sl": "$3783.50",
     "status": "na",
-    "spread": "SL $20.00 (0.88x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.2 | Risk/0.01 lot ~$20.00 | 14D ADR 107% used | VWAP -1.3σ | Spread $0.21"
+    "spread": "SL $20.00 (0.88x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.2 | Risk/0.01 lot ~$20.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -281,11 +281,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:47 PM, Dec 10",
     "price": "3735.0",
     "bias": "bearish",
-    "behavior": "[THU 21:47] [G_S2]: BACKUP (-2σ VWAP Breakdown): Decisive 5M/15M close below -2σ VWAP ($3735.52) with failed retest confirming downside continuation",
+    "behavior": "[THU 21:47] [G_S2]: BACKUP (-2\u03c3 VWAP Breakdown): Decisive 5M/15M close below -2\u03c3 VWAP ($3735.52) with failed retest confirming downside continuation",
     "tp": "$3714.50 / $3700.50",
     "sl": "$3751.00",
     "status": "na",
-    "spread": "SL $16.00 (0.70x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP -1.3σ | Spread $0.21"
+    "spread": "SL $16.00 (0.70x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
   },
   {
     "source": "AI",
@@ -293,11 +293,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:31 PM, Dec 10",
     "price": "3729.5",
     "bias": "bullish",
-    "behavior": "[THU 21:31] [G_B1]: ★ PRIMARY (Asian Fib 1.272 / -2σ VWAP): Wait for liquidity sweep below $3729.63 into $3721.34-$3725.00 followed by a 5M/15M bullish reclaim close above $3729.50.",
+    "behavior": "[THU 21:31] [G_B1]: \u2605 PRIMARY (Asian Fib 1.272 / -2\u03c3 VWAP): Wait for liquidity sweep below $3729.63 into $3721.34-$3725.00 followed by a 5M/15M bullish reclaim close above $3729.50.",
     "tp": "$3749.00 / $3762.50",
     "sl": "$3713.50",
     "status": "na",
-    "spread": "SL $16.00 (0.64x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.2σ | Spread $0.22"
+    "spread": "SL $16.00 (0.64x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -309,7 +309,7 @@ window.goldDailyPlanData = [
     "tp": "$3777.00 / $3793.00",
     "sl": "$3735.00",
     "status": "na",
-    "spread": "SL $16.00 (0.64x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.6 / 1:2.6 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.2σ | Spread $0.22"
+    "spread": "SL $16.00 (0.64x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.6 / 1:2.6 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -317,11 +317,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:31 PM, Dec 10",
     "price": "3750.0",
     "bias": "bearish",
-    "behavior": "[THU 21:31] [G_S1]: ★ PRIMARY (Parabolic Ignition OB / Asian-London Low): Wait for pullback sweep of $3747.01-$3750.75 followed by a 5M/15M bearish rejection close back below $3747.00.",
+    "behavior": "[THU 21:31] [G_S1]: \u2605 PRIMARY (Parabolic Ignition OB / Asian-London Low): Wait for pullback sweep of $3747.01-$3750.75 followed by a 5M/15M bearish rejection close back below $3747.00.",
     "tp": "$3730.50 / $3718.00",
     "sl": "$3765.50",
     "status": "na",
-    "spread": "SL $15.50 (0.62x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$15.50 | 14D ADR 107% used | VWAP +0.2σ | Spread $0.22"
+    "spread": "SL $15.50 (0.62x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$15.50 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -333,7 +333,7 @@ window.goldDailyPlanData = [
     "tp": "$3710.50 / $3698.00",
     "sl": "$3745.00",
     "status": "na",
-    "spread": "SL $15.50 (0.62x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$15.50 | 14D ADR 107% used | VWAP +0.2σ | Spread $0.22"
+    "spread": "SL $15.50 (0.62x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$15.50 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -341,11 +341,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:01 PM, Dec 10",
     "price": "3740.0",
     "bias": "bullish",
-    "behavior": "[THU 21:01] [G_B1]: ★ PRIMARY (VWAP -2σ / $3740 Magnet): Sweep of Day Low ($3743.23) and VWAP -2σ ($3739.18) followed by a 5M/15M bullish reclaim close above $3740.00",
+    "behavior": "[THU 21:01] [G_B1]: \u2605 PRIMARY (VWAP -2\u03c3 / $3740 Magnet): Sweep of Day Low ($3743.23) and VWAP -2\u03c3 ($3739.18) followed by a 5M/15M bullish reclaim close above $3740.00",
     "tp": "$3762.80 / $3777.00",
     "sl": "$3722.00",
     "status": "na",
-    "spread": "SL $18.00 (0.80x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$18.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $18.00 (0.80x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$18.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -357,7 +357,7 @@ window.goldDailyPlanData = [
     "tp": "$3783.50 / $3798.00",
     "sl": "$3747.70",
     "status": "na",
-    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -365,11 +365,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:01 PM, Dec 10",
     "price": "3763.2",
     "bias": "bearish",
-    "behavior": "[THU 21:01] [G_S1]: ★ PRIMARY (PD VAL / VWAP -1σ): Sweep of VWAP -1σ ($3761.67), 1H Shelf High ($3763.20), and PD VAL ($3763.66) followed by a 5M/15M bearish rejection close below $3763.20",
+    "behavior": "[THU 21:01] [G_S1]: \u2605 PRIMARY (PD VAL / VWAP -1\u03c3): Sweep of VWAP -1\u03c3 ($3761.67), 1H Shelf High ($3763.20), and PD VAL ($3763.66) followed by a 5M/15M bearish rejection close below $3763.20",
     "tp": "$3743.50 / $3727.50",
     "sl": "$3779.20",
     "status": "na",
-    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.2 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.2 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -377,11 +377,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "09:01 PM, Dec 10",
     "price": "3739.1",
     "bias": "bearish",
-    "behavior": "[THU 21:01] [G_S2]: BACKUP (VWAP -2σ / $3740 Magnet): 5M/15M bearish close firmly below VWAP -2σ ($3739.18) and $3740.00 magnet while DXY holds > 105.35",
+    "behavior": "[THU 21:01] [G_S2]: BACKUP (VWAP -2\u03c3 / $3740 Magnet): 5M/15M bearish close firmly below VWAP -2\u03c3 ($3739.18) and $3740.00 magnet while DXY holds > 105.35",
     "tp": "$3714.50 / $3701.00",
     "sl": "$3755.10",
     "status": "na",
-    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -389,11 +389,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "08:31 PM, Dec 10",
     "price": "3752.5",
     "bias": "bullish",
-    "behavior": "[THU 20:31] [G_B1]: ★ PRIMARY (Asian/London Low & Deep OTE): Sweep wick into $3745.08-$3752.29 Deep Discount OTE followed by a 5M/15M bullish reclaim close above $3752.50",
+    "behavior": "[THU 20:31] [G_B1]: \u2605 PRIMARY (Asian/London Low & Deep OTE): Sweep wick into $3745.08-$3752.29 Deep Discount OTE followed by a 5M/15M bullish reclaim close above $3752.50",
     "tp": "$3777.00 / $3792.50",
     "sl": "$3735.50",
     "status": "na",
-    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.4 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.4 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -405,7 +405,7 @@ window.goldDailyPlanData = [
     "tp": "$3809.50 / $3828.50",
     "sl": "$3770.00",
     "status": "na",
-    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.4 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.4 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -413,11 +413,11 @@ window.goldDailyPlanData = [
     "timeDisplay": "08:31 PM, Dec 10",
     "price": "3785.0",
     "bias": "bearish",
-    "behavior": "[THU 20:31] [G_S1]: ★ PRIMARY (Daily VWAP & Bearish Supply Base): Rebound into $3781.96-$3786.64 followed by a 5M/15M bearish rejection close below $3785.00 with DXY firm",
+    "behavior": "[THU 20:31] [G_S1]: \u2605 PRIMARY (Daily VWAP & Bearish Supply Base): Rebound into $3781.96-$3786.64 followed by a 5M/15M bearish rejection close below $3785.00 with DXY firm",
     "tp": "$3761.00 / $3750.50",
     "sl": "$3802.00",
     "status": "na",
-    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.0 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.0 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   },
   {
     "source": "AI",
@@ -429,12 +429,12 @@ window.goldDailyPlanData = [
     "tp": "$3728.50 / $3715.50",
     "sl": "$3767.00",
     "status": "na",
-    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.0 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1σ | Spread $0.22"
+    "spread": "SL $17.00 (0.82x 15m ATR) [SL OUT OF $21-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.0 | Risk/0.01 lot ~$17.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   }
 ];
 
 window.goldDailyPlanSummary = [
-  {
+{
     "id": "GOLD_20261211_190947",
     "timestamp": "2026-12-11T19:09:47+05:30",
     "timeDisplay": "07:09 PM, Dec 11",
