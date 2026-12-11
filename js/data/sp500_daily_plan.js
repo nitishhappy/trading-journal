@@ -1,24 +1,90 @@
 window.sp500DailyPlanData = [
 {
     "source": "AI",
-    "timestamp": "2026-12-11T20:31:35+05:30",
-    "timeDisplay": "08:31 PM, Dec 11",
-    "price": "7038.67",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7069.94",
     "bias": "bullish",
-    "behavior": "[FRI 20:31] [SP_B1]: PDL (7038.67) liquidity sweep recovery; enter on 5M/15M reclaim above PDC 7045.79",
-    "tp": "7069.94 / 7095.00",
-    "sl": "7024.00",
+    "behavior": "[FRI 21:32] [SP_B1]: 15M ORB High flipped to intraday support with 7066.75 retest confirmation",
+    "tp": "7094.60 / 7120.00",
+    "sl": "7057.50",
     "status": "na"
   },
   {
     "source": "AI",
-    "timestamp": "2026-12-11T20:31:35+05:30",
-    "timeDisplay": "08:31 PM, Dec 11",
-    "price": "7069.94",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7095.0",
     "bias": "bullish",
-    "behavior": "[FRI 20:31] [SP_B2]: Day High (7069.94) BSL breakout on sustained 5M/15M close above morning high",
-    "tp": "7105.00 / 7147.63",
-    "sl": "7051.00",
+    "behavior": "[FRI 21:32] [SP_B2]: Confirmed 5M/15M close above Day High (7094.60) clearing intraday BSL",
+    "tp": "7120.00 / 7149.30",
+    "sl": "7081.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7149.3",
+    "bias": "bearish",
+    "behavior": "[FRI 21:32] [SP_S1]: 48H Equilibrium supply rejection zone with bearish CHoCH confirmation",
+    "tp": "7115.00 / 7094.60",
+    "sl": "7166.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7029.0",
+    "bias": "bearish",
+    "behavior": "[FRI 21:32] [SP_S2]: 5M/15M close below Day Low (7029.13) and PDL (7038.67) triggering SSL cascade",
+    "tp": "7005.00 / 6985.00",
+    "sl": "7043.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7045.79",
+    "bias": "bullish",
+    "behavior": "[FRI 21:32] [SP_KB2]: Previous Day Close & 10:20 EST displacement origin",
+    "tp": "7070.00 / 7094.60",
+    "sl": "7034.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7038.67",
+    "bias": "bullish",
+    "behavior": "[FRI 21:32] [SP_KB3]: Previous Day Low & 10:15 EST higher-low retest (7039.46)",
+    "tp": "7070.00 / 7094.60",
+    "sl": "7026.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7029.13",
+    "bias": "bullish",
+    "behavior": "[FRI 21:32] [SP_KB4]: Intraday SSL sweep low & 48H range floor",
+    "tp": "7069.94 / 7094.60",
+    "sl": "7015.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T21:32:29+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "price": "7094.6",
+    "bias": "bearish",
+    "behavior": "[FRI 21:32] [SP_KS2]: Current Day High; failure to hold above triggers rotation back to 7070.00",
+    "tp": "7070.00 / 7045.79",
+    "sl": "7106.00",
     "status": "na"
   },
   {
@@ -41,17 +107,6 @@ window.sp500DailyPlanData = [
     "behavior": "[FRI 20:31] [SP_S2]: Day Low (7029.13) SSL breakdown on 5M/15M close below session low",
     "tp": "7000.00 / 6980.00",
     "sl": "7046.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T20:31:35+05:30",
-    "timeDisplay": "08:31 PM, Dec 11",
-    "price": "7029.13",
-    "bias": "bullish",
-    "behavior": "[FRI 20:31] [SP_KB2]: Session Day Low (7029.13) double-bottom SSL defense if buyers absorb",
-    "tp": "7055.72 / 7069.94",
-    "sl": "7018.00",
     "status": "na"
   },
   {
@@ -240,165 +295,20 @@ window.sp500DailyPlanData = [
     "tp": "7015.00 / 7038.67",
     "sl": "6955.00",
     "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7148.0",
-    "bias": "bullish",
-    "behavior": "[THU 21:16] [SP_B1]: PDL (7157.31) & Day Low (7139.13) SSL sweep recovery with 5M bullish close above 7158.00",
-    "tp": "7195.00 / 7213.32",
-    "sl": "7132.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7266.13",
-    "bias": "bullish",
-    "behavior": "[THU 21:16] [SP_B2]: 15M candle close firmly above Day High (7266.13) targeting PDH 7287.51",
-    "tp": "7287.51 / 7315.00",
-    "sl": "7246.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7213.32",
-    "bias": "bearish",
-    "behavior": "[THU 21:16] [SP_S1]: 48H Equilibrium (7213.32) & 10:00 EST bearish FVG (7204.40-7222.26) rejection",
-    "tp": "7170.00 / 7145.00",
-    "sl": "7234.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7138.93",
-    "bias": "bearish",
-    "behavior": "[THU 21:16] [SP_S2]: Clean 5M/15M close below Day Low & Nov 24 1H demand floor (7138.93)",
-    "tp": "7105.00 / 7080.49",
-    "sl": "7158.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7139.13",
-    "bias": "bullish",
-    "behavior": "[THU 21:16] [SP_KB1]: Today's Day Low SSL sweep & Nov 24 1H double-bottom demand (7138.93)",
-    "tp": "7195.00 / 7213.32",
-    "sl": "7132.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7157.31",
-    "bias": "bullish",
-    "behavior": "[THU 21:16] [SP_KB2]: Previous Day Low (PDL) reclaim pivot; must hold on 5M pullbacks",
-    "tp": "7195.00 / 7213.32",
-    "sl": "7144.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7080.49",
-    "bias": "bullish",
-    "behavior": "[THU 21:16] [SP_KB3]: Nov 25 1H bullish displacement origin below the 7139 SSL floor",
-    "tp": "7135.00 / 7157.00",
-    "sl": "7062.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:16:25+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "price": "7138.5",
-    "bias": "bearish",
-    "behavior": "[THU 21:16] [SP_KS2]: Structural invalidation & SSL liquidation trigger below 7139.13 / 7138.93",
-    "tp": "7105.00 / 7080.49",
-    "sl": "7158.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:18+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "7138.93",
-    "bias": "bullish",
-    "behavior": "[THU 21:01] [SP_B1]: Nov 24 low sweep & 5M reclaim above PDL (7,157.31)",
-    "tp": "7185.00 / 7216.52",
-    "sl": "7120.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:18+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "7231.08",
-    "bias": "bearish",
-    "behavior": "[THU 21:01] [SP_S1]: 10:00 EST breakdown Supply OB near 48H Equilibrium (7,216.52)",
-    "tp": "7180.00 / 7157.31",
-    "sl": "7252.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:18+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "7145.45",
-    "bias": "bearish",
-    "behavior": "[THU 21:01] [SP_S2]: Live Day Low SSL liquidation cascade below 7,138.93",
-    "tp": "7100.00 / 7060.33",
-    "sl": "7168.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:18+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "7060.33",
-    "bias": "bullish",
-    "behavior": "[THU 21:01] [SP_KB2]: Nov 25 bullish impulse open & institutional FVG base",
-    "tp": "7120.00 / 7157.31",
-    "sl": "7035.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:18+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "7015.0",
-    "bias": "bullish",
-    "behavior": "[THU 21:01] [SP_KB3]: Mid-range psychological & Nov 25 expansion body support",
-    "tp": "7060.33 / 7100.00",
-    "sl": "6990.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:18+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "7287.51",
-    "bias": "bearish",
-    "behavior": "[THU 21:01] [SP_KS1]: Dec 9 Previous Day High (PDH) & major BSL supply cap",
-    "tp": "7231.08 / 7200.00",
-    "sl": "7308.00",
-    "status": "na"
   }
 ];
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261211_213231",
+    "timestamp": "2026-12-11T21:32:31+05:30",
+    "timeDisplay": "09:32 PM, Dec 11",
+    "spot": "7092.16",
+    "trigger": "Structural Invalidation (+30.3 pts incremental shift from previous trigger 7044.98",
+    "source": "SP500-AI",
+    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:30 PM IST - Dec 11, 2026 | Spot: $7092.16 | Trigger: Structural Invalidation (+30.3 pts incremental shift from previous trigger 7044.98))\n\n> **Data Source Note:** Injected spot context values were `0`; live spot metrics below were retrieved directly from the canonical Yahoo Finance `^GSPC` 5-minute spot feed (`Spot: 7092.16`, `Day High: 7094.60`, `Day Low: 7029.13`, `PDH: 7266.13`, `PDL: 7038.67`, `48H Equilibrium: 7149.30`).\n\n## 1. Global Macro & US Intermarket Dynamics:\n* **Macro & Volatility Regime:** VIX at **15 (Normal)**, DXY at **104 (Neutral)**, and the US 10Y Yield at **4.3%** reflect a stable, non-stressed intermarket backdrop with a **Clean US Macro News Calendar**.\n* **Spot Structure & Shift:** After yesterday's sharp selloff from `7266.13` (PDH) to `7038.67` (PDL) and `7045.79` (PDC), `^GSPC` opened at `7035.73`, swept below PDL to `7029.13`, and reversed strongly above the 15-minute Opening Range High (`7069.94`) to `7094.60`.\n* **Equilibrium Context:** Despite the intraday bullish recovery (+65.5 pts off the Day Low), spot remains in the **Discount** half of the 48H range (`7029.13 – 7269.48`, 48H Equilibrium at `7149.30`), leaving room for mean-reversion toward `7149.30` if `7094.60` breaks cleanly.\n\n## 2. SMC & Session Liquidity Confluence:\n* **Sell-Side Liquidity (SSL) Sweep:** The morning dip to `7029.13` swept **PDL (`7038.67`)** and triggered institutional absorption, followed by a secondary higher-low retest at `7039.46` (10:15 EST) before the impulsive displacement leg.\n* **Break of Structure (BOS) & ORB Flip:** The 10:30 EST 5M displacement candle (`7064.13 -> 7083.98`) broke above the **15M ORB High (`7069.94`)**, flipping `7066.75 – 7070.00` into an intraday **Bullish Order Block / Breaker Zone**.\n* **Buy-Side Liquidity (BSL) Overhead:** Immediate resting BSL sits just above **Day High (`7094.60`)**, with the next major magnet at the **48H Equilibrium (`7149.30`)** and **PDH (`7266.13`)**.\n\n## 3. Live Chop Zone / No-Trade Zone:\n* **No-Trade / Chop Zone:** **`7075.00 – 7090.00`**\n* Spot is currently consolidating right under Day High (`7094.60`) after a +55 pt impulse from `7039.46`. Chasing entries mid-range inside `7075.00 – 7090.00` exposes direct index positions to stop-hunts before either a clean BSL breakout above `7094.60` or a pullback into the `7066.75 – 7070.00` breaker.\n\n## 4. High Momentum / Explosive Zones:\n* **Upside Expansion (`> 7095.00`):** A confirmed 5M/15M close above `7094.60` clears intraday BSL and opens an air-pocket toward `7120.00` and the **48H Equilibrium (`7149.30`)**.\n* **Downside Liquidation (`< 7029.00`):** Losing `7038.67` (PDL) and `7029.13` (Day Low) invalidates the morning reversal and triggers a fresh SSL cascade below `7000.00`.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | Liquidity Sweep Recovery Long | `7069.94` | 5M bullish rejection wick / engulfing off `7066.75–7070.00` (15M ORB High flip) with rising volume | `7094.60 / 7120.00` | `7057.50` | `1:2.0 / 1:4.0` |\n| **[SP_B2]** | High-Momentum Breakout Long | `7095.00` | 5M/15M candle close firmly above Day High (`7094.60`) with no upper-wick rejection | `7120.00 / 7149.30` | `7081.00` | `1:1.8 / 1:3.9` |\n| **[SP_S1]** | Supply Rejection Short | `7149.30` | Bearish CHoCH / shooting star rejection at 48H Equilibrium (`7149.30`) after BSL sweep | `7115.00 / 7094.60` | `7166.00` | `1:2.1 / 1:3.3` |\n| **[SP_S2]** | Breakdown Short (SSL Cascade) | `7029.00` | 5M/15M close below Day Low (`7029.13`) and PDL (`7038.67`) with expanding red momentum | `7005.00 / 6985.00` | `7043.00` | `1:1.7 / 1:3.1` |\n\n### Key Trading Levels Summary\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| `7069.94` | Primary Support / ORB Flip | **[SP_KB1]** | 15M Opening Range High flipped to intraday support (`7066.75` retest base) | `7094.60 / 7120.00` | `7057.50` |\n| `7045.79` | Mid-Demand / PDC Pivot | **[SP_KB2]** | Previous Day Close & 10:20 EST displacement origin | `7070.00 / 7094.60` | `7034.00` |\n| `7038.67` | PDL Demand Shelf | **[SP_KB3]** | Previous Day Low & 10:15 EST higher-low retest (`7039.46`) | `7070.00 / 7094.60` | `7026.00` |\n| `7029.13` | Deep Structural Demand / Day Low | **[SP_KB4]** | Intraday SSL sweep low & 48H range floor | `7069.94 / 7094.60` | `7015.00` |\n| `7149.30` | Primary Resistance / 48H Eq | **[SP_KS1]** | 48H Equilibrium (`7029.13 – 7269.48` midpoint) & institutional supply magnet | `7115.00 / 7094.60` | `7166.00` |\n| `7094.60` | Intraday BSL / Breakout Gate | **[SP_KS2]** | Current Day High; failure to hold above triggers rotation back to `7070.00` | `7070.00 / 7045.79` | `7106.00` |"
+  },
+  {
     "id": "SP500_20261211_203138",
     "timestamp": "2026-12-11T20:31:38+05:30",
     "timeDisplay": "08:31 PM, Dec 11",
@@ -433,23 +343,5 @@ window.sp500DailyPlanSummary = [
     "trigger": "Scheduled 07:00 PM IST Update (US RTH Opening Bell & ORB",
     "source": "SP500-AI",
     "text": "Fetching live `^GSPC` spot market data to verify the missing price context (`Spot: $0`). Waiting for the command to complete.\nChecking the 5-day `^GSPC` range to confirm nearby structural demand/supply levels.\n> ⚠️ ASSUMPTIONS\n> - The incoming prompt context reported `0` for `^GSPC` spot, Day High/Low, PDH/PDL, and 48H Equilibrium. Per the Canonical Multi-Asset Market Data Feeds hierarchy, live `^GSPC` 5-minute spot data was fetched from Yahoo Finance (`^GSPC`), showing the latest completed US RTH session close (Dec 10, 2026, 16:00 EST) at **$7046.57** (Dec 10 High: `7266.13`, Dec 10 Low: `7038.67`; Dec 9 PDH: `7287.51`, Dec 9 PDL: `7157.31`; 48H Equilibrium: `7163.09`).\n> - At `19:07 IST` (`08:37 EST`), US RTH has not yet opened (`09:30 EST` / `20:00 IST`), and `ES`/`NQ` futures were `N/A` in the prompt context; levels below `7038.67` (`7020.00`, `7000.00`, `6975.00`) are round-number psychological/structural extensions because `7038.67` is a fresh 5-day low.\n\n# 🇺🇸 S&P 500 (^GSPC) Tactical Update (07:06 PM IST - Dec 11, 2026 | Spot: $7046.57 | Trigger: Scheduled 07:00 PM IST Update (US RTH Opening Bell & ORB))\n\n### 1. Global Macro & US Intermarket Dynamics:\n- **Volatility & Rates Backdrop**: VIX at **15 (Normal)** indicates orderly implied volatility without panic hedging, while DXY at **104 (Neutral)** and the **10Y Treasury Yield at 4.3%** keep macro financial conditions balanced but sensitive to yield-driven multiple compression.\n- **Macro Event Guard**: Clean US economic calendar reduces headline-whipsaw risk ahead of the **09:30 AM EST (20:00 IST)** US RTH Opening Bell and Opening Range (ORB) formation.\n- **Session Context**: `^GSPC` closed the Dec 10 session at **7046.57**, down sharply from the Dec 9 close (`7405.98` reference / `7287.51` PDH) and resting just **7.90 points** above the Dec 10 / 5-day low (`7038.67`). With `ES` and `NQ` futures unavailable in context, wait for the RTH 15-minute Opening Range (`09:30–09:45 EST`) before committing directional size.\n\n### 2. SMC & Session Liquidity Confluence:\n- **Bearish Market Structure**: Price broke decisively below the Dec 9 PDL (**7157.31**) and 48H Equilibrium (**7163.09**), leaving `^GSPC` deep in **Discount** relative to the 48H swing range (**7038.67 – 7287.51**).\n- **Sell-Side Liquidity (SSL)**: Major resting SSL sits immediately below **7038.67** (Dec 10 low and 5-day low). A liquidity sweep below `7038.67` followed by a 5m/15m displacement reclaim signals institutional absorption.\n- **Buy-Side Liquidity (BSL) & Supply**: Overhead liquidity clusters at **7074.21** (late-session Dec 10 5m swing high), **7157.31** (flipped Dec 9 PDL / primary Supply OB), and **7163.09** (48H Equilibrium), with major HTF BSL at **7266.13** (Dec 10 High) and **7287.51** (Dec 9 PDH).\n\n### 3. Live Chop Zone / No-Trade Zone:\n- **7038.67 – 7074.21 (Pre-ORB Compression Band)**: Avoid initiating random mid-range entries inside this ~35.5-point pocket before the US RTH 15m Opening Range (`09:30–09:45 EST`) resolves.\n- **Rule**: Do not fade initial 09:30 EST opening spikes on the first 5m candle; wait for a clean 5m/15m close outside the Opening Range with volume/displacement confirmation.\n\n### 4. High Momentum / Explosive Zones:\n- **Below 7038.67 (SSL Liquidation Cascade)**: A sustained 5m/15m breakdown below **7038.67** clears the 5-day floor and opens a rapid air-pocket toward **7020.00** and **7000.00**.\n- **Above 7074.21 (Short-Covering Relief Squeeze)**: Reclaiming **7074.21** invalidates immediate late-session bearish control and can trigger a fast mean-reversion squeeze toward **7157.31** (prior PDL) and **7163.09** (48H Equilibrium).\n\n### 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | High-Probability Long / Liquidity Sweep Recovery (Demand OB / PDL Sweep) | `7038.67` | Sweep below `7038.67` followed by strong 5m bullish engulfing/displacement close back above `7045.00` | `7074.21` / `7115.00` | `7024.00` | `1:2.4` |\n| **[SP_B2]** | High-Momentum Breakout Long (Day High / BSL Clearance) | `7074.21` | Clean 5m/15m candle close above `7074.21` (ORB High / late-session swing) with higher-low retest | `7120.00` / `7157.31` | `7055.00` | `1:2.4` |\n| **[SP_S1]** | High-Probability Short / Supply Rejection (Supply OB / PDH Rejection) | `7157.31` | Rally into `7157.31–7163.09` (flipped PDL / 48H EQ) printing 5m/15m upper-wick rejection + bearish BOS | `7100.00` / `7046.57` | `7182.00` | `1:2.3` |\n| **[SP_S2]** | High-Momentum Breakdown Short (Day Low / SSL Liquidation Cascade) | `7038.67` | Clean 5m/15m body close below `7038.67` without immediate reclaim (bear flag breakdown) | `7020.00` / `7000.00` | `7054.00` | `1:2.5` |\n\n### Key Trading Levels Summary\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| `7038.67` | Primary Support / SSL Sweep | **[SP_KB1]** | Dec 10 RTH Low & 5-Day Low; prime SSL sweep-and-reclaim demand trigger | `7074.21` / `7115.00` | `7024.00` |\n| `7020.00` | Secondary Support / Demand | **[SP_KB2]** | Psychological round-number reaction zone below 5D low if initial breakdown stalls | `7055.00` / `7074.21` | `7005.00` |\n| `7000.00` | Major Psychological Demand | **[SP_KB3]** | Institutional 7000 figure; high-probability bounce zone on extended sell-off | `7038.67` / `7074.21` | `6982.00` |\n| `6975.00` | Deep Structural Demand | **[SP_KB4]** | Deep downside extension target/demand if `7000.00` fails on heavy volume | `7015.00` / `7038.67` | `6955.00` |\n| `7157.31` | Primary Resistance / Supply OB | **[SP_KS1]** | Dec 9 PDL flipped to overhead Supply just below 48H Equilibrium (`7163.09`) | `7100.00` / `7046.57` | `7182.00` |\n| `7038.00` | Breakdown Floor / SSL Cascade | **[SP_KS2]** | Confirmed 5m/15m breakdown trigger below `7038.67` 5-day SSL floor | `7020.00` / `7000.00` | `7054.00` |"
-  },
-  {
-    "id": "SP500_20261210_211628",
-    "timestamp": "2026-12-10T21:16:28+05:30",
-    "timeDisplay": "09:16 PM, Dec 10",
-    "spot": "7170.62",
-    "trigger": "Structural Invalidation (-79.2 pts incremental shift from previous trigger 7221.76",
-    "source": "SP500-AI",
-    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:15 PM IST - Dec 10, 2026 | Spot: 7170.62 | Trigger: Structural Invalidation (-79.2 pts incremental shift from previous trigger 7221.76))\n\n*(Data Note: Upstream prompt context reported `0` / `N/A`; live spot and intermarket values below were resolved directly from the canonical Yahoo Finance `^GSPC` 5M/1H spot feed and live intermarket tickers.)*\n\n1. Global Macro & US Intermarket Dynamics:\n   - **Risk-Off Volatility Expansion:** VIX has surged to **23.10** (up from 20.73 previous close), signaling elevated institutional hedging demand and wider intraday 5M/15M swings.\n   - **USD & Rates Pressure:** DXY is firming at **105.39** (up from 104.65) while the US 10-Year Yield (`^TNX`) holds elevated at **4.94%**, creating a headwind for growth/duration-heavy index constituents.\n   - **Futures Alignment:** `ES=F` (**7151.50**, down from 7264.25) and `NQ=F` (**26447.00**, down from 26884.25) confirm broad-based institutional distribution across both S&P 500 and Nasdaq-100 futures, keeping the US macro backdrop defensive despite a clean economic calendar.\n\n2. SMC & Session Liquidity Confluence:\n   - **Intraday Structure:** `^GSPC` opened at **7206.08**, rallied to sweep liquidity at **7266.13** (just shy of PDH **7287.51**), and suffered an aggressive institutional breakdown starting at 10:00 EST (**7230.86 → 7195.01**), leaving a prominent bearish 5M Fair Value Gap (FVG) / displacement zone between **7204.40 – 7222.26**.\n   - **48H Range & Discount Pricing:** With the 48H swing range spanning **7139.13 – 7287.51** (48H Equilibrium at **7213.32**), current spot (**7170.62**) trades deep in the **discount** half of the range, down **-1.20%** (-87.45 pts) from the prior close (**7258.07**).\n   - **Liquidity Sweep (SSL):** Price cascaded below Previous Day Low (**7157.31**) at 10:20–10:30 EST, sweeping sell-side liquidity down to **7139.13**—aligning within 0.20 pts of the Nov 24 1H demand base (**7138.93**)—before staging a reactive bounce back above PDL to **7170.62**.\n\n3. Live Chop Zone / No-Trade Zone:\n   - **7157.31 – 7204.40 (Post-Sweep Mean-Reversion / Mid-Range Chop):** Price is currently caught between the reclaimed PDL (**7157.31**) and the lower boundary of the 10:00 EST bearish FVG (**7204.40**). Taking unconfirmed entries inside this 47-point pocket risks whipsaw against elevated VIX (23.10) spreads. Wait for either a clean retest of the **7139.13–7157.31** demand shelf or a decisive break into the **7204.40–7222.26** supply FVG.\n\n4. High Momentum / Explosive Zones:\n   - **Upside Short-Covering Accelerator (> 7222.26 & > 7266.13):** A 5M/15M close above **7222.26** invalidates the 10:00 EST displacement FVG and reclaims the 48H Equilibrium (**7213.32**), opening a rapid vacuum toward Day High (**7266.13**) and PDH (**7287.51**).\n   - **Downside Liquidation Cascade (< 7138.93):** A clean 5M/15M close below the **7139.13 / 7138.93** double-bottom SSL floor triggers stop-run acceleration into the Nov 25 1H displacement base at **7080.49**, with **6970.11** as the next major structural demand magnet.\n\n5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | High-Probability Long / Liquidity Sweep Recovery (Demand OB / PDL Sweep) | **7139.13 – 7157.31** | Sweep of PDL (**7157.31**) or retest of **7139.13** followed by a 5M bullish engulfing/pin-bar close back above **7158.00** | **7195.00 / 7213.32** | **7132.00** | 1 : 2.3 |\n| **[SP_B2]** | High-Momentum Breakout Long (Day High / BSL Clearance) | **7266.13** | 15M candle body close firmly above **7266.13** with ES/NQ futures breadth expansion | **7287.51 / 7315.00** | **7246.00** | 1 : 2.4 |\n| **[SP_S1]** | High-Probability Short / Supply Rejection (Supply OB / PDH Rejection) | **7213.32 – 7222.26** (or **7266.13**) | Rejection wick / bearish 5M CHoCH inside the 48H Equilibrium & 10:00 EST bearish FVG (**7213.32–7222.26**) | **7170.00 / 7145.00** | **7234.00** | 1 : 2.6 |\n| **[SP_S2]** | High-Momentum Breakdown Short (Day Low / SSL Liquidation Cascade) | **7138.93** | Clean 5M/15M close below **7138.93** without immediate wick recovery | **7105.00 / 7080.49** | **7158.00** | 1 : 3.1 |\n\n### Key Trading Levels Summary\n\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **7139.13** | Key Buy Level (Primary Support) | `[SP_KB1]` | `[SP_KB1]` Today's Day Low SSL sweep & Nov 24 1H structural demand double-bottom (**7138.93**) | **7195.00 / 7213.32** | **7132.00** |\n| **7157.31** | Key Buy Level (PDL Pivot) | `[SP_KB2]` | `[SP_KB2]` Previous Day Low (PDL) reclaim pivot; must hold on 5M pullbacks to preserve recovery | **7195.00 / 7213.32** | **7144.00** |\n| **7080.49** | Key Buy Level (1H Demand Base) | `[SP_KB3]` | `[SP_KB3]` Nov 25 1H bullish displacement origin below the **7139** SSL floor | **7135.00 / 7157.00** | **7062.00** |\n| **6970.11** | Key Buy Level (Deep Macro Demand) | `[SP_KB4]` | `[SP_KB4]` Nov 25 major 1H swing low & deep structural demand OB for extreme selloffs | **7040.00 / 7080.00** | **6945.00** |\n| **7266.13** | Key Sell Level (Primary Resistance) | `[SP_KS1]` | `[SP_KS1]` Today's Day High liquidity peak sitting just below PDH (**7287.51**) | **7213.32 / 7170.00** | **7288.50** |\n| **7138.50** | Key Sell Level (Breakdown Floor / SSL) | `[SP_KS2]` | `[SP_KS2]` Structural invalidation & SSL liquidation trigger below **7139.13 / 7138.93** | **7105.00 / 7080.49** | **7158.00** |"
-  },
-  {
-    "id": "SP500_20261210_210121",
-    "timestamp": "2026-12-10T21:01:21+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "spot": "7145.57",
-    "trigger": "Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift",
-    "source": "SP500-AI",
-    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:00 PM IST - Dec 10, 2026 | Spot: $7,145.57 | Trigger: Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift))\n\n*(Note: Upstream context injected `0` for spot/range fields; live `^GSPC` Spot OHLC was retrieved from the canonical Yahoo Finance Spot Mirror (`7,145.57` as of 10:30 EST / 21:00 IST). Intermarket drivers reflect the provided session baseline.)*\n\n## 1. Global Macro & US Intermarket Dynamics:\n- **Intermarket Backdrop**: VIX sits at **15 (Normal)**, DXY is steady at **104 (Neutral)**, and the US 10Y Yield holds at **4.3%**, with a **Clean US Macro News Calendar** and ES/NQ futures feeds unavailable (`N/A`).\n- **Intraday Cash Session Shift**: Despite a calm macro calendar, `^GSPC` experienced an aggressive post-open distribution into the **London Close (10:30 EST / 21:00 IST)** window. After opening at **7,206.08** and spiking to **7,266.13** (09:40 EST), sellers liquidated **120+ points** in 50 minutes, driving spot down to **7,145.57**—below both the **48H Equilibrium (7,216.52)** and **Previous Day Low (7,157.31)**.\n\n## 2. SMC & Session Liquidity Confluence:\n- **48H Range & Discount/Premium**:\n  - **48H Swing High (PDH)**: **7,287.51** (Dec 9)\n  - **48H Swing Low (Day Low)**: **7,145.45** (Dec 10 live)\n  - **48H Equilibrium**: **7,216.52** — Spot is currently trading in deep **Discount**, having swept **PDL (7,157.31)** without an immediate bullish displacement yet.\n- **Key Institutional POIs**:\n  - **Bearish Supply / Breakdown Origin (OB)**: **7,230.22 – 7,251.01** (09:55–10:00 EST distribution shelf before the 35-point 10:00 EST flush).\n  - **Immediate SSL Sweep Target**: **7,138.93** (Nov 24 daily swing low), sitting just 6.6 points below current spot.\n  - **Deep Macro Demand**: **7,060.33** (Nov 25 impulse open) and **6,970.11** (Nov 25 macro low).\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **No-Trade / Chop Band**: **7,145.45 – 7,165.64** (between live Day Low and the 10:15 EST breakdown base around PDL **7,157.31**).\n- Entering blindly inside this zone risks getting whipsawed by London Close stop-hunts around PDL. Wait either for a confirmed **reclaim above 7,165.64** (sweep-and-reclaim long) or a **decisive 5M/15M close below 7,138.93** (continuation short).\n\n## 4. High Momentum / Explosive Zones:\n- **Downside Liquidation Cascade (< 7,138.93)**: A clean 5M/15M close below **7,138.93** (Nov 24 low) leaves thin daily structure until **7,060.33**, creating a high-velocity air pocket for SSL liquidation.\n- **Upside Short-Squeeze Trigger (> 7,216.52)**: Reclaiming **7,216.52** (48H Equilibrium) and **7,231.08** (10:00 EST breakdown origin) forces trapped intraday shorts to cover toward **7,266.13 (Day High)** and **7,287.51 (PDH)**.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | High-Probability Long / Liquidity Sweep Recovery | **7,138.93** | Sweep of 7,145.45–7,138.93 followed by 5M bullish displacement close back above **7,157.31 (PDL)** | 7,185.00 / 7,216.52 | 7,120.00 | 1:2.4 / 1:4.1 |\n| **[SP_B2]** | High-Momentum Breakout Long | **7,266.13** | 15M candle close firmly above **7,266.13 (Day High / BSL)** with higher-low hold | 7,287.51 / 7,315.00 | 7,245.00 | 1:1.0 / 1:2.3 |\n| **[SP_S1]** | High-Probability Short / Supply Rejection | **7,231.08** | Retest of **7,216.52–7,231.08** (48H Eq / 10:00 EST Supply OB) with 5M bearish engulfing / CHoCH | 7,180.00 / 7,157.31 | 7,252.00 | 1:2.4 / 1:3.5 |\n| **[SP_S2]** | High-Momentum Breakdown Short | **7,145.45** | 5M/15M decisive close below **7,138.93** with no immediate lower-wick rejection | 7,100.00 / 7,060.33 | 7,168.00 | 1:2.0 / 1:3.8 |\n\n### Key Trading Levels Summary\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **7,138.93** | Key Buy / Primary Support | **[SP_KB1]** | Nov 24 swing low & PDL (7,157.31) liquidity sweep recovery zone | 7,185.00 / 7,216.52 | 7,120.00 |\n| **7,060.33** | Key Buy / Secondary Demand | **[SP_KB2]** | Nov 25 bullish impulse open & institutional FVG base | 7,120.00 / 7,157.31 | 7,035.00 |\n| **7,015.00** | Key Buy / Structural Support | **[SP_KB3]** | Mid-range psychological & Nov 25 expansion body support | 7,060.33 / 7,100.00 | 6,990.00 |\n| **6,970.11** | Key Buy / Deep Structural Demand | **[SP_KB4]** | Nov 25 macro swing low & major HTF demand floor | 7,040.00 / 7,080.00 | 6,945.00 |\n| **7,287.51** | Key Sell / Primary Resistance (PDH) | **[SP_KS1]** | Dec 9 Previous Day High (PDH) & major BSL supply cap | 7,231.08 / 7,200.00 | 7,308.00 |\n| **7,145.45** | Key Sell / Breakdown Floor (SSL) | **[SP_KS2]** | Live Dec 10 Day Low & SSL liquidation cascade trigger | 7,100.00 / 7,060.33 | 7,168.00 |"
   }
 ];
