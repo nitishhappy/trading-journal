@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-11T13:59:06+05:30",
+    "timeDisplay": "01:59 PM, Dec 11",
+    "price": "84325",
+    "bias": "bullish",
+    "behavior": "[FRI 13:59] [B1]: Liquidity sweep below 2-tap Equal Lows (84,308.04) followed by a decisive 5m bullish close back ABOVE 84,325",
+    "tp": "84,450 / 84,525",
+    "sl": "84,250",
+    "status": "na",
+    "spread": "Buy 84,300 CE + Sell 84,500 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T13:59:06+05:30",
+    "timeDisplay": "01:59 PM, Dec 11",
+    "price": "84535",
+    "bias": "bullish",
+    "behavior": "[FRI 13:59] [B2]: Sustained 5m/15m close ABOVE 84,535 clearing 4-tap BSL (84,525.69) and Day High (84,534.67) for Power Hour expansion",
+    "tp": "84,700 / 84,850",
+    "sl": "84,450",
+    "status": "na",
+    "spread": "Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T13:59:06+05:30",
+    "timeDisplay": "01:59 PM, Dec 11",
+    "price": "84500",
+    "bias": "bearish",
+    "behavior": "[FRI 13:59] [S1]: Sweep above 84,525.69 - 84,534.67 that fails to hold and closes a 5m candle firmly BELOW 84,500",
+    "tp": "84,380 / 84,308",
+    "sl": "84,575",
+    "status": "na",
+    "spread": "Buy 84,500 PE + Sell 84,300 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T13:59:06+05:30",
+    "timeDisplay": "01:59 PM, Dec 11",
+    "price": "84300",
+    "bias": "bearish",
+    "behavior": "[FRI 13:59] [S2]: Clean 5m breakdown close BELOW 84,300 breaching 2-tap SSL (84,308.04) targeting 2H Swing-EQ (84,119.92)",
+    "tp": "84,120 / 83,930",
+    "sl": "84,385",
+    "status": "na",
+    "spread": "Buy 84,300 PE + Sell 84,100 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-11T09:30:43+05:30",
     "timeDisplay": "09:30 AM, Dec 11",
     "price": "83705",
@@ -1587,6 +1635,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261211_135919",
+    "timestamp": "2026-12-11T13:59:19+05:30",
+    "timeDisplay": "01:59 PM, Dec 11",
+    "spot": "84414.96",
+    "trigger": "Extreme Directional Surge (688 pts move >= 330 pts threshold",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (01:57 PM IST - Dec 11, 2026 | Spot: 84414.96 | Trigger: Extreme Directional Surge (688 pts move >= 330 pts threshold))\n\n3. Live Chop Zone / No-Trade Zone:\n- Strict Chop Anchor (84,360 - 84,475): Price is rotating tightly around the 1H Consolidation Shelf 50% Micro-EQ at 84,416.86 (between 1H Low 84,308.04 and 1H High 84,525.69). Avoid fresh directional option buying inside this mid-range band during early Power Hour (13:30 - 15:30 IST) as theta decay and two-sided wick sweeps dominate until one of the external liquidity pools is cleared.\n- Macro Context & Structural Floor: Day range spans 83,317.45 to 84,534.67 (Macro 50% Daily EQ: 83,926.06) after an extreme +688 pt surge anchored by the Parabolic Ignition Order Block at 83,732.42 - 83,744.26 (+178.92 pt expansion origin) and 15M ORB 83,317.45 - 83,714.59.\n\n4. High Momentum / Explosive Zones:\n- Bullish Breakout Expansion (Above 84,535): Clearing the 4-tap Equal Highs (BSL) at 84,525.69 and Macro Day High at 84,534.67 with a sustained 5m close triggers short-covering and Power Hour momentum expansion toward 84,700 and 84,850.\n- Bullish Judas Sweep Reclaim (84,270 - 84,308): A sharp liquidity probe below the 2-tap Equal Lows (SSL) at 84,308.04 that traps late shorts and immediately reclaims 84,325 signals institutional absorption for a rotation back toward 84,525.\n- Bearish Stop-Hunt SFP Rejection (84,525 - 84,545): A brief wick spike above the 4-tap BSL (84,525.69) / Day High (84,534.67) that fails to hold and closes back below 84,500 triggers a mean-reversion flush back to the 1H Shelf Low (84,308.04).\n- Bearish Shelf Breakdown (Below 84,300): Acceptance below the 1H Consolidation Shelf SSL (84,308.04) opens a fast air-pocket drop toward the 2H Swing-EQ at 84,119.92 and Macro 50% Daily EQ at 83,926.06.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (Judas Sweep Spring Reclaim at 1H SSL): Wait for a liquidity sweep below Equal Lows (84,308.04) followed by a decisive 5m bullish close back above 84,325. | TP: 84,450 / 84,525 | SL: 84,250 | 💡 Buy 84,300 CE + Sell 84,500 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Explosive Breakout Above Day High & 4-Tap BSL): Enter on a sustained 5m/15m candle close above 84,535 clearing the 84,525.69 BSL and 84,534.67 Day High with strong Power Hour follow-through. | TP: 84,700 / 84,850 | SL: 84,450 | 💡 Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Stop-Hunt SFP Rejection at 4-Tap BSL): Enter short if price sweeps above 84,525.69 - 84,534.67, prints a rejection wick, and closes a 5m candle firmly back below 84,500. | TP: 84,380 / 84,308 | SL: 84,575 | 💡 Buy 84,500 PE + Sell 84,300 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (1H Shelf Breakdown Toward 2H Swing-EQ): Enter short on a clean 5m breakdown close below 84,300 (breaching the 2-tap SSL at 84,308.04) targeting lower equilibrium magnets. | TP: 84,120 / 83,930 | SL: 84,385 | 💡 Buy 84,300 PE + Sell 84,100 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261211_093046",
     "timestamp": "2026-12-11T09:30:46+05:30",
     "timeDisplay": "09:30 AM, Dec 11",
