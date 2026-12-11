@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-11T22:28:20+05:30",
+    "timeDisplay": "10:28 PM, Dec 11",
+    "price": "3668.5",
+    "bias": "bullish",
+    "behavior": "[FRI 22:28] [G_B1]: \u2605 PRIMARY (London Low $3668.66 / Equal Lows $3670.31 / VWAP -1\u03c3 $3662.73): Sweep wick into Deep Discount OTE ($3662.30-$3670.19) followed by 5m/15m bullish reclaim close above $3668.66",
+    "tp": "$3689.00 / $3703.00",
+    "sl": "$3654.50",
+    "status": "na",
+    "spread": "SL $14.00 (1.05x 15m ATR) | R:R 1:1.5 / 1:2.5 | Risk/0.01 lot ~$14.00 | 14D ADR 126% used | VWAP +0.6\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T22:28:20+05:30",
+    "timeDisplay": "10:28 PM, Dec 11",
+    "price": "3739.5",
+    "bias": "bullish",
+    "behavior": "[FRI 22:28] [G_B2]: BACKUP (London High $3738.85 / VWAP +1\u03c3 $3729.89): Strong 15m candle close above $3738.85 with expanding tick volume (>1.2x avg) and retest hold",
+    "tp": "$3760.80 / $3781.70",
+    "sl": "$3725.50",
+    "status": "na",
+    "spread": "SL $14.00 (1.05x 15m ATR) | R:R 1:1.5 / 1:3.0 | Risk/0.01 lot ~$14.00 | 14D ADR 126% used | VWAP +0.6\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T22:28:20+05:30",
+    "timeDisplay": "10:28 PM, Dec 11",
+    "price": "3738.0",
+    "bias": "bearish",
+    "behavior": "[FRI 22:28] [G_S1]: \u2605 PRIMARY (London High $3738.85 / VWAP +1\u03c3 $3729.89): Stop-hunt wick above $3738.85-$3740.00 followed by 5m/15m bearish engulfing close back below $3738.85",
+    "tp": "$3721.00 / $3697.00",
+    "sl": "$3752.00",
+    "status": "na",
+    "spread": "SL $14.00 (1.05x 15m ATR) | R:R 1:1.2 / 1:2.9 | Risk/0.01 lot ~$14.00 | 14D ADR 126% used | VWAP +0.6\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-11T22:28:20+05:30",
+    "timeDisplay": "10:28 PM, Dec 11",
+    "price": "3684.5",
+    "bias": "bearish",
+    "behavior": "[FRI 22:28] [G_S2]: BACKUP (4H CRT Sweep Low $3684.96 / Micro-EQ $3684.26): Rejection from Daily VWAP ($3696.31) followed by 5m/15m bearish close below $3684.96",
+    "tp": "$3667.50 / $3650.00",
+    "sl": "$3698.50",
+    "status": "na",
+    "spread": "SL $14.00 (1.05x 15m ATR) | R:R 1:1.2 / 1:2.5 | Risk/0.01 lot ~$14.00 | 14D ADR 126% used | VWAP +0.6\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-11T20:54:58+05:30",
     "timeDisplay": "08:54 PM, Dec 11",
     "price": "3661.0",
@@ -382,155 +430,20 @@ window.goldDailyPlanData = [
     "sl": "$3663.50",
     "status": "na",
     "spread": "SL $9.00 (1.18x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 118% used | VWAP -1.7\u03c3 | Spread $0.21"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:47:02+05:30",
-    "timeDisplay": "09:47 PM, Dec 10",
-    "price": "3748.0",
-    "bias": "bullish",
-    "behavior": "[THU 21:47] [G_B1]: \u2605 PRIMARY (London/Asian Low & Deep OTE): Hold/retest of reclaimed London Low ($3748.36) and Asian Low ($3747.31) with bullish 5M/15M close above $3750.00",
-    "tp": "$3777.00 / $3793.00",
-    "sl": "$3729.00",
-    "status": "na",
-    "spread": "SL $19.00 (0.84x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$19.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:47:02+05:30",
-    "timeDisplay": "09:47 PM, Dec 10",
-    "price": "3764.5",
-    "bias": "bullish",
-    "behavior": "[THU 21:47] [G_B2]: BACKUP (PD VAL & 1H FVG): Clean 5M/15M breakout close above PD VAL ($3763.66) and -1\u03c3 VWAP ($3758.98) clearing 1H FVG supply",
-    "tp": "$3793.00 / $3805.50",
-    "sl": "$3746.50",
-    "status": "na",
-    "spread": "SL $18.00 (0.79x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.6 / 1:2.3 | Risk/0.01 lot ~$18.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:47:02+05:30",
-    "timeDisplay": "09:47 PM, Dec 10",
-    "price": "3763.5",
-    "bias": "bearish",
-    "behavior": "[THU 21:47] [G_S1]: \u2605 PRIMARY (PD VAL & London 50% EQ): Sweep of PD VAL ($3763.66) / London 50% EQ ($3765.01) followed by 5M/15M bearish rejection close below -1\u03c3 VWAP ($3758.98)",
-    "tp": "$3736.50 / $3719.50",
-    "sl": "$3783.50",
-    "status": "na",
-    "spread": "SL $20.00 (0.88x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.4 / 1:2.2 | Risk/0.01 lot ~$20.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:47:02+05:30",
-    "timeDisplay": "09:47 PM, Dec 10",
-    "price": "3735.0",
-    "bias": "bearish",
-    "behavior": "[THU 21:47] [G_S2]: BACKUP (-2\u03c3 VWAP Breakdown): Decisive 5M/15M close below -2\u03c3 VWAP ($3735.52) with failed retest confirming downside continuation",
-    "tp": "$3714.50 / $3700.50",
-    "sl": "$3751.00",
-    "status": "na",
-    "spread": "SL $16.00 (0.70x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP -1.3\u03c3 | Spread $0.21"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:31:18+05:30",
-    "timeDisplay": "09:31 PM, Dec 10",
-    "price": "3729.5",
-    "bias": "bullish",
-    "behavior": "[THU 21:31] [G_B1]: \u2605 PRIMARY (Asian Fib 1.272 / -2\u03c3 VWAP): Wait for liquidity sweep below $3729.63 into $3721.34-$3725.00 followed by a 5M/15M bullish reclaim close above $3729.50.",
-    "tp": "$3749.00 / $3762.50",
-    "sl": "$3713.50",
-    "status": "na",
-    "spread": "SL $16.00 (0.64x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:31:18+05:30",
-    "timeDisplay": "09:31 PM, Dec 10",
-    "price": "3751.0",
-    "bias": "bullish",
-    "behavior": "[THU 21:31] [G_B2]: BACKUP (London Low / $3750 Magnet): Require a 15M bullish close firmly above Parabolic Ignition OB ($3747.01) and London Low ($3750.75) confirming failed breakdown.",
-    "tp": "$3777.00 / $3793.00",
-    "sl": "$3735.00",
-    "status": "na",
-    "spread": "SL $16.00 (0.64x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.6 / 1:2.6 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:31:18+05:30",
-    "timeDisplay": "09:31 PM, Dec 10",
-    "price": "3750.0",
-    "bias": "bearish",
-    "behavior": "[THU 21:31] [G_S1]: \u2605 PRIMARY (Parabolic Ignition OB / Asian-London Low): Wait for pullback sweep of $3747.01-$3750.75 followed by a 5M/15M bearish rejection close back below $3747.00.",
-    "tp": "$3730.50 / $3718.00",
-    "sl": "$3765.50",
-    "status": "na",
-    "spread": "SL $15.50 (0.62x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$15.50 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:31:18+05:30",
-    "timeDisplay": "09:31 PM, Dec 10",
-    "price": "3729.5",
-    "bias": "bearish",
-    "behavior": "[THU 21:31] [G_S2]: BACKUP (NY Low / 1H Micro-EQ $3730.13): Require a clean 5M/15M bearish breakdown close below $3729.63 with expanding volume and no immediate reclaim.",
-    "tp": "$3710.50 / $3698.00",
-    "sl": "$3745.00",
-    "status": "na",
-    "spread": "SL $15.50 (0.62x 15m ATR) [SL OUT OF $25-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$15.50 | 14D ADR 107% used | VWAP +0.2\u03c3 | Spread $0.22"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:12+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "3740.0",
-    "bias": "bullish",
-    "behavior": "[THU 21:01] [G_B1]: \u2605 PRIMARY (VWAP -2\u03c3 / $3740 Magnet): Sweep of Day Low ($3743.23) and VWAP -2\u03c3 ($3739.18) followed by a 5M/15M bullish reclaim close above $3740.00",
-    "tp": "$3762.80 / $3777.00",
-    "sl": "$3722.00",
-    "status": "na",
-    "spread": "SL $18.00 (0.80x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$18.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:12+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "3763.7",
-    "bias": "bullish",
-    "behavior": "[THU 21:01] [G_B2]: BACKUP (PD VAL / 1H Shelf High): 5M/15M bullish close firmly above PD VAL ($3763.66) and 1H Shelf High ($3763.20) with expanding volume",
-    "tp": "$3783.50 / $3798.00",
-    "sl": "$3747.70",
-    "status": "na",
-    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:12+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "3763.2",
-    "bias": "bearish",
-    "behavior": "[THU 21:01] [G_S1]: \u2605 PRIMARY (PD VAL / VWAP -1\u03c3): Sweep of VWAP -1\u03c3 ($3761.67), 1H Shelf High ($3763.20), and PD VAL ($3763.66) followed by a 5M/15M bearish rejection close below $3763.20",
-    "tp": "$3743.50 / $3727.50",
-    "sl": "$3779.20",
-    "status": "na",
-    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.2 / 1:2.2 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-10T21:01:12+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "price": "3739.1",
-    "bias": "bearish",
-    "behavior": "[THU 21:01] [G_S2]: BACKUP (VWAP -2\u03c3 / $3740 Magnet): 5M/15M bearish close firmly below VWAP -2\u03c3 ($3739.18) and $3740.00 magnet while DXY holds > 105.35",
-    "tp": "$3714.50 / $3701.00",
-    "sl": "$3755.10",
-    "status": "na",
-    "spread": "SL $16.00 (0.71x 15m ATR) [SL OUT OF $23-$15 ATR CORRIDOR] | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$16.00 | 14D ADR 107% used | VWAP +0.1\u03c3 | Spread $0.22"
   }
 ];
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261211_222823",
+    "timestamp": "2026-12-11T22:28:23+05:30",
+    "timeDisplay": "10:28 PM, Dec 11",
+    "spot": "3714.55",
+    "trigger": "Structural Invalidation (+20.9 pts incremental shift from previous trigger 3693.70",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (10:27 PM IST - Dec 11, 2026 | Spot: $3714.55 | Trigger: Structural Invalidation (+20.9 pts incremental shift from previous trigger 3693.70))\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- **Regime & ADR Exhaustion:** Gold has consumed **125.7%** of its 14-Day ADR (`$154.07` today range `$3641.46–$3795.53` vs. `$122.60` ADR), placing the market in **EXHAUSTION / MEAN-REVERSION** mode. Breakouts are low-probability; favor Stop-Hunt SFP sweeps and VWAP mean-reversion.\n- **DXY & US10Y Macro Delta:** DXY is at **105.446** (`-0.21%` Day / `-0.01%` 1H), with the inverted DXY 15m panel showing DXY bottomed near `105.1` during London and has ground higher into NY (`> 9/21 EMA` macro headwind). US10Y sits at **4.88%** (`-5.4 bps` Day / `+1.2 bps` 1H), adding mild intraday pressure.\n- **Cross-Metal & Volatility:** XAU/XAG ratio is **86.06** (`+0.74`; Gold `-0.34%` vs. Silver `-1.19%`), with no SMT divergence. Gold VIX (`^GVZ`) is **29.86** (`-1.32%`), while 15m ATR(14) is expanding at **$13.30** (`1.29x` avg). MT5 spread is **$0.21** with `0.78x` avg tick volume and no climax/absorption spikes in the last 90m.\n- **USD Tier-1 News & Fixing Clock:** **No High-Impact USD events remaining today** and **no London/COMEX fix within the next 90 minutes**, leaving pure liquidity-driven Late NY / London Close transition rotation (`21:30–05:30 IST`).\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- **Daily VWAP & Value Area:** Spot (`$3714.55`) trades at **+0.57σ** above Daily VWAP (**$3696.31**), sandwiched between VWAP (`$3696.31`) and VWAP +1σ (**$3729.89**). The entire Previous Day Value Area (**PD VAH $3821.03 | PD POC $3782.72 | PD VAL $3761.82**) sits overhead as unmitigated supply after the early-session spike to `$3795.53` rejected sharply.\n- **15m Chart & 4H CRT Structure:** The 15m chart confirms a **Bullish 4H CRT Turtle Soup**—price swept the previous 4H low (`$3706.50`) down to `$3684.96` at 20:30, tapped the lower edge of the `~$3690–$3708` 1H FVG and Daily VWAP, and reclaimed `$3714.55`. However, broader 4H EMA structure remains bearish (`Spot < 4H 9-EMA $3722.69 <= 21-EMA $3746.77`), with **4H EQ ($3722.68)** and **Deep Bearish Premium OTE ($3710.12–$3718.01)** acting as immediate overhead friction.\n- **Session Extremes & Liquidity Pools:** **London High ($3738.85)** and **PDH ($3837.69)** remain untouched Buy-Side Liquidity (BSL) magnets above. Below, **Equal Lows SSL ($3670.31)**, **London Low ($3668.66)**, **Deep Discount OTE ($3662.30–$3670.19)**, **VWAP -1σ ($3662.73)**, and **Asian Low ($3649.23)** form a high-confluence lower demand cluster.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **Strict Chop / No-Trade Band:** **`$3696.31 – $3722.68`** (Daily VWAP to 4H Midpoint EQ / 4H 9-EMA), encompassing the **1H Consolidation High ($3698.20)** and **Deep Bearish OTE ($3710.12–$3718.01)**.\n- **Execution Discipline:** Spot at `$3714.55` is mid-range inside this band with `+0.57σ` VWAP z-score and `0.78x` tick volume. Avoid mid-range entries here; wait for liquidity sweeps at **London High (`$3738.85`)** or **London Low / Equal Lows (`$3668.66–$3670.31`)** before deploying risk.\n\n## 4. High Momentum / Explosive Zones:\n- **Upside Squeeze Zone (`>$3738.85`):** Acceptance above **London High ($3738.85)** and **VWAP +1σ ($3729.89)** forces short-covering toward **PD VAL ($3761.82)** and **VWAP +2σ ($3763.47)**, though ADR exhaustion (`125.7%`) favors an initial SFP rejection first.\n- **Downside Liquidation Zone (`<$3684.96`):** A 15m close back below the **4H CRT sweep low ($3684.96)** and **1H Micro-EQ ($3684.26)** invalidates the NY bounce and accelerates selling directly into **Equal Lows SSL ($3670.31)** and **London Low ($3668.66)**.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| `[G_B1]` | `★ PRIMARY` Long (London Low / SSL SFP) | `$3668.50` (London Low `$3668.66` / Equal Lows `$3670.31`) | Sweep wick into Deep Discount OTE (`$3662.30–$3670.19`) / VWAP `-1σ` (`$3662.73`) followed by 5m/15m bullish reclaim close above `$3668.66` | `$3689.00` / `$3703.00` | `$3654.50` (`$14.00` risk) | `1:1.46` / `1:2.46` |\n| `[G_B2]` | `BACKUP` Long (London High Breakout) | `$3739.50` (London High `$3738.85` + VWAP `+1σ` `$3729.89`) | Strong 15m candle close above `$3738.85` with expanding tick volume (`>1.2x` avg) and shallow retest hold | `$3760.80` / `$3781.70` | `$3725.50` (`$14.00` risk) | `1:1.52` / `1:3.01` |\n| `[G_S1]` | `★ PRIMARY` Short (London High / +1σ SFP) | `$3738.00` (London High `$3738.85` / VWAP `+1σ` `$3729.89`) | Stop-hunt wick above `$3738.85–$3740.00` followed by 5m/15m bearish engulfing close back below `$3738.85` | `$3721.00` / `$3697.00` | `$3752.00` (`$14.00` risk) | `1:1.21` / `1:2.93` |\n| `[G_S2]` | `BACKUP` Short (4H CRT Low Breakdown) | `$3684.50` (4H CRT Sweep Low `$3684.96` / Micro-EQ `$3684.26`) | Rejection from Daily VWAP (`$3696.31`) followed by 5m/15m bearish close below `$3684.96` | `$3667.50` / `$3650.00` | `$3698.50` (`$14.00` risk) | `1:1.21` / `1:2.46` |\n\n`"
+  },
+  {
     "id": "GOLD_20261211_205501",
     "timestamp": "2026-12-11T20:55:01+05:30",
     "timeDisplay": "08:55 PM, Dec 11",
@@ -601,32 +514,5 @@ window.goldDailyPlanSummary = [
     "trigger": "Level Exhaustion Breakdown (GOLD Spot $3656.59 < Min Plan Target $3735.00 - Buffer $3.00",
     "source": "AI-Gold",
     "text": "# 🪙 Gold (XAU/USD) Tactical Update (06:03 AM IST - Dec 11, 2026 | Spot: $3656.59 | Trigger: Level Exhaustion Breakdown (GOLD Spot $3656.59 < Min Plan Target $3735.00 - Buffer $3.00))\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n* **Regime & ADR Exhaustion:** Gold (XAU/USD) is trading at **$3656.59** after a **$140.96** intraday range ($3654.57–$3795.53), consuming **118.5%** of the 14-Day ADR ($118.97). Per the Quantitative Regime Gate, this places Gold in **EXHAUSTION / MEAN-REVERSION**, favoring liquidity sweeps (SFP) and VWAP mean-reversion over chasing late breakdowns.\n* **DXY & US10Y Macro Headwind:** DXY is elevated at **105.697 (+1.00% Day | +0.03% 1H)**, with the inverted DXY 15m panel flatlining at session highs, maintaining a firm macro headwind. US10Y is stable at **4.93% (-0.8 bps Day | +1.2 bps 1H)**, while Gold VIX (`^GVZ`) has climbed to **30.90 (+5.89%)**.\n* **Cross-Metal & Volatility Context:** XAU/XAG ratio sits at **85.88 (+2.26)** with Gold (-3.21%) and Silver (-5.76%) moving in sync (no SMT divergence). 15m ATR(14) is **$7.63 (0.72x avg — compressed/coiling)** and latest 15m MT5 TickVol is **0.22x avg** with no climax/absorption bar in the last 90 minutes.\n* **USD Tier-1 News & Fixings:** No High-Impact USD news events remaining today and no London/COMEX fixings within the next 90 minutes.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n* **Daily VWAP & Value Area:** Spot ($3656.59) is trading deep below Daily VWAP (**$3706.33**) at a **-1.70σ** Z-score, sitting between VWAP -1σ (**$3677.04**) and VWAP -2σ (**$3647.74**). The Previous Day Value Area (**PD VAH $3821.03 | PD POC $3782.72 | PD VAL $3761.82**) and PDL (**$3713.27**) are broken to the downside, leaving **4H Bearish CRT** intact (Spot < 4H 9-EMA $3738.64 <= 21-EMA $3775.16; Prev 4H EQ at **$3703.18**).\n* **15m Chart Structure & Unmitigated 1H FVGs:** The 15m chart shows a steady stair-step selloff directly onto **Asian Low ($3655.69)** and **Day Low ($3654.57)**, with three stacked unmitigated 1H bearish FVG zones overhead: **$3662–$3681** (encompassing Asian High **$3671.07** and VWAP -1σ **$3677.04**), **$3686–$3695** (Macro 50% Daily EQ **$3689.68**), and **$3700–$3716** (4H EQ **$3703.18** & Daily VWAP **$3706.33**).\n* **Liquidity & Inducement Map:** Equal Lows (SSL) are clustered at **$3642.42** (3 taps), while the Major **$3650.00** round magnet and Asian Fib 1.414 (**$3649.32**) sit just below Asian Low ($3655.69). On rebounds, shallow retail IDM sits at **$3681.39–$3689.68**, while Deep Premium OTE sits at **$3704.08–$3709.76**.\n\n## 3. Live Chop Zone / No-Trade Zone:\n* **No-Trade Chop Corridor ($3654.81 – $3661.45):** Do NOT initiate mid-range entries between the 1H Consolidation 50% Micro-EQ (**$3654.81**) and the Parabolic Ignition Bearish Supply Base (**$3661.45**).\n* **Execution Filter:** With 15m TickVol at **0.22x avg** and ADR at **118.5%**, avoid blind limit orders or chasing breakdowns without a completed sweep wick and 5M/15M reclaim close.\n\n## 4. High Momentum / Explosive Zones:\n* **Downside Judas Sweep Zone ($3647.74 – $3654.57):** A break of Day Low ($3654.57) / Asian Low ($3655.69) targets the **$3650.00** Major $50 Magnet, Asian Fib 1.414 (**$3649.32**), and VWAP -2σ (**$3647.74**). Failure to hold triggers rapid expansion toward Equal Lows SSL (**$3642.42**); a sharp snapback above **$3655.69** triggers an exhaustion short-squeeze.\n* **Upside Mean-Reversion Squeeze ($3671.07 – $3677.04):** Reclaiming Asian High (**$3671.07**) inside the lower 1H FVG opens a fast vacuum fill toward VWAP -1σ (**$3677.04**) and Macro 50% Daily EQ (**$3689.68**).\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| `[G_B1]` | `★ PRIMARY` Long (Asian Low / VWAP -2σ Reclaim) | `$3655.70` (Asian Low Reclaim) | Wait for sweep below Day Low ($3654.57) into $3647.74–$3650.00, then 5M/15M bullish close back above $3655.69 | `$3669.00 / $3677.00` | `$3646.50` ($9.20) | 1:1.45 / 1:2.32 |\n| `[G_B2]` | `BACKUP` Long (Asian High Breakout) | `$3671.10` (Asian High BOS) | Confirmed 15M bullish candle close above Asian High ($3671.07) & 1H High ($3667.20) with expanding tick volume | `$3689.00 / $3702.50` | `$3661.50` ($9.60) | 1:1.86 / 1:3.27 |\n| `[G_S1]` | `★ PRIMARY` Short (Asian High / VWAP -1σ SFP) | `$3671.10` (Asian High / 1H FVG) | Sweep above Asian High ($3671.07) toward VWAP -1σ ($3677.04), followed by 5M/15M bearish rejection close below $3671.07 | `$3656.50 / $3650.00` | `$3680.50` ($9.40) | 1:1.55 / 1:2.24 |\n| `[G_S2]` | `BACKUP` Short (Day Low Breakdown) | `$3654.50` (Day Low Break) | Confirmed 15M bearish close below Day Low ($3654.57) with expanding volume (no wick rejection) | `$3643.00 / $3635.50` | `$3663.50` ($9.00) | 1:1.28 / 1:2.11 |"
-  },
-  {
-    "id": "GOLD_20261210_214704",
-    "timestamp": "2026-12-10T21:47:04+05:30",
-    "timeDisplay": "09:47 PM, Dec 10",
-    "spot": "3750.64",
-    "trigger": "Extreme Price Shift ($15.96 >= $15.00",
-    "source": "AI-Gold",
-    "text": "# 🪙 Gold (XAU/USD) Tactical Update (09:45 PM IST - Dec 10, 2026 | Spot: $3750.64 | Trigger: Extreme Price Shift ($15.96 >= $15.00))\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- **Regime & ADR Budget:** 14-Day ADR is `$127.73` and today's range is `$136.27` (`$3717.85–$3854.12`), putting ADR consumed at **106.7% (`EXHAUSTION / MEAN-REVERSION`)**. With >100% ADR already spent, chasing mid-range breakouts carries high snapback risk; favor fading liquidity sweeps at session extremes and Value Area boundaries.\n- **DXY & US10Y Macro Delta:** DXY is firm at `105.450` (`+0.76%` Day / `+0.09%` 1H), trading above its 9/21 EMAs as a clear macro headwind, though the inverted DXY 15m panel shows DXY pausing/flattening near `105.45` after its post-CPI surge. US10Y is slightly softer at `4.93%` (`-0.4 bps` Day / `-1.0 bps` 1H). Gold (`-0.91%`) and Silver (`-1.97%`) are moving in sync (`XAU/XAG` `84.52`), with no SMT divergence.\n- **Volatility & News Clock:** Gold VIX (`^GVZ`) is elevated at `29.54` (`+1.23%`), and 15m ATR(14) is expanding at `$22.74` (`1.47x` avg), requiring a strict **`$15.00–$22.74`** post-sweep stop corridor. All Tier-1 USD events (FOMC at 00:30–01:00 IST and US CPI at 19:00 IST) have already printed (`-166m` to `-1276m`), and no London/COMEX fixings fall within the next 90 minutes.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- **VWAP & Value Area Positioning:** Spot (`$3750.64`) sits at a **`-1.34σ`** VWAP z-score, well below Daily VWAP (`$3782.44`), `PD POC` (`$3777.69`), and `PD VAL` (`$3763.66`), and just below `-1σ` VWAP (`$3758.98`).\n- **Visual Chart Structure (15m):** After sweeping `Asian High` (`$3815.81`), `PDH` (`$3806.20`), and `+2σ` VWAP (`$3829.35`) during the 19:00 IST CPI spike (`$3829.09`), Gold flushed aggressively through `PD VAL` (`$3763.66`) and swept both `London Low` (`$3748.36`) and `Asian Low` (`$3747.31`), tapping `-2σ` VWAP (`$3735.52`) down to `$3727.24–$3730.89`. The latest 15m candles show a sharp bullish reclaim back above `$3747.31–$3748.36` and the `$3750.00` round-number magnet, with an unmitigated 1H FVG supply band overhead between `$3756` and `$3766`.\n- **4H CRT & OTE Alignment:** 4H CRT remains bearish (`Spot < 4H 9-EMA $3769.82 <= 21-EMA $3773.10`), while Spot currently sits inside the Deep Discount OTE pocket (`$3741.16–$3752.80`) after executing a bullish Judas Spring below Asian/London Lows.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **Primary Chop / Indecision Band (`$3752.80 – $3763.00`):** Sits directly between the `$3750.00` round-number magnet / Deep Discount OTE top (`$3752.80`) and the `-1σ` VWAP (`$3758.98`) / `PD VAL` (`$3763.66`) overhead 1H FVG supply zone. Entering mid-zone without a sweep or clean 15m close invites two-way whip.\n- **Secondary Micro-EQ Chop Anchor (`$3728.70`):** 50% midpoint of the immediate 1H consolidation shelf (`$3713.88–$3743.52`); avoid initiating fresh shorts directly into `$3728.70–$3735.52` (`-2σ` VWAP) without a confirmed breakdown close.\n\n## 4. High Momentum / Explosive Zones:\n- **Upside Acceleration (`> $3764.50`):** A 15m candle close above `PD VAL` (`$3763.66`) and the 1H FVG clears nearby short-term supply, opening a fast mean-reversion vacuum toward `PD POC` (`$3777.69`) and Daily VWAP (`$3782.44`) / Daily 50% EQ (`$3782.26`).\n- **Downside Acceleration (`< $3735.00`):** A decisive 5m/15m close below `-2σ` VWAP (`$3735.52`) and the `$3730.89` sweep low invalidates the bullish Judas Spring and triggers rapid continuation into `Asian Fib 1.272/1.414` (`$3728.68 / $3718.95`) and the `1H Consolidation Low` (`$3713.88`).\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[G_B1]** | **★ PRIMARY** Bullish Judas Spring Reclaim | **$3748.00** (London/Asian Low & Deep OTE) | Hold/retest of reclaimed `London Low` (`$3748.36`) / `Asian Low` (`$3747.31`) with a bullish 5m/15m engulfing or pin-bar close above `$3750.00` and DXY stalling near `105.45`. | **$3777.00 / $3793.00** | **$3729.00** (`$19.00` risk) | **1.53R / 2.37R** |\n| **[G_B2]** | **BACKUP** Bullish PD VAL & 1H FVG Breakout | **$3764.50** (PD VAL & -1σ VWAP) | Clean 5m/15m candle close above `PD VAL` (`$3763.66`) and `-1σ` VWAP (`$3758.98`), clearing the 1H FVG supply zone with expanding green volume. | **$3793.00 / $3805.50** | **$3746.50** (`$18.00` risk) | **1.58R / 2.28R** |\n| **[G_S1]** | **★ PRIMARY** Bearish PD VAL / 1H FVG Rejection | **$3763.50** (PD VAL & London 50% EQ) | Sweep into `PD VAL` (`$3763.66`) / `London 50% EQ` (`$3765.01`) & 1H FVG followed by a 5m/15m bearish rejection wick/engulfing close back below `-1σ` VWAP (`$3758.98`). | **$3736.50 / $3719.50** | **$3783.50** (`$20.00` risk) | **1.35R / 2.20R** |\n| **[G_S2]** | **BACKUP** Bearish -2σ VWAP Breakdown | **$3735.00** (-2σ VWAP & Sweep Low) | Decisive 5m/15m close below `-2σ` VWAP (`$3735.52`) and failure to hold `$3735.00` on retest, confirming DXY-driven continuation toward macro demand. | **$3714.50 / $3700.50** | **$3751.00** (`$16.00` risk) | **1.28R / 2.16R** |"
-  },
-  {
-    "id": "GOLD_20261210_213120",
-    "timestamp": "2026-12-10T21:31:20+05:30",
-    "timeDisplay": "09:31 PM, Dec 10",
-    "spot": "3734.68",
-    "trigger": "Level Exhaustion Breakdown (GOLD Spot $3734.68 < Min Plan Target $3739.10 - Buffer $3.00",
-    "source": "AI-Gold",
-    "text": "# 🪙 Gold (XAU/USD) Tactical Update (09:30 PM IST - Dec 10, 2026 | Spot: $3734.68 | Trigger: Level Exhaustion Breakdown (GOLD Spot $3734.68 < Min Plan Target $3739.10 - Buffer $3.00))\n\n### 1. Global Macro, DXY/US10Y Delta & News Risk:\n* **DXY & US10Y Headwind:** DXY is trading at **105.472** (Day **+0.79%** | 1H **+0.11%**) above its 9/21 EMAs, with the 15m inverted DXY panel showing sustained dollar strength following the 19:00 IST CPI release. US10Y sits at **4.95%** (Day **+1.8 bps** | 1H **-0.2 bps**), reinforcing macro pressure on non-yielding metals.\n* **Silver SMT & Volatility:** XAU/XAG ratio is **84.52** (+0.90; Gold -0.90% vs. Silver -1.95%) with both metals moving in sync (no SMT divergence). Gold VIX (`^GVZ`) is elevated at **29.36 (+0.62%)**, and 15m ATR(14) has expanded to **$24.89 (1.60x avg — EXPANDING)**.\n* **News & Fixing Clock:** Both FOMC (00:30–01:00 IST) and US CPI (19:00 IST, -151m ago) have already printed, and there are **no London/COMEX fixings within the next 90 minutes**. However, late NY / London Close transition liquidity unwinds keep 5m/15m wicks wide.\n\n### 2. SMC, VWAP & Previous Day Value Area Confluence:\n* **Regime & ADR Budget:** 14-Day ADR is **$127.73**, and today's range has reached **$136.27 ($3717.85–$3854.12)**, consuming **106.7% ADR** (`EXHAUSTION / MEAN-REVERSION`). Both sides are eligible for `★ PRIMARY` setups at session extremes and ±2σ VWAP boundaries.\n* **VWAP & PD Value Area Breakdown:** After sweeping `PDH ($3808.59)`, `Asian High ($3818.20)`, and `London High ($3784.05)` up to **$3831.48** on the CPI spike, Gold flushed aggressively below `PD POC ($3777.69)`, `PD VAL ($3763.66)`, `-1σ VWAP ($3759.72)`, `London Low ($3750.75)`, and `Asian Low ($3749.70)`.\n* **Current Spot Position:** Live Spot (**$3734.68**) is sitting right on the **`-2σ Daily VWAP ($3736.48)`**, just above the **`Asian Fib 1.272 ($3731.07)`**, **`1H Micro-EQ ($3730.13)`**, and the **`$3730.00`** round-number magnet, while **4H CRT remains Bearish** (`Spot < 4H 9-EMA $3768.90 <= 21-EMA $3773.99`).\n\n### 3. Live Chop Zone / No-Trade Zone:\n* **No-Trade / Chop Corridor (`$3730.13 – $3746.38`):** Immediate 1H consolidation shelf spans `$3713.88` to `$3746.38` with **`50% Micro-EQ at $3730.13`** acting as a strict chop anchor.\n* **Execution Discipline:** Avoid entering mid-range between `$3733.00` and `$3746.00` where `0.00x` latest 15m tick volume and `$0.22` MT5 spread during the NY/London Close transition can chop both sides. Wait for a completed sweep wick + 5M/15M reclaim or breakdown close at the edges.\n\n### 4. High Momentum / Explosive Zones:\n* **Downside Flush Trigger (`< $3729.63`):** Acceptance below the NY low (`$3729.63`) and `$3730.00` round magnet opens an air pocket toward **`Asian Fib 1.414 ($3721.34)`**, **`Today Range Low ($3717.85)`**, and the **`1H Consolidation Low / Macro Day Low ($3713.88–$3712.80)`**.\n* **Upside Snapback Trigger (`> $3750.75`):** A 15M reclaim above the **`Parabolic Ignition OB ($3746.87–$3747.01)`**, **`Asian Low ($3749.70)`**, and **`London Low ($3750.75)`** traps late breakdown shorts and triggers a fast mean-reversion squeeze into **`-1σ VWAP ($3759.72)`**, **`PD VAL ($3763.66)`**, and **`PD POC ($3777.69)`**.\n\n### 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **`[G_B1]`** | **★ PRIMARY** Long (Sweep Reversal) | **$3729.50** (Asian Fib 1.272 / $3730 Magnet) | Sweep below `$3729.63` into `$3721.34–$3725.00` followed by 5M/15M bullish reclaim close above `$3729.50`. | **$3749.00 / $3762.50** | **$3713.50** ($16.00 risk) | **1.22R / 2.06R** |\n| **`[G_B2]`** | **BACKUP** Long (Breakout Reclaim) | **$3751.00** (London Low / $3750 Magnet) | 15M bullish close firmly above `Parabolic OB ($3747.01)` and `London Low ($3750.75)` with rising volume. | **$3777.00 / $3793.00** | **$3735.00** ($16.00 risk) | **1.63R / 2.63R** |\n| **`[G_S1]`** | **★ PRIMARY** Short (Supply Fade) | **$3750.00** (Parabolic OB / Asian-London Low) | Rally into `$3746.87–$3750.75` that sweeps `$3750.00` and prints a 5M/15M bearish rejection close below `$3747.00`. | **$3730.50 / $3718.00** | **$3765.50** ($15.50 risk) | **1.26R / 2.06R** |\n| **`[G_S2]`** | **BACKUP** Short (Breakdown) | **$3729.50** (NY Low / $3730 Magnet) | 5M/15M bearish candle close below `$3729.63` and `1H Micro-EQ ($3730.13)` without immediate wick-back. | **$3710.50 / $3698.00** | **$3745.00** ($15.50 risk) | **1.23R / 2.03R** |\n\n`"
-  },
-  {
-    "id": "GOLD_20261210_210114",
-    "timestamp": "2026-12-10T21:01:14+05:30",
-    "timeDisplay": "09:01 PM, Dec 10",
-    "spot": "3748.15",
-    "trigger": "Structural Invalidation (-15.9 pts incremental shift from previous trigger 3764.03",
-    "source": "AI-Gold",
-    "text": "# 🪙 Gold (XAU/USD) Tactical Update (09:00 PM IST - Dec 10, 2026 | Spot: $3748.15 | Trigger: Structural Invalidation (-15.9 pts incremental shift from previous trigger 3764.03))\n\n### 1. Global Macro, DXY/US10Y Delta & News Risk:\n- **DXY & US10Y Macro Delta:** DXY is trading strongly higher at **105.358** (**+0.68% Day** / +0.05% 1H), confirmed on the 15m Inverted DXY panel by a sharp post-CPI surge that continues to act as a heavy macro headwind for XAU/USD. US10Y sits at **4.95%** (+1.4 bps Day / -2.2 bps 1H), offering only minor intraday yield relief.\n- **Intermarket & Volatility:** The **XAU/XAG Ratio** is elevated at **84.27** (+0.65; Gold -0.72% vs. Silver -1.49%), with no SMT divergence detected as both metals sell off in sync. **^GVZ** stands at **29.13** (-0.17%), while **15m ATR(14)** has expanded to **$22.53** (**1.60x avg — EXPANDING**). No MT5 tick-volume climax/absorption bars have printed in the last 90 minutes (latest 15m TickVol 0.00x avg, MT5 Spread $0.22).\n- **News & Fixing Clock:** The 19:00 IST US CPI print (-121m) triggered the violent stop-run to **$3832.49** and subsequent liquidation below Asian/London lows. No Tier-1 USD news or London/COMEX fixings fall within the next 90 minutes, though post-CPI NY Killzone (17:30–21:30 IST) liquidity remains thin and volatile.\n\n### 2. SMC, VWAP & Previous Day Value Area Confluence:\n- **Regime & ADR Budget:** Today's range (**$136.27**, `$3717.85–$3854.12`) has consumed **106.7%** of the 14-Day ADR (**$127.73**), placing Gold in **EXHAUSTION / MEAN-REVERSION** regime. Both sides are eligible for one `★ PRIMARY` setup at session extremes, Value Area edges, and ±1.5σ–2σ VWAP bands.\n- **VWAP & Previous Day Value Area:** Spot (**$3748.15**) is trading well below Daily VWAP (**$3784.16**), PD POC (**$3777.69**), PD VAL (**$3763.66**), and VWAP `-1σ` (**$3761.67**), approaching VWAP `-2σ` (**$3739.18**). The 15m chart confirms a classic post-CPI Turtle Soup / SFP reversal: price swept Asian High (**$3819.21**), PDH (**$3809.60**), and VWAP `+2σ` (**$3829.15**) at **$3832.49** before flushing through London Low (**$3751.76**) and Asian Low (**$3750.71**) to **$3743.23**.\n- **HTF & Session Structure:** 4H CRT bias is **BEARISH** (Spot < 4H 9-EMA **$3771.66** ≤ 21-EMA **$3773.74**; Prev 4H EQ **$3798.77**). Immediate Bearish Supply Base (Parabolic Ignition OB) sits at **$3746.87–$3747.01**, while Deep Discount OTE sits at **$3743.84–$3755.20**.\n\n### 3. Live Chop Zone / No-Trade Zone:\n- **Strict Chop / No-Trade Band:** **$3745.10 – $3751.00** (spanning the 1H Consolidation Shelf 50% Micro-EQ at **$3745.10**, the **$3750.00** major round magnet, Asian Low **$3750.71**, and 2H Swing-EQ **$3751.00**).\n- Avoid market orders inside this compressed shelf right after a >100% ADR flush; wait for either a deep sweep into VWAP `-2σ` (**$3739.18**) for mean-reversion or a pullback into PD VAL (**$3763.66**) / VWAP `-1σ` (**$3761.67**) for trend continuation.\n\n### 4. High Momentum / Explosive Zones:\n- **Bearish Breakdown Trigger (`< $3739.18`):** A 5m/15m close below VWAP `-2σ` (**$3739.18**) and the **$3740.00** round magnet opens rapid liquidation toward Asian Downside Fib 1.272 (**$3732.08**), 1H Shelf Low (**$3727.00**), Fib 1.414 (**$3722.35**), and Macro Day Low (**$3713.81**).\n- **Bullish Snapback Squeeze (`> $3763.66`):** A 5m/15m reclaim above PD VAL (**$3763.66**) and 1H Shelf High (**$3763.20**) triggers short-covering toward PD POC (**$3777.69**), Daily VWAP (**$3784.16**), and 4H EQ (**$3798.77**).\n\n### 5. 5-Min / 15-Min Action Plan & Triggers:\n*Dynamic 15m ATR Stop-Loss Corridor: **$15.00 – $22.53** (1.0x–1.35x ATR). Wait for Sweep Wick + 5M/15M Reclaim/Rejection Close before entry.*\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| `[G_B1]` | **★ PRIMARY** Mean-Reversion Long (VWAP -2σ / $3740 Magnet) | **$3740.00** (Support) | Sweep of Day Low ($3743.23) & VWAP -2σ ($3739.18) followed by a 5M/15M bullish reclaim close above $3740.00 | **$3762.80 / $3777.00** | **$3722.00** ($18.00 risk) | 1:1.27 / 1:2.06 |\n| `[G_B2]` | **BACKUP** Reclaim Long (PD VAL / 1H Shelf High) | **$3763.70** (Resistance) | 5M/15M bullish close firmly above PD VAL ($3763.66) & 1H Shelf High ($3763.20) with expanding volume | **$3783.50 / $3798.00** | **$3747.70** ($16.00 risk) | 1:1.24 / 1:2.14 |\n| `[G_S1]` | **★ PRIMARY** Pullback Short (PD VAL / VWAP -1σ Rejection) | **$3763.20** (Resistance) | Retest/sweep of VWAP -1σ ($3761.67), 1H Shelf High ($3763.20), & PD VAL ($3763.66) followed by 5M/15M bearish rejection close | **$3743.50 / $3727.50** | **$3779.20** ($16.00 risk) | 1:1.23 / 1:2.23 |\n| `[G_S2]` | **BACKUP** Breakdown Short (VWAP -2σ / $3740 Flush) | **$3739.10** (Support) | 5M/15M bearish close firmly below VWAP -2σ ($3739.18) & $3740.00 magnet while DXY holds > 105.35 | **$3714.50 / $3701.00** | **$3755.10** ($16.00 risk) | 1:1.54 / 1:2.38 |"
   }
 ];
