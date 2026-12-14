@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261214_221623",
+    "timestamp": "2026-12-14T22:16:23+05:30",
+    "timeDisplay": "10:16 PM, Dec 14",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "Unable to generate the **S&P 500 (`^GSPC`) Intraday Tactical Update** because the required live spot market data is missing (`0` / `N/A`) in the provided context:\n\n- **Current Spot Price:** `0`\n- **Day High / Day Low:** `0` / `0`\n- **Previous Day High (PDH) / Previous Day Low (PDL):** `0` / `0`\n- **48H Equilibrium / Swing Range:** `0` / `0 – 0`\n- **ES Futures / NQ Futures:** `N/A` / `N/A`\n\nPer the **Strict Data Integrity** and **Constraint & Skipping Transparency** rules, I cannot fabricate or estimate price levels, liquidity zones, trade setups (`[SP_B1]`, `[SP_B2]`, `[SP_S1]`, `[SP_S2]`), key levels (`[SP_KB1]`–`[SP_KB4]`, `[SP_KS1]`–`[SP_KS2]`), or a `json:app-data` payload when upstream market data is unavailable.\n\n### Next Steps\n1. Verify the upstream `^GSPC` feed (TradingView webhook `/api/sp500Ohlc`, backend `/api/marketCandles?symbol=SP500`, or Yahoo Finance `^GSPC` mirror) and re-run the briefing script.\n2. Alternatively, share the live `^GSPC` **Spot Price**, **Day High/Low**, and **PDH/PDL** values here, and I will generate the full tactical update and `json:app-data` block."
+  },
+  {
     "id": "SP500_20261214_210106",
     "timestamp": "2026-12-14T21:01:06+05:30",
     "timeDisplay": "09:01 PM, Dec 14",
