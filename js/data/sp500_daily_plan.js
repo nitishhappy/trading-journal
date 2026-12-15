@@ -102,6 +102,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261215_203145",
+    "timestamp": "2026-12-15T20:31:45+05:30",
+    "timeDisplay": "08:31 PM, Dec 15",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**I haven't generated the S&P 500 tactical update, because the live market context you sent is empty.**\n\nSpot, Day High/Low, PDH/PDL, 48H Equilibrium and the Swing Range are all `0`. ES and NQ futures are `N/A`. Only VIX 15, DXY 104 and the 10Y yield of 4.3% have values. Every Section 5 trigger, TP and SL, every Key Trading Level and every `json:app-data` level would have to be built from price levels. With no real prices, I would be inventing them. Your data-integrity rules forbid fabricated or placeholder levels, and a wrong level synced into the Trading Journal PWA could drive a real trade.\n\nThe heading's \"previous trigger 7027.43\" and \"-32.7 pts shift\" don't give me a usable price. They are probably stale or templated values. I can't derive PDH, PDL or the equilibrium from them.\n\n**Likely cause (not confirmed):** the S&P feed injection failed upstream. That would be `/api/sp500Ohlc` (the TradingView webhook/Firestore feed), then `/api/marketCandles?symbol=SP500`, then the Yahoo `^GSPC` mirror. The `â€“` and `ðŸ‡ºðŸ‡¸` characters in your prompt also point to an encoding problem in the runner.\n\n**Options:**\n1. **Fetch the data myself.** I can try the three feeds in your fallback order, rebuild spot, day range, PDH/PDL and the equilibrium, then write the full update. Say \"Proceed\" and I'll do it.\n2. **You send real values.** Paste actual spot, day high/low, PDH/PDL and the swing range, and I'll generate the update right away.\n3. **Fix the injector first.** I can investigate why the runner sent zeros. That would be a code change, so I'd propose it before touching anything.\n\nNote that the US cash session is closed at 08:30 PM IST on Dec 15, 2026, because the 9:30 AM ET open is 8:00 PM IST. I'd expect it to be open, so check the clock and timezone in the runner as well."
+  },
+  {
     "id": "SP500_20261215_200045",
     "timestamp": "2026-12-15T20:00:45+05:30",
     "timeDisplay": "08:00 PM, Dec 15",
