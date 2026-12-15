@@ -1,6 +1,90 @@
 // Auto-generated Real-time Prediction Accuracy Data
 window.predictionAccuracyLevels = [
   {
+    "id": 7365,
+    "asset": "gold",
+    "timestamp": "2026-12-15T22:01:14+05:30",
+    "time_display": "10:01 PM, Dec 15",
+    "price": 3673.0,
+    "price_raw": "3673.0",
+    "bias": "bearish",
+    "setup_tag": "G_S2",
+    "behavior": "[TUE 22:01] [G_S2]: BACKUP (PD VAL $3674.63 / NY Low $3673.92): 15M close below $3673.92 and a failed 5M retest of $3674.63 (counter-trend)",
+    "tp": "$3657.50 / $3646.00",
+    "sl": "$3685.50",
+    "tp_val": 3657.5,
+    "sl_val": 3685.5,
+    "status": "waiting",
+    "entry_triggered_at": null,
+    "outcome_time": null,
+    "max_favorable_excursion": 0.0,
+    "max_adverse_excursion": 0.0,
+    "created_at": "2026-12-15 16:31:16"
+  },
+  {
+    "id": 7364,
+    "asset": "gold",
+    "timestamp": "2026-12-15T22:01:14+05:30",
+    "time_display": "10:01 PM, Dec 15",
+    "price": 3710.0,
+    "price_raw": "3710.0",
+    "bias": "bearish",
+    "setup_tag": "G_S1",
+    "behavior": "[TUE 22:01] [G_S1]: BACKUP (London High $3710.74 / PD POC $3709.12): Wick into the zone, then a 5M/15M bearish close back below $3707.02 (counter-trend SFP)",
+    "tp": "$3694.50 / $3683.50",
+    "sl": "$3722.50",
+    "tp_val": 3694.5,
+    "sl_val": 3722.5,
+    "status": "waiting",
+    "entry_triggered_at": null,
+    "outcome_time": null,
+    "max_favorable_excursion": 0.0,
+    "max_adverse_excursion": 0.0,
+    "created_at": "2026-12-15 16:31:16"
+  },
+  {
+    "id": 7363,
+    "asset": "gold",
+    "timestamp": "2026-12-15T22:01:14+05:30",
+    "time_display": "10:01 PM, Dec 15",
+    "price": 3715.0,
+    "price_raw": "3715.0",
+    "bias": "bullish",
+    "setup_tag": "G_B2",
+    "behavior": "[TUE 22:01] [G_B2]: ★ PRIMARY (NY High / PDH $3714.11): 15M close above $3714.11 on expanding volume and a 5M retest hold at $3714-$3715",
+    "tp": "$3729.50 / $3745.50",
+    "sl": "$3703.00",
+    "tp_val": 3729.5,
+    "sl_val": 3703.0,
+    "status": "waiting",
+    "entry_triggered_at": null,
+    "outcome_time": null,
+    "max_favorable_excursion": 0.0,
+    "max_adverse_excursion": 0.0,
+    "created_at": "2026-12-15 16:31:16"
+  },
+  {
+    "id": 7362,
+    "asset": "gold",
+    "timestamp": "2026-12-15T22:01:14+05:30",
+    "time_display": "10:01 PM, Dec 15",
+    "price": 3694.0,
+    "price_raw": "3694.0",
+    "bias": "bullish",
+    "setup_tag": "G_B1",
+    "behavior": "[TUE 22:01] [G_B1]: BACKUP (London Low / 4H EQ $3693.48-$3694.02): Sweep wick below the zone, then a 5M/15M close back above $3694.00",
+    "tp": "$3709.50 / $3721.00",
+    "sl": "$3681.50",
+    "tp_val": 3709.5,
+    "sl_val": 3681.5,
+    "status": "waiting",
+    "entry_triggered_at": null,
+    "outcome_time": null,
+    "max_favorable_excursion": 0.0,
+    "max_adverse_excursion": 0.0,
+    "created_at": "2026-12-15 16:31:16"
+  },
+  {
     "id": 7361,
     "asset": "btc",
     "timestamp": "2026-12-15T20:32:45+05:30",
@@ -98,7 +182,7 @@ window.predictionAccuracyLevels = [
     "sl": "$3719.00",
     "tp_val": 3695.8,
     "sl_val": 3719.0,
-    "status": "waiting",
+    "status": "inactive",
     "entry_triggered_at": null,
     "outcome_time": null,
     "max_favorable_excursion": 0.0,
@@ -119,7 +203,7 @@ window.predictionAccuracyLevels = [
     "sl": "$3705.50",
     "tp_val": 3683.3,
     "sl_val": 3705.5,
-    "status": "waiting",
+    "status": "inactive",
     "entry_triggered_at": null,
     "outcome_time": null,
     "max_favorable_excursion": 0.0,
@@ -140,7 +224,7 @@ window.predictionAccuracyLevels = [
     "sl": "$3682.00",
     "tp_val": 3704.0,
     "sl_val": 3682.0,
-    "status": "waiting",
+    "status": "inactive",
     "entry_triggered_at": null,
     "outcome_time": null,
     "max_favorable_excursion": 0.0,
@@ -10415,90 +10499,6 @@ window.predictionAccuracyLevels = [
     "max_favorable_excursion": 0.0,
     "max_adverse_excursion": 0.0,
     "created_at": "2026-12-09 13:16:28"
-  },
-  {
-    "id": 6801,
-    "asset": "btc",
-    "timestamp": "2026-12-09T18:31:34+05:30",
-    "time_display": "06:31 PM, Dec 09",
-    "price": 49342.55,
-    "price_raw": "49342.55",
-    "bias": "bearish",
-    "setup_tag": "S2",
-    "behavior": "[WED 18:31] [S2]: ⚠️ BACKUP — 15M full-body candle close decisively BELOW $49,342.55 (SSL Structural Floor) backed by expanding volume and Open Interest confirming a long-liquidation cascade.",
-    "tp": "48,742.55 / 48,382.55",
-    "sl": "49,642.55",
-    "tp_val": 48742.55,
-    "sl_val": 49642.55,
-    "status": "inactive",
-    "entry_triggered_at": null,
-    "outcome_time": null,
-    "max_favorable_excursion": 0.0,
-    "max_adverse_excursion": 0.0,
-    "created_at": "2026-12-09 13:01:35"
-  },
-  {
-    "id": 6800,
-    "asset": "btc",
-    "timestamp": "2026-12-09T18:31:34+05:30",
-    "time_display": "06:31 PM, Dec 09",
-    "price": 49888.04,
-    "price_raw": "49888.04",
-    "bias": "bearish",
-    "setup_tag": "S1",
-    "behavior": "[WED 18:31] [S1]: ⚠️ BACKUP — 5M Liquidity Sweep above $49,888.04 (BSL/Supply Zone) followed by an immediate 5M shooting-star/rejection close back BELOW $49,888.04 with negative Spot/Perp Taker CVD absorption.",
-    "tp": "49,328.04 / 48,992.04",
-    "sl": "50,168.04",
-    "tp_val": 49328.04,
-    "sl_val": 50168.04,
-    "status": "inactive",
-    "entry_triggered_at": null,
-    "outcome_time": null,
-    "max_favorable_excursion": 0.0,
-    "max_adverse_excursion": 0.0,
-    "created_at": "2026-12-09 13:01:35"
-  },
-  {
-    "id": 6799,
-    "asset": "btc",
-    "timestamp": "2026-12-09T18:31:34+05:30",
-    "time_display": "06:31 PM, Dec 09",
-    "price": 49739.0,
-    "price_raw": "49739.0",
-    "bias": "bullish",
-    "setup_tag": "B2",
-    "behavior": "[WED 18:31] [B2]: ★ A+ PRIMARY — 15M full-body candle close decisively ABOVE $49,739.00 (24H High/BSL) backed by >1.2x volume and expanding Open Interest (Short-Covering Squeeze toward 50x Short Liq Pool $50,634.30).",
-    "tp": "50,339.00 / 50,699.00",
-    "sl": "49,439.00",
-    "tp_val": 50339.0,
-    "sl_val": 49439.0,
-    "status": "failed",
-    "entry_triggered_at": "2026-12-09T13:00:00+00:00",
-    "outcome_time": "2026-12-09T14:15:00+00:00",
-    "max_favorable_excursion": 0.0,
-    "max_adverse_excursion": 0.0,
-    "created_at": "2026-12-09 13:01:35"
-  },
-  {
-    "id": 6798,
-    "asset": "btc",
-    "timestamp": "2026-12-09T18:31:34+05:30",
-    "time_display": "06:31 PM, Dec 09",
-    "price": 49610.82,
-    "price_raw": "49610.82",
-    "bias": "bullish",
-    "setup_tag": "B1",
-    "behavior": "[WED 18:31] [B1]: ★ A+ PRIMARY — 5M Liquidity Sweep below $49,610.82 (SSL/Demand Shelf & top of 15M Bullish FVG $49,550.00-$49,610.82) followed by an immediate 5M candle body close back ABOVE $49,610.82 with positive Spot CVD absorption.",
-    "tp": "50,170.82 / 50,506.82",
-    "sl": "49,330.82",
-    "tp_val": 50170.82,
-    "sl_val": 49330.82,
-    "status": "success",
-    "entry_triggered_at": "2026-12-09T13:00:00+00:00",
-    "outcome_time": "2026-12-09T14:40:00+00:00",
-    "max_favorable_excursion": 0.0,
-    "max_adverse_excursion": 0.0,
-    "created_at": "2026-12-09 13:01:35"
   }
 ];
 
@@ -10515,7 +10515,7 @@ window.predictionAccuracySummary = [
     "failed": 39,
     "win_rate": 37.1,
     "triggered_rate": 43.97,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 56,
@@ -10529,7 +10529,7 @@ window.predictionAccuracySummary = [
     "failed": 73,
     "win_rate": 37.07,
     "triggered_rate": 33.33,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 318,
@@ -10543,7 +10543,7 @@ window.predictionAccuracySummary = [
     "failed": 7,
     "win_rate": 36.36,
     "triggered_rate": 16.18,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 119,
@@ -10557,7 +10557,7 @@ window.predictionAccuracySummary = [
     "failed": 60,
     "win_rate": 36.17,
     "triggered_rate": 37.15,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 62,
@@ -10571,7 +10571,7 @@ window.predictionAccuracySummary = [
     "failed": 97,
     "win_rate": 34.01,
     "triggered_rate": 43.11,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 60,
@@ -10585,7 +10585,7 @@ window.predictionAccuracySummary = [
     "failed": 6,
     "win_rate": 33.33,
     "triggered_rate": 6.38,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3,
@@ -10599,7 +10599,7 @@ window.predictionAccuracySummary = [
     "failed": 24,
     "win_rate": 31.43,
     "triggered_rate": 39.33,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 2,
@@ -10613,7 +10613,7 @@ window.predictionAccuracySummary = [
     "failed": 65,
     "win_rate": 26.97,
     "triggered_rate": 80.91,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 1,
@@ -10627,7 +10627,7 @@ window.predictionAccuracySummary = [
     "failed": 150,
     "win_rate": 26.47,
     "triggered_rate": 58.74,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 59,
@@ -10641,7 +10641,7 @@ window.predictionAccuracySummary = [
     "failed": 19,
     "win_rate": 24.0,
     "triggered_rate": 17.61,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 7461,
@@ -10655,7 +10655,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 512,
@@ -10669,7 +10669,7 @@ window.predictionAccuracySummary = [
     "failed": 2,
     "win_rate": 75.0,
     "triggered_rate": 72.73,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 509,
@@ -10683,7 +10683,7 @@ window.predictionAccuracySummary = [
     "failed": 6,
     "win_rate": 33.33,
     "triggered_rate": 81.82,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 510,
@@ -10697,7 +10697,7 @@ window.predictionAccuracySummary = [
     "failed": 6,
     "win_rate": 33.33,
     "triggered_rate": 81.82,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 511,
@@ -10711,7 +10711,7 @@ window.predictionAccuracySummary = [
     "failed": 8,
     "win_rate": 20.0,
     "triggered_rate": 90.91,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 8904,
@@ -10725,63 +10725,63 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 100.0,
     "triggered_rate": 4.55,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 338,
     "asset": "gold",
     "setup_tag": "G_S2",
-    "total_predictions": 406,
+    "total_predictions": 407,
     "waiting": 1,
     "active": 2,
-    "inactive": 256,
+    "inactive": 257,
     "success": 66,
     "failed": 81,
     "win_rate": 44.9,
-    "triggered_rate": 36.7,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "triggered_rate": 36.61,
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 336,
     "asset": "gold",
     "setup_tag": "G_B2",
-    "total_predictions": 424,
+    "total_predictions": 425,
     "waiting": 1,
     "active": 8,
-    "inactive": 298,
+    "inactive": 299,
     "success": 49,
     "failed": 68,
     "win_rate": 41.88,
-    "triggered_rate": 29.48,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "triggered_rate": 29.41,
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 337,
     "asset": "gold",
     "setup_tag": "G_S1",
-    "total_predictions": 381,
+    "total_predictions": 382,
     "waiting": 1,
     "active": 7,
-    "inactive": 237,
+    "inactive": 238,
     "success": 51,
     "failed": 85,
     "win_rate": 37.5,
-    "triggered_rate": 37.53,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "triggered_rate": 37.43,
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 335,
     "asset": "gold",
     "setup_tag": "G_B1",
-    "total_predictions": 384,
-    "waiting": 0,
+    "total_predictions": 385,
+    "waiting": 1,
     "active": 3,
     "inactive": 213,
     "success": 62,
     "failed": 106,
     "win_rate": 36.9,
-    "triggered_rate": 44.53,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "triggered_rate": 44.42,
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 50518,
@@ -10795,7 +10795,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 19,
@@ -10809,7 +10809,7 @@ window.predictionAccuracySummary = [
     "failed": 91,
     "win_rate": 45.51,
     "triggered_rate": 50.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 20,
@@ -10823,7 +10823,7 @@ window.predictionAccuracySummary = [
     "failed": 85,
     "win_rate": 42.95,
     "triggered_rate": 44.61,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 21,
@@ -10837,7 +10837,7 @@ window.predictionAccuracySummary = [
     "failed": 99,
     "win_rate": 38.89,
     "triggered_rate": 54.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 22,
@@ -10851,7 +10851,7 @@ window.predictionAccuracySummary = [
     "failed": 75,
     "win_rate": 31.82,
     "triggered_rate": 36.18,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 107077,
@@ -10865,7 +10865,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 107078,
@@ -10879,7 +10879,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 107079,
@@ -10893,7 +10893,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 107080,
@@ -10907,7 +10907,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3265,
@@ -10921,7 +10921,7 @@ window.predictionAccuracySummary = [
     "failed": 25,
     "win_rate": 56.9,
     "triggered_rate": 50.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3272,
@@ -10935,7 +10935,7 @@ window.predictionAccuracySummary = [
     "failed": 22,
     "win_rate": 51.11,
     "triggered_rate": 42.86,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3267,
@@ -10949,7 +10949,7 @@ window.predictionAccuracySummary = [
     "failed": 27,
     "win_rate": 50.0,
     "triggered_rate": 57.45,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 4169,
@@ -10963,7 +10963,7 @@ window.predictionAccuracySummary = [
     "failed": 14,
     "win_rate": 50.0,
     "triggered_rate": 20.14,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3269,
@@ -10977,7 +10977,7 @@ window.predictionAccuracySummary = [
     "failed": 9,
     "win_rate": 43.75,
     "triggered_rate": 10.39,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3271,
@@ -10991,7 +10991,7 @@ window.predictionAccuracySummary = [
     "failed": 24,
     "win_rate": 41.46,
     "triggered_rate": 54.67,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3268,
@@ -11005,7 +11005,7 @@ window.predictionAccuracySummary = [
     "failed": 32,
     "win_rate": 40.74,
     "triggered_rate": 40.91,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3273,
@@ -11019,7 +11019,7 @@ window.predictionAccuracySummary = [
     "failed": 37,
     "win_rate": 28.85,
     "triggered_rate": 47.75,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3270,
@@ -11033,7 +11033,7 @@ window.predictionAccuracySummary = [
     "failed": 17,
     "win_rate": 26.09,
     "triggered_rate": 24.21,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 3266,
@@ -11047,7 +11047,7 @@ window.predictionAccuracySummary = [
     "failed": 65,
     "win_rate": 25.29,
     "triggered_rate": 56.49,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 210326,
@@ -11061,7 +11061,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 210327,
@@ -11075,7 +11075,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 66306,
@@ -11089,7 +11089,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 226130,
@@ -11103,7 +11103,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 210329,
@@ -11117,7 +11117,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 210330,
@@ -11131,7 +11131,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 210331,
@@ -11145,7 +11145,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 210332,
@@ -11159,7 +11159,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   },
   {
     "id": 210333,
@@ -11173,6 +11173,6 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-15T21:16:18.726438"
+    "updated_at": "2026-12-15T22:01:17.445394"
   }
 ];
