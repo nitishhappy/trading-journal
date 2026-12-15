@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-15T23:46:42+05:30",
+    "timeDisplay": "11:46 PM, Dec 15",
+    "price": "3710.5",
+    "bias": "bullish",
+    "behavior": "[TUE 23:46] [G_B1]: BACKUP (Asian H / PD POC / London H flip shelf): Sweep wick into $3707-$3711, then a 5M/15M candle closes back above $3710.89 with a green body.",
+    "tp": "$3724.00 / $3739.20",
+    "sl": "$3701.00",
+    "status": "na",
+    "spread": "SL $9.50 (1.17x 15m ATR) | R:R 1:1.4 / 1:3.0 | Risk/0.01 lot ~$9.50 | 14D ADR 57% used | VWAP +2.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T23:46:42+05:30",
+    "timeDisplay": "11:46 PM, Dec 15",
+    "price": "3727.5",
+    "bias": "bullish",
+    "behavior": "[TUE 23:46] [G_B2]: \u2605 PRIMARY (Day High / Asian Fib 1.414 breakout): 15m candle closes above $3726.57 and holds, and the 5M retest does not close below $3726.",
+    "tp": "$3739.20 / $3749.00",
+    "sl": "$3718.50",
+    "status": "na",
+    "spread": "SL $9.00 (1.10x 15m ATR) | R:R 1:1.3 / 1:2.4 | Risk/0.01 lot ~$9.00 | 14D ADR 57% used | VWAP +2.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T23:46:42+05:30",
+    "timeDisplay": "11:46 PM, Dec 15",
+    "price": "3728.5",
+    "bias": "bearish",
+    "behavior": "[TUE 23:46] [G_S1]: BACKUP (Asian Fib 1.414 sweep, counter-trend): Wick sweeps $3728.78 or higher, then a 15m candle closes back below $3726.57 with a bearish body.",
+    "tp": "$3716.50 / $3707.70",
+    "sl": "$3737.50",
+    "status": "na",
+    "spread": "SL $9.00 (1.10x 15m ATR) | R:R 1:1.3 / 1:2.3 | Risk/0.01 lot ~$9.00 | 14D ADR 57% used | VWAP +2.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T23:46:42+05:30",
+    "timeDisplay": "11:46 PM, Dec 15",
+    "price": "3706.5",
+    "bias": "bearish",
+    "behavior": "[TUE 23:46] [G_S2]: BACKUP (Asian H / PD POC breakdown, counter-trend): 15m candle closes below $3707.17 with red expansion, and a 5M retest fails at $3707-$3709.",
+    "tp": "$3694.90 / $3683.50",
+    "sl": "$3715.50",
+    "status": "na",
+    "spread": "SL $9.00 (1.10x 15m ATR) | R:R 1:1.3 / 1:2.6 | Risk/0.01 lot ~$9.00 | 14D ADR 57% used | VWAP +2.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-15T23:31:31+05:30",
     "timeDisplay": "11:31 PM, Dec 15",
     "price": "3707.0",
@@ -387,6 +435,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261215_234649",
+    "timestamp": "2026-12-15T23:46:49+05:30",
+    "timeDisplay": "11:46 PM, Dec 15",
+    "spot": "3723.32",
+    "trigger": "Structural Invalidation (+21.9 pts incremental shift from previous trigger 3701.38",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (11:45 PM IST - Dec 15, 2026 | Spot: $3723.32 | Trigger: Structural Invalidation (+21.9 pts incremental shift from previous trigger 3701.38))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is 105.703 (day -0.20%, 1H -0.08%) and US10Y is 4.83% (day -3 bps). Both support gold. The inverted DXY panel on the chart is at its high, so gold and the dollar are in sync.\n- Gold is +1.50% on the day and silver +4.34%. XAU/XAG is 86.01 with no SMT divergence, so the move is confirmed.\n- GVZ is 29.43, which is elevated. Wick overshoots can reach +$6 to +$11 beyond session extremes.\n- The 19:00 IST PPI releases have already printed. No USD Tier-1 event or fixing falls in the next 90 minutes, so there is no pre-news block. The NY-to-London-close liquidity unwind can still cause sharp snapbacks.\n- Regime gate is **TREND UP**. ADR consumed is 57.1% (expansion fuel).\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- Spot ($3723 to $3726) is +2.35σ above Daily VWAP ($3689.08), outside the +2σ band ($3720.46). This is stretched but not yet exhausted.\n- On the 15m chart, the impulse candle closed above the PD POC ($3709.12), London High ($3710.89), Asian High ($3707.17) and PDH ($3707.86) in one bar. The PD VAH at $3746.27 is the next value-area magnet.\n- The latest bars are small-bodied just under the Day High ($3726.57).\n- The 4H bias is bullish (EMA 9 > 21). London Low was swept and reclaimed, and the PDL sweep was a bullish CRT.\n- Asian Fib 1.272 ($3721.37) has been reached. Fib 1.414 ($3728.78) and the $3730 / $3740 / $3750 magnets are the upside targets.\n- The $3707 to $3711 cluster (Asian H, PD POC, London H) is now the flipped demand shelf.\n- The latest tick-volume bar is only 0.04x average, but it is a just-opened candle, so treat it as noise.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- **$3694 to $3711** is the 1H consolidation shelf. Micro-EQ is $3699.61, 4H EQ is $3694.16 and +1σ is $3704.77. Do not enter inside it.\n- **$3720 to $3726.5** is the stretched zone just under the Day High. Do not chase mid-range entries here.\n- Do not place blind limit orders against the marubozu. Wait for a sweep wick plus a 5M/15M reclaim close first.\n\n**4. High Momentum / Explosive Zones:**\n- **Upside:** A 15m close above $3726.57 and the $3728.78 Fib 1.414 is the likeliest continuation. It opens the $3730, $3740 and PD VAH $3746.27 targets, with room up to $3750, since only 57% of ADR is used.\n- **Downside:** A 15m close below $3707 (Asian H / POC) after a rejection at $3728 would start a snapback toward +1σ $3704.77, then $3694 (4H EQ) and $3689.65 (Daily EQ). This is counter-trend and secondary.\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] | BACKUP Long: pullback buy at the flipped $3707-$3711 shelf (Asian H / POC / London H) | $3710.50 | Dip into the shelf, sweep wick, then 5M/15M close back above $3710.89 with a green body | $3724.00 / $3739.20 | $3701.00 (9.5, beneath +1σ and the wick) | 1:1.4 / 1:3.0 |\n| [G_B2] | **★ PRIMARY** Long: breakout continuation above the Day High / Fib 1.414 | $3727.50 | 15m candle closes above $3726.57 and holds, with the retest not closing below $3726 | $3739.20 (front-runs $3740) / $3749.00 (front-runs $3750) | $3718.50 (9.0) | 1:1.3 / 1:2.4 |\n| [G_S1] | BACKUP Short (counter-trend): fade a sweep at Fib 1.414 | $3728.50 | Wick sweeps $3728.78 or higher, then a 15m close back below $3726.57 with a bearish body | $3716.50 / $3707.70 | $3737.50 (9.0) | 1:1.3 / 1:2.3 |\n| [G_S2] | BACKUP Short (counter-trend): breakdown below the flipped shelf | $3706.50 | 15m close below $3707.17 / $3709.12 with red expansion; a retest fails at $3707 | $3694.90 (front-runs 4H EQ) / $3683.50 | $3715.50 (9.0) | 1:1.3 / 1:2.6 |\n\nTake 60% off at TP1 and move the stop to breakeven. Let the remaining 40% run to TP2. All four stops sit inside the $8.15 to $11.01 corridor.\n\n`"
+  },
+  {
     "id": "GOLD_20261215_233143",
     "timestamp": "2026-12-15T23:31:43+05:30",
     "timeDisplay": "11:31 PM, Dec 15",
