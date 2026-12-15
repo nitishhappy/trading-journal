@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-15T20:00:32+05:30",
+    "timeDisplay": "08:00 PM, Dec 15",
+    "price": "3670.5",
+    "bias": "bullish",
+    "behavior": "[TUE 20:00] [G_B1]: \u2605 PRIMARY (Deep OTE / -1\u03c3 VWAP / PD VAL): Sweep wick into $3665.60-$3670.47, then a 5M/15M candle closes back above $3670.50 with a lower wick; no blind limit.",
+    "tp": "$3682.00 / $3689.50",
+    "sl": "$3662.00",
+    "status": "na",
+    "spread": "SL $8.50 (1.02x 15m ATR) | R:R 1:1.4 / 1:2.2 | Risk/0.01 lot ~$8.50 | 14D ADR 46% used | VWAP -0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T20:00:32+05:30",
+    "timeDisplay": "08:00 PM, Dec 15",
+    "price": "3687.0",
+    "bias": "bullish",
+    "behavior": "[TUE 20:00] [G_B2]: BACKUP (Daily VWAP $3686.54 reclaim): A 15m candle closes above $3687.00 and a 5M retest holds VWAP, with expanding green volume.",
+    "tp": "$3699.00 / $3705.00",
+    "sl": "$3678.00",
+    "status": "na",
+    "spread": "SL $9.00 (1.08x 15m ATR) | R:R 1:1.3 / 1:2.0 | Risk/0.01 lot ~$9.00 | 14D ADR 46% used | VWAP -0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T20:00:32+05:30",
+    "timeDisplay": "08:00 PM, Dec 15",
+    "price": "3702.0",
+    "bias": "bearish",
+    "behavior": "[TUE 20:00] [G_S1]: \u2605 PRIMARY (+1\u03c3 VWAP $3702.49 / 4H EQ / Bearish 4H CRT): A push into $3700-$3704 prints an upper wick and a 5M/15M candle closes bearish back below $3700.",
+    "tp": "$3690.50 / $3682.50",
+    "sl": "$3711.50",
+    "status": "na",
+    "spread": "SL $9.50 (1.14x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$9.50 | 14D ADR 46% used | VWAP -0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T20:00:32+05:30",
+    "timeDisplay": "08:00 PM, Dec 15",
+    "price": "3673.0",
+    "bias": "bearish",
+    "behavior": "[TUE 20:00] [G_S2]: BACKUP (PD VAL $3674.63 breakdown): A 15m candle closes below $3672.50, then a 5M retest of $3673-$3675 fails with a bearish close.",
+    "tp": "$3661.00 / $3654.50",
+    "sl": "$3682.00",
+    "status": "na",
+    "spread": "SL $9.00 (1.08x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 46% used | VWAP -0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-15T12:46:19+05:30",
     "timeDisplay": "12:46 PM, Dec 15",
     "price": "3695.5",
@@ -243,6 +291,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261215_200037",
+    "timestamp": "2026-12-15T20:00:37+05:30",
+    "timeDisplay": "08:00 PM, Dec 15",
+    "spot": "3681.95",
+    "trigger": "Level Exhaustion Breakdown (GOLD Spot $3681.95 < Min Plan Target $3693.50 - Buffer $3.00",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (07:59 PM IST - Dec 15, 2026 | Spot: $3681.95 | Trigger: Level Exhaustion Breakdown (GOLD Spot $3681.95 < Min Plan Target $3693.50 - Buffer $3.00))\n\n> ⚠️ ASSUMPTIONS: The regime gate is taken as given (EXHAUSTION / MEAN-REVERSION). Entries, SLs and TPs are derived only from the telemetry and the chart. The Core PPI / PPI prints at 19:00 IST were 60 minutes ago, so they are treated as already out. I did not see the print values and did not assume them.\n\n**Chart read (15m):** A large bearish marubozu dropped from the $3709 POC / Asian-High rejection through London Low $3692 and the 4H EQ. It stopped at PD VAL $3674.6, with a wick to about $3672.5. Price is now bouncing under Daily VWAP $3686.5. Tick volume is elevated but there is no amber climax bar. DXY (inverted) is flat, so there is no macro divergence.\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- DXY 106.01 (+0.08% day) and US10Y 4.87% (+0.8 bps) are neutral. There is no XAU/XAG SMT divergence.\n- The 19:00 IST PPI prints are about 60 minutes old, so there is no pre-news block. The remaining event is the **London Close fix (16:00 LDN), about 30 minutes away**. Expect a flush or snapback around it. Do not take limit entries into the fix; wait for the sweep wick and a 5M/15M reclaim close.\n- GVZ is 30.58 and 15m ATR is $8.31 (1.35x, expanding). Size down accordingly.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- ADR is 46.5% consumed, so there is room to run. Z = -0.31σ, so price sits near VWAP: a mean-reversion regime where both sides are eligible.\n- Bearish structure: Asian High was swept and rejected (Turtle Soup). PDH was swept and rejected (CRT). The 4H CRT sweep of $3709.35 is active, with targets at 4H EQ $3699.93 and 4H Low $3690.52. London High was rejected in NY, and London Low is broken.\n- Bullish structure: PDL was swept and reclaimed. PD VAL $3674.63 is holding as support. The Asian Low $3653.43 is an untouched magnet below.\n- Deep OTE zones: long $3665.60–$3670.47 (–1σ $3670.58 and the Ignition OB $3660.7 are just below it). Short $3695.13–$3700.00 (+1σ $3702.49 and 4H EQ above).\n- ★ PRIMARY Long: the $3670.50 deep-discount OTE after a sweep. ★ PRIMARY Short: the $3702.00 +1σ / premium rejection. The short is aligned with the Bearish 4H CRT.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **$3676.50 – $3686.50** (Micro-EQ $3676.50, Daily EQ $3682.80, VWAP $3686.54). Spot $3681.95 is in the middle of it. This zone holds the retail IDM traps ($3675.70–$3689.90).\n- Do not trade the London-close fix spike. Do not open a position without a completed sweep wick and a reclaim close.\n\n## 4. High Momentum / Explosive Zones:\n- **Below $3672.50 (a 15m close under PD VAL):** long liquidation toward the Ignition OB $3660.7 and the Asian Low $3653.4. A close below the Asian Low targets the Fib 1.272 at $3639.23.\n- **Above $3687 (VWAP reclaim and hold):** a short-covering move toward 4H EQ $3699.9 and the Asian High $3705.6.\n- **Sweep of $3709.35 / $3712.72 and rejection:** a fast flush toward $3690.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] ★ PRIMARY | Long. Deep-discount OTE / -1σ VWAP mean-reversion | $3670.50 (OTE $3665.60–$3670.47, -1σ $3670.58) | Sweep wick into the OTE, then a 5M/15M close back above $3670.50 with a lower wick. | $3682.00 (front-runs Daily EQ $3682.80) / $3689.50 (front-runs $3690 round number) | $3662.00 (beyond the sweep wick and above Ignition OB $3660.7; risk $8.50) | 1:1.35 / 1:2.24 |\n| [G_B2] BACKUP | Long. VWAP reclaim continuation | $3687.00 (Daily VWAP $3686.54) | A 15m close above $3687 with a rising 5M retest holding VWAP. Skip it if it stalls at 4H EQ. | $3699.00 (front-runs 4H EQ $3699.93) / $3705.00 (front-runs Asian High $3705.63) | $3678.00 (risk $9.00) | 1:1.33 / 1:2.00 |\n| [G_S1] ★ PRIMARY | Short. +1σ VWAP / premium rejection, aligned with Bearish 4H CRT | $3702.00 (+1σ $3702.49, 4H EQ $3699.9, deep premium OTE up to $3700) | A push into $3700–$3704 with an upper wick, then a 5M/15M bearish close back below $3700. | $3690.50 (front-runs the $3690 round number) / $3682.50 (front-runs Daily EQ) | $3711.50 (above the London High $3709.35 wick; risk $9.50) | 1:1.21 / 1:2.05 |\n| [G_S2] BACKUP | Short. PD VAL breakdown continuation | $3673.00 (PD VAL $3674.63) | A 15m close below $3672.50, then a failed retest of $3673–$3675 on 5M. Avoid it if the fix spike reclaims PD VAL. | $3661.00 (front-runs Ignition OB $3660.7) / $3654.50 (front-runs Asian Low $3653.43) | $3682.00 (above Daily EQ; risk $9.00) | 1:1.33 / 1:2.06 |\n\n**Execution notes:** After TP1, book 60% and move SL to breakeven. Trail the 40% runner to TP2. All SL distances are inside the $8.31–$11.22 corridor."
+  },
+  {
     "id": "GOLD_20261215_124622",
     "timestamp": "2026-12-15T12:46:22+05:30",
     "timeDisplay": "12:46 PM, Dec 15",
