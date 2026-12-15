@@ -1,0 +1,2273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0E17" id="meta-theme-color" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="TradeLog" />
+  <meta name="application-name" content="TradeLog" />
+  <title>Trade Journal</title>
+
+  <!-- PWA manifest -->
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+
+  <link rel="stylesheet" href="css/tv-notifications.css">
+  <link rel="stylesheet" href="css/levels.css">
+  <link rel="stylesheet" href="css/aico-pilot.css">
+  <link rel="stylesheet" href="css/journal.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+</head>
+<body>
+
+  <!-- ===================== AUTH SCREEN ===================== -->
+  <div id="auth-screen" class="screen">
+    <div class="auth-box">
+      <div class="logo logo-brand">
+        <img src="icons/patient-wolf-logo-dark.png" alt="Patient Wolf Trader" class="brand-logo brand-logo-dark" />
+        <img src="icons/patient-wolf-logo-light.png" alt="Patient Wolf Trader" class="brand-logo brand-logo-light" />
+      </div>
+      <p class="auth-sub">Sign in to your private journal</p>
+
+      <form id="auth-form">
+        <label for="email">Email</label>
+        <input type="email" id="email" required autocomplete="username" />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" required autocomplete="current-password" />
+
+        <div id="auth-error" class="error-text"></div>
+
+        <button type="submit" id="login-btn" class="btn-primary">Sign in</button>
+      </form>
+
+      <p class="auth-tagline">Discipline Today, Freedom Tomorrow</p>
+    </div>
+  </div>
+
+  <!-- ===================== APP SHELL ===================== -->
+  <div id="app-screen" class="screen hidden">
+
+    <!-- Top bar -->
+    <header class="topbar">
+      <div class="topbar-title">
+        <span class="logo-mark small">
+          <img src="icons/patient-wolf-logo-dark.png" alt="Patient Wolf Trader" class="header-logo header-logo-dark" />
+          <img src="icons/patient-wolf-logo-light.png" alt="Patient Wolf Trader" class="header-logo header-logo-light" />
+        </span>
+        <span id="current-folder-label">Dashboard</span>
+        <span id="streak-badge" class="streak-badge hidden" title="Consecutive days with at least one observation"></span>
+        <span id="offline-badge" class="offline-badge hidden" title="No connection — changes are saved locally and will sync automatically">📡 Offline</span>
+      </div>
+      <button id="theme-toggle-btn" class="icon-btn" title="Toggle light/dark" aria-label="Toggle theme">🌙</button>
+      <button id="settings-gear-btn" class="icon-btn" title="Settings" aria-label="Settings">⚙</button>
+      <button id="fullscreen-btn" class="icon-btn" title="Toggle fullscreen" aria-label="Toggle fullscreen">⛶</button>
+    </header>
+
+    <!-- Main section tabs -->
+    <div class="main-tabs-wrapper" id="main-tabs-wrapper">
+      <button class="tabs-nav-btn tabs-nav-left" id="tabs-scroll-left" aria-label="Scroll tabs left" title="Scroll left">
+        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <nav class="main-tabs" id="main-tabs">
+        <button class="main-tab active" data-view="dashboard">Dashboard</button>
+        <button class="main-tab" data-view="revision">Revision</button>
+        <button class="main-tab" data-view="journal">Journal</button>
+        <button class="main-tab" data-view="levels">Levels</button>
+        <button class="main-tab" data-view="tradelog">Trade Log</button>
+        <button class="main-tab" onclick="openVantagePositionCalculator(event)" title="Open Vantage Position Size Calculator" style="color: #fbbf24;">Sizer</button>
+        <button class="main-tab" data-view="candleChecklist">Candle</button>
+        <button class="main-tab" data-view="stocks">Stocks</button>
+        <button class="main-tab" data-view="tvNotifications">TV Alerts</button>
+        <button class="main-tab" data-view="aicoach">AI Coach</button>
+        <button class="main-tab" data-view="aico-pilot">AI Co-Pilot</button>
+        <button class="main-tab" onclick="window.location.href='accuracy.html'">Accuracy</button>
+      </nav>
+      <button class="tabs-nav-btn tabs-nav-right" id="tabs-scroll-right" aria-label="Scroll tabs right" title="Scroll right">
+        <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Daily backup reminder (shown once per day on first open) -->
+    <div id="backup-reminder-banner" class="backup-reminder-banner hidden">
+      <span id="backup-reminder-text" class="backup-reminder-text">💾 Don't forget to back up your data today</span>
+      <div class="backup-reminder-actions">
+        <button id="backup-reminder-export-btn" class="btn-small btn-small-primary">Export now</button>
+        <button id="backup-reminder-dismiss-btn" class="icon-btn" aria-label="Dismiss">✕</button>
+      </div>
+    </div>
+
+    <!-- ===== DASHBOARD VIEW ===== -->
+    <div id="view-dashboard" class="view">
+
+      <!-- Observation counts: today / this week / this month / this year -->
+      <div class="dash-stats-row" id="dash-stats-row">
+        <div class="dash-stat">
+          <span class="dash-stat-value" id="dash-stat-today">0</span>
+          <span class="dash-stat-label">Today</span>
+        </div>
+        <div class="dash-stat">
+          <span class="dash-stat-value" id="dash-stat-week">0</span>
+          <span class="dash-stat-label">Week</span>
+        </div>
+        <div class="dash-stat">
+          <span class="dash-stat-value" id="dash-stat-month">0</span>
+          <span class="dash-stat-label">Month</span>
+        </div>
+        <div class="dash-stat">
+          <span class="dash-stat-value" id="dash-stat-year">0</span>
+          <span class="dash-stat-label">Year</span>
+        </div>
+      </div>
+
+      <!-- Folder tabs -->
+      <nav class="folder-tabs" id="folder-tabs">
+        <button class="tab active" data-folder="all">All</button>
+        <button class="tab" data-folder="Behaviour">Behaviour</button>
+        <button class="tab" data-folder="Technical">Technical</button>
+        <button class="tab" data-folder="To Do">To Do</button>
+        <button class="tab tab-add" id="add-folder-tab" title="Add folder">+</button>
+      </nav>
+
+      <!-- Search / filter row -->
+      <div class="filter-row">
+        <input type="text" id="search-input" placeholder="Search text or tags…" />
+        <select id="group-select" title="Group observations">
+          <option value="date">Group: Date</option>
+          <option value="priority">Group: Priority</option>
+          <option value="tags">Group: Tags</option>
+        </select>
+      </div>
+      <div class="filter-row filter-row-secondary">
+        <button id="active-tag-filter" class="active-filter-chip hidden"></button>
+        <button id="image-pending-toggle" class="toggle-chip" title="Show only observations with image pending">📷 Pending</button>
+        <button id="archive-toggle" class="toggle-chip" title="Show archived observations">🗄 Archived</button>
+      </div>
+
+      <!-- Observation feed -->
+      <main id="feed" class="feed">
+        <!-- Date groups injected here -->
+      </main>
+
+      <div id="empty-state" class="empty-state hidden">
+        <p class="empty-mark">◇</p>
+        <p>No observations yet.</p>
+        <p class="empty-sub">Tap + to log your first one.</p>
+      </div>
+
+      <!-- Floating add button -->
+      <button id="fab-add" class="fab" aria-label="Add observation">+</button>
+      <!-- Pre-trade checklist button -->
+      <button id="checklist-fab" class="fab fab-secondary" aria-label="Run pre-trade checklist" title="Pre-Trade Checklist">✓</button>
+    </div>
+
+    <!-- ===== REVISION VIEW ===== -->
+    <div id="view-revision" class="view hidden">
+      <div class="revision-header">
+        <div class="revision-progress">
+          <span id="revision-progress-text">0 / 0</span>
+          <div class="revision-progress-track">
+            <div id="revision-progress-fill" class="revision-progress-fill"></div>
+          </div>
+        </div>
+        <select id="revision-folder-filter" class="revision-folder-select" title="Filter by folder">
+          <option value="all">All folders</option>
+        </select>
+        <div class="revision-tag-filter-wrap" title="Filter by tag">
+          <input id="revision-tag-filter" class="revision-tag-input" type="text" placeholder="# tag filter" list="revision-tag-datalist" autocomplete="off" />
+          <datalist id="revision-tag-datalist"></datalist>
+          <button id="revision-tag-clear" class="revision-tag-clear" title="Clear tag filter" style="display:none">✕</button>
+        </div>
+        <button id="revision-starred-toggle" class="btn-small revision-starred-toggle" title="Toggle starred only">☆ All</button>
+        <button id="revision-reset-btn" class="btn-small" title="Reset today's reviewed list">↺ Reset</button>
+      </div>
+
+      <div id="revision-stage" class="revision-stage">
+        <!-- Cards injected here -->
+      </div>
+
+      <div id="revision-empty-state" class="empty-state hidden">
+        <p class="empty-mark">◇</p>
+        <p id="revision-empty-text">All caught up for today.</p>
+        <p class="empty-sub">Tap Reset to review again, or come back tomorrow.</p>
+      </div>
+    </div>
+
+    <!-- ===== JOURNAL VIEW ===== -->
+    <div id="view-journal" class="view hidden">
+      <!-- Calendar Day Selector Bar -->
+      <div class="journal-calendar-bar">
+        <div class="journal-calendar-nav">
+          <button id="journal-prev-day-btn" class="journal-nav-btn" title="Previous Trading Day">◀</button>
+          <input type="date" id="journal-date-input" class="journal-date-input" title="Choose Date (IST)" />
+          <button id="journal-next-day-btn" class="journal-nav-btn" title="Next Trading Day">▶</button>
+          <button id="journal-today-btn" class="journal-today-btn" title="Jump to Today (IST)">Today</button>
+          <button id="journal-all-btn" class="journal-all-btn" title="View All Entries (Grouped by Date)">All</button>
+        </div>
+        <div class="journal-day-center-wrap">
+          <span id="journal-day-title" class="journal-day-title">Today</span>
+        </div>
+        <div class="journal-day-meta-wrap">
+          <span id="journal-day-meta" class="journal-day-meta">0 Observations • 0 Trades</span>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="journal-actions-row">
+        <button id="journal-add-obs-btn" class="journal-btn-obs">
+          <span>💡 + New Observation (O)</span>
+        </button>
+        <button id="journal-add-trade-btn" class="journal-btn-trade">
+          <span>⚡ + New Trade (T)</span>
+        </button>
+      </div>
+
+      <!-- Journal Day Stream -->
+      <div id="journal-day-stream" class="journal-stream">
+        <!-- Observations Section (Collapsed by default) -->
+        <div class="journal-section collapsed" id="journal-obs-section">
+          <div class="journal-section-header" id="journal-obs-header" style="cursor: pointer;" title="Click to expand/collapse Observations">
+            <span class="journal-section-title">
+              <span class="journal-sub-chevron" id="journal-obs-chevron">▶</span>
+              <span>💡 Observations</span>
+              <span id="journal-obs-count" class="journal-badge-count">0</span>
+            </span>
+          </div>
+          <div id="journal-obs-list" class="journal-obs-list"></div>
+          <div id="journal-obs-empty" class="journal-empty-box">No observations logged for this day. Click "+ New Observation" to add.</div>
+        </div>
+
+        <!-- Trades Section -->
+        <div class="journal-section" id="journal-trades-section">
+          <div class="journal-section-header" id="journal-trades-header" style="cursor: pointer;" title="Click to expand/collapse Trades">
+            <span class="journal-section-title">
+              <span class="journal-sub-chevron" id="journal-trades-chevron">▼</span>
+              <span>⚡ Trades</span>
+              <span id="journal-trades-count" class="journal-badge-count">0</span>
+            </span>
+          </div>
+          <div id="journal-trades-list" class="journal-trades-list"></div>
+          <div id="journal-trades-empty" class="journal-empty-box">No trades logged for this day. Click "+ New Trade" to journal a realtime trade.</div>
+        </div>
+      </div>
+
+      <!-- Journal All Dates Stream (Collapsible Accordion by Date) -->
+      <div id="journal-all-stream" class="journal-stream hidden">
+        <div class="journal-all-toolbar">
+          <div class="journal-all-toolbar-info">
+            <span id="journal-all-dates-count" class="journal-all-dates-count">Showing all recorded trading days</span>
+          </div>
+          <div class="journal-all-toolbar-actions">
+            <button id="journal-expand-all-btn" class="journal-accordion-toggle-btn" type="button">▼ Expand All</button>
+            <button id="journal-collapse-all-btn" class="journal-accordion-toggle-btn" type="button">▲ Collapse All</button>
+          </div>
+        </div>
+        <div id="journal-all-dates-list" class="journal-all-dates-list"></div>
+        <div id="journal-all-empty" class="journal-empty-box hidden">No journal trades or observations recorded yet. Click "+ New Trade" or "+ New Observation" to start journaling.</div>
+      </div>
+    </div>
+
+    <!-- ===== STOCKS VIEW ===== -->
+    <div id="view-stocks" class="view hidden">
+      <!-- Stocks Observations Section -->
+      <div class="stocks-observations-section">
+        <div class="observations-header">
+          <div class="observations-title">💡 Stocks Observations & Rules</div>
+          <button id="add-stock-obs-btn" class="btn-obs-add">+ Add Bullet</button>
+        </div>
+        <ul id="stocks-observations-list" class="observations-list">
+          <!-- Dynamically populated -->
+        </ul>
+      </div>
+
+      <div class="stocks-action-bar">
+        <div class="stocks-controls">
+          <div class="select-wrapper">
+            <label for="stocks-group-select">Group By:</label>
+            <select id="stocks-group-select" class="select-small">
+              <option value="none">None</option>
+              <option value="source">Source</option>
+              <option value="date">Date</option>
+            </select>
+          </div>
+          <div class="select-wrapper">
+            <label for="stocks-sort-select">Sort By:</label>
+            <select id="stocks-sort-select" class="select-small">
+              <option value="name">Stock Name</option>
+              <option value="date">Date of Run</option>
+            </select>
+          </div>
+          <div class="select-wrapper">
+            <label for="stocks-hide-analyzed" style="display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none;">
+              <input type="checkbox" id="stocks-hide-analyzed" class="stocks-checkbox" checked style="margin: 0; cursor: pointer;"> Hide Analyzed
+            </label>
+          </div>
+          <div class="select-wrapper" style="margin-left: 8px; gap: 8px;">
+            <button id="stocks-copy-delta-btn" class="stocks-btn-copy" title="Copy tickers from the latest run date">📋 Copy Delta</button>
+            <button id="stocks-copy-full-btn" class="stocks-btn-copy" title="Copy all tickers in list">📋 Copy Full</button>
+            
+            <div class="dropdown-wrapper" id="stocks-cols-dropdown-wrapper">
+              <button id="stocks-cols-btn" class="stocks-btn-copy" title="Toggle Column Visibility">⚙ Columns</button>
+              <div id="stocks-cols-dropdown" class="dropdown-content hidden">
+                <label class="dropdown-item-label"><input type="checkbox" data-col="name" checked> Stock Name</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="ticker" checked> Stock ID (TV)</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="sector" checked> Sector</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="summary" checked> Brief Summary</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="date" checked> Date of Run</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="source" checked> Source</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="tf" checked> TF</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="notes" checked> My Notes</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="traded" checked> Traded</label>
+                <label class="dropdown-item-label"><input type="checkbox" data-col="analyzed" checked> Analyzed</label>
+              </div>
+            </div>
+
+            <button id="stocks-delete-selected-btn" class="stocks-btn-copy" style="color: #e74c3c; border-color: #e74c3c; display: none;" title="Delete selected stocks">🗑 Delete</button>
+          </div>
+        </div>
+        <div class="stocks-stats">
+          <span id="stocks-total-count" class="badge-count">0 Stocks</span>
+        </div>
+      </div>
+
+      <div class="stocks-table-container">
+        <table class="stocks-table" id="stocks-table">
+          <thead>
+            <tr>
+              <th class="col-checkbox" style="width: 40px; text-align: center;"><input type="checkbox" id="stocks-select-all" class="stocks-checkbox" title="Select All"></th>
+              <th id="th-stock-name" class="sortable-header col-name" style="cursor: pointer; user-select: none;">Stock Name <span class="sort-indicator">⇅</span></th>
+              <th class="col-ticker">Stock ID (TV)</th>
+              <th id="th-sector" class="sortable-header col-sector" style="cursor: pointer; user-select: none;">Sector <span class="sort-indicator">⇅</span></th>
+              <th class="col-summary">Brief Summary</th>
+              <th id="th-date" class="sortable-header col-date" style="cursor: pointer; user-select: none;">Date of Run <span class="sort-indicator">⇅</span></th>
+              <th id="th-source" class="sortable-header col-source" style="cursor: pointer; user-select: none;">Source <span class="sort-indicator">⇅</span></th>
+              <th id="th-tf" class="sortable-header col-tf" style="cursor: pointer; user-select: none;">TF <span class="sort-indicator">⇅</span></th>
+              <th class="col-notes">My Notes</th>
+              <th id="th-traded" class="sortable-header col-traded" style="cursor: pointer; user-select: none; text-align: center; width: 80px;">Traded <span class="sort-indicator">⇅</span></th>
+              <th id="th-analyzed" class="sortable-header col-analyzed" style="cursor: pointer; user-select: none; text-align: center; width: 80px;">Analyzed <span class="sort-indicator">⇅</span></th>
+              <th class="col-action" style="width: 60px; text-align: center;">Action</th>
+            </tr>
+          </thead>
+          <tbody id="stocks-table-body">
+            <!-- Dynamic rows or groups will be loaded here -->
+          </tbody>
+        </table>
+        <div id="stocks-empty-state" class="empty-state hidden">
+          <p class="empty-mark">◇</p>
+          <p>No scanned stocks in database.</p>
+          <p class="empty-sub">Import stocks using the local scanner script to populate this list.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== AI COACH VIEW ===== -->
+    <div id="view-aicoach" class="view hidden">
+
+      <!-- Controls: period selector + generate button -->
+      <div class="coach-controls">
+        <div class="seg-group">
+          <button class="seg-btn active" data-coach-period="weekly">Weekly</button>
+          <button class="seg-btn" data-coach-period="monthly">Monthly</button>
+        </div>
+        <button id="coach-generate-btn" class="btn-small btn-small-primary">
+          ✦ Generate now
+        </button>
+      </div>
+
+      <!-- Generating state -->
+      <div id="coach-generating" class="coach-generating hidden">
+        <div class="coach-spinner"></div>
+        <p>Updating your trading knowledge document…</p>
+        <p class="coach-generating-sub">Powered by Llama 3.3 70B via Groq. This is a detailed document, so it may take 30–60 seconds.</p>
+      </div>
+
+      <!-- Empty state -->
+      <div id="coach-empty" class="empty-state hidden">
+        <p class="empty-mark">◇</p>
+        <p>No AI Coach summaries yet.</p>
+        <p class="empty-sub">Tap "Generate now" to get your first psychology review.</p>
+      </div>
+
+      <!-- Summaries feed -->
+      <div id="coach-feed" class="coach-feed"></div>
+    </div>
+
+    <!-- ===== TRADE LOG VIEW ===== -->
+    <div id="view-tradelog" class="view hidden">
+
+      <!-- Passcode overlay (shown when trade log is locked) -->
+      <div id="trade-lock-overlay" class="trade-lock-overlay">
+        <div class="trade-lock-box">
+          <span class="trade-lock-icon">🔒</span>
+          <h3 class="trade-lock-title">Trade Log Locked</h3>
+          <p class="trade-lock-sub" id="trade-lock-sub">Enter your 4-digit passcode to access the trade log.</p>
+          <div class="trade-lock-input-row">
+            <input type="password" id="trade-lock-input" class="trade-lock-input" inputmode="numeric" maxlength="4" pattern="[0-9]*" autocomplete="off" />
+          </div>
+          <p id="trade-lock-error" class="trade-lock-error hidden">Incorrect passcode. Try again.</p>
+          <div class="trade-lock-actions">
+            <button id="trade-lock-unlock-btn" class="btn-primary" style="margin-top:0;">Unlock</button>
+          </div>
+          <p class="trade-lock-setup-hint hidden" id="trade-lock-setup-hint">No passcode set yet. Set one up in Settings → Trade Log Passcode.</p>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <input type="text" id="trade-search-input" placeholder="Search comments…" />
+        <button id="trade-export-btn" class="btn-small">Export CSV</button>
+      </div>
+      <div class="filter-row trade-date-filter-row">
+        <label class="trade-date-label">From</label>
+        <input type="date" id="trade-filter-from" class="trade-date-input" />
+        <label class="trade-date-label">To</label>
+        <input type="date" id="trade-filter-to" class="trade-date-input" />
+        <button id="trade-filter-clear" class="btn-small">Clear</button>
+      </div>
+
+      <div id="trade-analytics" class="trade-analytics">
+        <!-- analytics cards injected here -->
+      </div>
+
+      <div class="table-scroll">
+        <table id="trade-table" class="trade-table">
+          <thead>
+            <tr id="trade-table-head">
+              <!-- headers injected here -->
+            </tr>
+          </thead>
+          <tbody id="trade-table-body">
+            <!-- rows injected here -->
+          </tbody>
+        </table>
+      </div>
+
+      <div id="trade-empty-state" class="empty-state hidden">
+        <p class="empty-mark">◇</p>
+        <p>No trade logs yet.</p>
+        <p class="empty-sub">Tap + to log today's trading.</p>
+      </div>
+
+      <button id="fab-add-trade" class="fab" aria-label="Add trade log">+</button>
+    </div>
+
+    <div id="view-tvNotifications" class="view hidden">
+        <!-- Floating Live Price Widget for Nifty & XAUUSD -->
+        <div id="tv-price-floater" class="hidden">
+            <div class="floater-header">
+                <span class="floater-title" id="tv-floater-title-text">Live Prices</span>
+                <button type="button" id="btn-tv-toggle-floater" class="btn-close-floater">−</button>
+            </div>
+            <div class="floater-body">
+                <div class="price-row">
+                    <span class="price-symbol">Nifty</span>
+                    <span id="tv-floater-nifty-val" class="price-val">--</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-symbol">XAUUSD</span>
+                    <span id="tv-floater-xau-val" class="price-val">--</span>
+                </div>
+            </div>
+        </div>
+      <div class="tv-split-layout">
+        <!-- Left Pane: Notifications Feed -->
+        <div class="tv-pane-left">
+          <h2 class="pane-title">📡 Live TV Alerts</h2>
+          <div class="tv-controls">
+            <div class="tv-filters">
+              <button class="btn-small tv-filter-btn active" data-filter="ALL">All Alerts</button>
+              <button class="btn-small tv-filter-btn" data-filter="BUY">Buy</button>
+              <button class="btn-small tv-filter-btn" data-filter="SELL">Sell</button>
+              <button class="btn-small tv-filter-btn" data-filter="EXIT">Exit</button>
+              <button class="btn-small tv-filter-btn" data-filter="CTC">CTC</button>
+              <button class="btn-small tv-filter-btn" data-filter="SL">SL</button>
+              <button class="btn-small tv-filter-btn" data-filter="TP">TP</button>
+            </div>
+            <div style="display:flex; gap:6px;">
+              <button id="tv-clear-all-btn" class="btn-small btn-secondary">Clear All</button>
+            </div>
+          </div>
+
+          <div id="tv-notif-feed" class="tv-feed"></div>
+
+          <div id="tv-notif-empty" class="empty-state hidden">
+            <div class="empty-icon">📡</div>
+            <p>No TradingView alerts yet.</p>
+            <span class="settings-hint">Set up your webhook URL in Settings to receive alerts here.</span>
+          </div>
+        </div>
+
+        <!-- Right Pane: Sequence Settings & Logs -->
+        <div class="tv-pane-right">
+          <!-- 1. Trigger Logs Panel (Visually Distinct Card Container) -->
+          <div class="seq-panel seq-logs-panel">
+            <div class="seq-panel-header">
+              <div class="seq-panel-title">
+                <span class="seq-panel-icon">📊</span>
+                <h3>TRIGGER LOGS</h3>
+              </div>
+              <label class="checkbox-label" style="font-size:11px; margin:0; font-weight:normal;">
+                <input type="checkbox" id="seq-autoclean-toggle" checked /> Auto-clean (> 7 days)
+              </label>
+            </div>
+
+            <div class="seq-panel-body">
+              <!-- Filters & Export Controls -->
+              <div class="seq-log-filters" style="display:flex; gap:8px; margin-bottom:12px; align-items:center;">
+                <input type="text" id="seq-filter-symbol" placeholder="Filter symbol..." style="flex:2; padding:6px 10px; font-size:13px; border-radius:6px;" />
+                <select id="seq-filter-outcome" style="flex:1.5; padding:6px 10px; font-size:13px; border-radius:6px;">
+                  <option value="ALL">All Outcomes</option>
+                  <option value="PENDING">Pending</option>
+                  <option value="PROFIT">Profit</option>
+                  <option value="LOSS">Loss</option>
+                </select>
+                <button id="seq-export-csv-btn" class="btn-small btn-secondary" style="padding:8px 12px; font-size:12px; border-radius:6px; margin:0;">Export CSV</button>
+              </div>
+
+              <div id="seq-logs-list" class="seq-logs-list"></div>
+            </div>
+          </div>
+
+          <!-- 2. Rule Creation & Management Accordion Panel (Distinct Green Accent Theme) -->
+          <div class="seq-panel seq-rules-panel">
+            <div id="seq-rules-accordion-header" class="seq-panel-header seq-accordion-header">
+              <div class="seq-panel-title">
+                <span id="seq-rules-icon" class="tv-collapse-icon">▶</span>
+                <span class="seq-panel-icon">⚙️</span>
+                <h3>RULE ENGINE & CONFIGURATION</h3>
+                <span id="seq-rules-count-badge" class="tv-symbol-count-badge" style="margin-left:6px;">0 rules</span>
+              </div>
+              <button id="seq-create-rule-btn" class="btn-small btn-small-primary" style="padding:4px 12px; font-size:11px; margin:0;">+ New Rule</button>
+            </div>
+            
+            <div id="seq-rules-accordion-body" class="seq-panel-body collapsed">
+              <div class="seq-rules-section" style="padding-top:4px;">
+                <div id="seq-rules-list" class="seq-rules-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SEQUENCE RULE MODAL ===================== -->
+    <div id="seq-rule-modal" class="modal-overlay hidden">
+      <div class="modal">
+        <div class="modal-header">
+          <h2 id="seq-rule-modal-title">New Sequence Rule</h2>
+          <button class="icon-btn" id="seq-rule-modal-close" aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="seq-rule-name">Rule Name</label>
+            <input type="text" id="seq-rule-name" placeholder="e.g. Go Short, Go Long" />
+          </div>
+          <div class="form-group">
+            <label>Sequence Steps (Max 5)</label>
+            <p class="settings-hint">Enter the signal keywords in matching order. (e.g. price_below_ema9)</p>
+            <div id="seq-steps-container" style="display:flex; flex-direction:column; gap:8px; margin-top:8px;"></div>
+            <button id="seq-add-step-btn" class="btn-secondary" style="margin-top:8px; width:100%;">+ Add Step</button>
+          </div>
+          <div class="form-group" style="margin-top:16px;">
+            <label class="checkbox-label">
+              <input type="checkbox" id="seq-rule-enabled" checked /> Rule Enabled
+            </label>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="seq-rule-delete-btn" class="btn-danger hidden">Delete Rule</button>
+          <div class="modal-footer-right">
+            <button id="seq-rule-cancel-btn" class="btn-secondary">Cancel</button>
+            <button id="seq-rule-save-btn" class="btn-primary">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SETTINGS LOCK MODAL ===================== -->
+    <div id="settings-lock-modal" class="modal-overlay hidden">
+      <div class="modal" style="max-width: 340px;">
+        <div class="modal-header">
+          <h2 id="settings-lock-modal-title">Access Settings</h2>
+          <button class="icon-btn" id="settings-lock-modal-close" aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body" style="text-align: center; padding-top: 10px;">
+          <span style="font-size: 32px; display: block; margin-bottom: 12px;">🔒</span>
+          <p id="settings-lock-prompt" class="settings-hint" style="margin-bottom: 16px; font-size: 13px;"></p>
+          <div class="form-group" style="margin-bottom: 0;">
+            <input type="password" id="settings-lock-input" placeholder="••••" style="width: 100%; text-align: center; font-size: 20px; letter-spacing: 4px; padding: 10px;" autocomplete="off" />
+          </div>
+          <p id="settings-lock-error" class="trade-lock-error hidden" style="margin-top: 8px; color: var(--high, #ff5252); font-size: 12px;"></p>
+        </div>
+        <div class="modal-footer" style="justify-content: center; gap: 12px;">
+          <button id="settings-lock-cancel-btn" class="btn-secondary" style="flex: 1; padding: 10px;">Cancel</button>
+          <button id="settings-lock-submit-btn" class="btn-primary" style="flex: 1; margin: 0; padding: 10px;">Access</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== CANDLE CHECKLIST VIEW ===== -->
+    <div id="view-candleChecklist" class="view hidden">
+
+      <!-- Back-to-Trade-Log banner (only shown when navigated from trade modal) -->
+      <div id="candle-back-banner" class="hidden" style="display:flex; align-items:center; gap:10px; background:var(--surface-2); border:1px solid var(--border); border-radius:8px; padding:8px 14px; margin-bottom:12px; font-size:13px;">
+        <button id="candle-back-to-tradelog" class="btn-small" style="display:flex;align-items:center;gap:6px;">← Back to Trade Log</button>
+        <span style="color:var(--text-dim);">Viewing linked candle checklist run</span>
+      </div>
+
+      <!-- We will inject the layout here dynamically, but let's provide a skeleton structure matching standard layout -->
+      <div class="candle-checklist-layout">
+        <!-- Top bar/controls -->
+        <div class="cl-manage-row" style="margin-bottom: 16px;">
+          <select id="candle-template-select" style="flex:1;">
+            <option value="">— Select Candle Checklist Template —</option>
+          </select>
+          <button id="candle-template-new-btn" class="btn-small btn-small-primary">+ Create Template</button>
+          <button id="candle-template-edit-btn" class="btn-small btn-secondary hidden">Edit Template</button>
+          <button id="candle-template-delete-btn" class="btn-small hidden" style="background:rgba(232,60,56,0.1); color:var(--high); border:1px solid rgba(232,60,56,0.3);">Delete</button>
+        </div>
+
+        <!-- Dual Repeat Candle Timers (Horizontal HUD Bar) -->
+        <div id="candle-timers-bar" class="candle-timers-bar">
+          <!-- 5-Min Timer Box -->
+          <div class="candle-timer-box" id="candle-timer-5m-card">
+            <div class="candle-timer-box-top">
+              <div class="candle-timer-box-title">
+                <span class="timer-dot dot-5m"></span>
+                <span class="candle-timer-label">5m Timer:</span>
+                <span class="candle-timer-digits" id="candle-timer-5m-digits">05:00</span>
+              </div>
+              <div class="candle-timer-box-actions">
+                <span class="candle-timer-status" id="candle-timer-5m-status">Next: --:--</span>
+                <button type="button" class="candle-timer-mute-btn candle-timer-manual-btn" id="candle-timer-5m-start" title="Manual Start 5m Timer">▶</button>
+                <button type="button" class="candle-timer-mute-btn" id="candle-timer-5m-mute" title="Toggle 5m Sound">🔊</button>
+                <button type="button" class="candle-timer-mute-btn" id="candle-timer-5m-enable" title="Enable/Disable 5m Timer">⏻</button>
+              </div>
+            </div>
+            <div class="candle-timer-progress-track">
+              <div class="candle-timer-progress-fill timer-fill-5m" id="candle-timer-5m-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- 15-Min Timer Box -->
+          <div class="candle-timer-box" id="candle-timer-15m-card">
+            <div class="candle-timer-box-top">
+              <div class="candle-timer-box-title">
+                <span class="timer-dot dot-15m"></span>
+                <span class="candle-timer-label">15m Timer:</span>
+                <span class="candle-timer-digits" id="candle-timer-15m-digits">15:00</span>
+              </div>
+              <div class="candle-timer-box-actions">
+                <span class="candle-timer-status" id="candle-timer-15m-status">Next: --:--</span>
+                <button type="button" class="candle-timer-mute-btn candle-timer-manual-btn" id="candle-timer-15m-start" title="Manual Start 15m Timer">▶</button>
+                <button type="button" class="candle-timer-mute-btn" id="candle-timer-15m-mute" title="Toggle 15m Sound">🔊</button>
+                <button type="button" class="candle-timer-mute-btn" id="candle-timer-15m-enable" title="Enable/Disable 15m Timer">⏻</button>
+              </div>
+            </div>
+            <div class="candle-timer-progress-track">
+              <div class="candle-timer-progress-fill timer-fill-15m" id="candle-timer-15m-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Template Name Editor (hidden by default) -->
+        <div id="candle-template-editor-row" class="cl-name-row hidden" style="margin-bottom: 16px; flex-direction: column; gap: 8px;">
+          <div style="display: flex; gap: 8px; width: 100%;">
+            <input type="text" id="candle-template-name-input" placeholder="Template name (e.g., Nifty 5m checks)" />
+            <button id="candle-template-save-btn" class="btn-small btn-small-primary">Save Template</button>
+            <button id="candle-template-cancel-btn" class="btn-small btn-secondary">Cancel</button>
+          </div>
+          <div class="template-builder-sections" style="display: flex; flex-direction: column; gap: 16px; width: 100%;">
+            <!-- Top row: Positive and Negative Decisions -->
+            <div style="display: flex; gap: 16px; width: 100%;">
+              <div style="flex: 1; background: var(--surface); padding: 12px; border-radius: var(--radius); border: 1px solid rgba(54,199,90,0.3);">
+                <h4 style="color:var(--low);">Positive Decisions (Choose)</h4>
+                <div id="builder-dec-pos-items" style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;"></div>
+                <button id="builder-add-dec-pos-btn" class="btn-small btn-secondary" style="width: 100%;">+ Add Positive Check</button>
+              </div>
+              <div style="flex: 1; background: var(--surface); padding: 12px; border-radius: var(--radius); border: 1px solid rgba(232,60,56,0.3);">
+                <h4 style="color:var(--high);">Negative Decisions (Reject)</h4>
+                <div id="builder-dec-neg-items" style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;"></div>
+                <button id="builder-add-dec-neg-btn" class="btn-small btn-secondary" style="width: 100%;">+ Add Negative Check</button>
+              </div>
+            </div>
+            <!-- Bottom row: Observatory -->
+            <div style="width: 100%; background: var(--surface); padding: 12px; border-radius: var(--radius); border: 1px solid var(--border);">
+              <h4>Observatory Checks</h4>
+              <div id="builder-obs-items" style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;"></div>
+              <button id="builder-add-obs-btn" class="btn-small btn-secondary" style="width: 100%;">+ Add Observatory Check</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Checklist Area (three-panel grid: Running Checklist, Columns, and Previous Runs) -->
+        <div id="candle-checklist-main" class="candle-checklist-grid hidden">
+          
+          <!-- Running checklist (left/middle panel, grows to fill) -->
+          <div class="candle-checklist-run-panel">
+            <div style="background: var(--surface); padding: 16px; border-radius: var(--radius); border: 1px solid var(--border);">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                <h3 style="margin:0;">Active Run</h3>
+                <div style="display:flex; align-items:center; gap: 8px;">
+                  <label for="candle-run-time" style="font-size:12px; color:var(--text-dim); text-transform:uppercase; font-family:var(--font-mono);">IST Logging Time:</label>
+                  <input type="text" id="candle-run-time" style="width:120px; padding: 6px 8px; font-size:14px; text-align:center; font-family:var(--font-mono);" />
+                </div>
+              </div>
+              <div style="font-size:12px; color:var(--text-dim); margin-bottom: 16px; font-family:var(--font-mono);" id="candle-time-window-hint">
+                Window: 11:29:30 AM to 11:33:30 AM for 11:30 AM
+              </div>
+
+              <!-- Master Check: Is this an interesting candle? -->
+              <div id="candle-interesting-card" class="candle-master-check-card" style="margin-bottom: 14px;">
+                <label for="candle-interesting-flag" style="display:flex; align-items:center; gap:10px; cursor:pointer; font-size:14px; font-weight:600; color:var(--text); user-select:none; margin:0;">
+                  <input type="checkbox" id="candle-interesting-flag" style="width:18px; height:18px; accent-color:var(--accent); cursor:pointer;" />
+                  <span>🔥 Is this an interesting candle?</span>
+                </label>
+                <span id="candle-interesting-status" style="font-size:11px; color:var(--text-dim); font-family:var(--font-mono);">Check to evaluate</span>
+              </div>
+
+              <!-- Full Evaluation & Action Section (Visible only when Master Check is checked) -->
+              <div id="candle-evaluation-section" style="display:none;">
+                <!-- Two Parallel Sections: Selected (Green) vs Not Selected (Red) -->
+                <div class="parallel-checklists-columns" style="display:flex; gap:16px;">
+                  <!-- Selected (Green) Column -->
+                  <div class="checklist-column selected-col" style="flex: 1; min-width: 150px; background: rgba(54,199,90,0.06); border: 1px solid var(--low); border-radius: var(--radius); padding: 12px;">
+                    <h4 style="color:var(--low); margin-top:0; border-bottom: 1px solid var(--low); padding-bottom: 6px; display:flex; justify-content:space-between; align-items:center;">
+                      <span>Selected</span>
+                      <span id="candle-selected-count" style="font-size:12px; font-family:var(--font-mono); background:var(--low-glow); padding:2px 6px; border-radius:4px;">0</span>
+                    </h4>
+                    
+                    <div style="display:flex; flex-direction:column; gap:12px;">
+                      <div>
+                        <h5 style="margin: 0 0 6px; color: var(--low); font-size: 11px; text-transform: uppercase; font-family: var(--font-mono); font-weight: 700;">Positive Decisions</h5>
+                        <div id="candle-selected-dec-pos-list" class="candle-check-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+                      </div>
+                      <div>
+                        <h5 style="margin: 0 0 6px; color: var(--high); font-size: 11px; text-transform: uppercase; font-family: var(--font-mono); font-weight: 700;">Negative Decisions</h5>
+                        <div id="candle-selected-dec-neg-list" class="candle-check-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+                      </div>
+                      <div>
+                        <h5 style="margin: 0 0 6px; color: #EAB308; font-size: 11px; text-transform: uppercase; font-family: var(--font-mono); font-weight: 700;">Observatory</h5>
+                        <div id="candle-selected-obs-list" class="candle-check-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Not Selected (Red) Column -->
+                  <div class="checklist-column unselected-col" style="flex: 1; min-width: 150px; background: rgba(232,60,56,0.06); border: 1px solid var(--high); border-radius: var(--radius); padding: 12px;">
+                    <h4 style="color:var(--high); margin-top:0; border-bottom: 1px solid var(--high); padding-bottom: 6px; display:flex; justify-content:space-between; align-items:center;">
+                      <span>Not Selected</span>
+                      <span id="candle-unselected-count" style="font-size:12px; font-family:var(--font-mono); background:var(--high-glow); padding:2px 6px; border-radius:4px;">0</span>
+                    </h4>
+                    
+                    <div style="display:flex; flex-direction:column; gap:12px;">
+                      <div>
+                        <h5 style="margin: 0 0 6px; color: var(--text-dim); font-size: 11px; text-transform: uppercase; font-family: var(--font-mono);">Positive Decisions</h5>
+                        <div id="candle-unselected-dec-pos-list" class="candle-check-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+                      </div>
+                      <div>
+                        <h5 style="margin: 0 0 6px; color: var(--text-dim); font-size: 11px; text-transform: uppercase; font-family: var(--font-mono);">Negative Decisions</h5>
+                        <div id="candle-unselected-dec-neg-list" class="candle-check-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+                      </div>
+                      <div>
+                        <h5 style="margin: 0 0 6px; color: var(--text-dim); font-size: 11px; text-transform: uppercase; font-family: var(--font-mono);">Observatory</h5>
+                        <div id="candle-unselected-obs-list" class="candle-check-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Controls to save/extend the run -->
+                <div style="display:flex; flex-direction:column; gap:12px; margin-top:16px; border-top:1px solid var(--border); padding-top:16px;">
+                  <div style="display:flex; gap:12px; align-items:center;">
+                    <div style="flex:1;">
+                      <label for="candle-link-trade-select" style="display:block; font-size:11px; text-transform:uppercase; color:var(--text-dim); margin-bottom:4px; font-family:var(--font-mono);">Link to Trade Log (Optional)</label>
+                      <select id="candle-link-trade-select">
+                        <option value="">— Not linked —</option>
+                      </select>
+                    </div>
+                    <div style="flex:1; display:flex; align-items:center; justify-content:flex-end;">
+                      <label class="checkbox-label" style="font-size:12px; font-weight:500; cursor:pointer;">
+                        <input type="checkbox" id="candle-consider-flag"> To be considered
+                      </label>
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <label style="display:block; font-size:11px; text-transform:uppercase; color:var(--text-dim); margin-bottom:4px; font-family:var(--font-mono);">Chart Screenshot (Optional)</label>
+                    <div class="image-input-row" style="margin-top:0;">
+                      <input type="file" id="candle-chart-image" accept="image/*" />
+                      <div id="candle-chart-preview" class="image-preview hidden" style="margin-top:8px; position:relative; width:fit-content;">
+                        <img id="candle-chart-preview-img" alt="Chart preview" style="max-height:120px; border-radius: var(--radius); border: 1px solid var(--border);" />
+                        <button type="button" id="candle-chart-remove" class="img-remove-btn" style="position:absolute; top: -8px; right:-8px; background:var(--high); color:white; border-radius:50%; width:20px; height:20px; display:flex; align-items:center; justify-content:center; cursor:pointer;">✕</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="candle-run-note" style="display:block; font-size:11px; text-transform:uppercase; color:var(--text-dim); margin-bottom:4px; font-family:var(--font-mono);">Note (Optional)</label>
+                    <textarea id="candle-run-note" rows="2" placeholder="Add analysis note here..." style="width:100%; padding:8px; border-radius:6px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-family:inherit; resize:vertical;"></textarea>
+                  </div>
+
+                  <div style="display:flex; justify-content:space-between; align-items:center; background:var(--surface-2); padding:10px 14px; border-radius:8px; border:1px solid var(--border); margin-top: 4px;">
+                    <span style="font-size:13px; font-weight:500; color:var(--text-dim);">Taking the trade?</span>
+                    <div class="seg-group" style="margin:0; display:flex; gap:6px;">
+                      <button type="button" class="seg-btn active" id="taking-trade-no" style="padding: 4px 14px; font-size:12px; border-radius:6px; font-family:var(--font-body); font-weight:500;">No</button>
+                      <button type="button" class="seg-btn" id="taking-trade-yes" style="padding: 4px 14px; font-size:12px; border-radius:6px; font-family:var(--font-body); font-weight:500;">Yes</button>
+                    </div>
+                  </div>
+
+                  <div style="display:flex; justify-content:flex-end; gap:8px;">
+                    <button id="candle-run-reset-btn" class="btn-secondary">Reset</button>
+                    <button id="candle-run-save-btn" class="btn-primary">Save Run</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Previous Runs (right panel) -->
+          <div class="candle-checklist-last-runs-panel">
+            <h3 style="margin-top:0;">Previous Runs</h3>
+            <div id="candle-last-runs-list">
+              <!-- Cards for previous runs will be injected here -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- No template selected empty state -->
+        <div id="candle-checklist-empty" class="empty-state">
+          <p class="empty-mark">📋</p>
+          <p>Select or create a template to begin checking candles.</p>
+        </div>
+
+      </div>
+
+      <!-- Pre-trade checklist button (reused from dashboard) -->
+      <button id="candle-checklist-fab" class="fab fab-secondary hidden" aria-label="Run pre-trade checklist" title="Pre-Trade Checklist">✓</button>
+    </div>
+
+    <!-- ===== SETTINGS VIEW ===== -->
+    <div id="view-settings" class="view">
+      <div class="settings-topbar">
+        <button id="settings-close-btn" class="icon-btn" aria-label="Close settings">←</button>
+        <span class="settings-topbar-title">Settings</span>
+      </div>
+      <div class="settings-section">
+        <h3>🎨 Appearance</h3>
+        <div class="theme-switch-row">
+          <span class="theme-switch-label">🌙 Dark</span>
+          <button id="settings-theme-toggle" class="theme-switch" aria-label="Toggle theme">
+            <span class="theme-switch-knob"></span>
+          </button>
+          <span class="theme-switch-label">☀️ Light</span>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h3>⚡ Keep App Active (Android / Mobile)</h3>
+        <p class="settings-hint">Prevents screen sleep and preserves your exact app session state when backgrounding, switching apps, or locking your device.</p>
+        <div style="display:flex; align-items:center; gap:10px; margin-top:10px; margin-bottom:10px;">
+          <label class="toggle-switch">
+            <input type="checkbox" id="settings-keep-active-toggle" />
+            <span></span>
+          </label>
+          <span style="font-size:13px; font-weight:600;">Enable Keep App Active (Screen Wake Lock)</span>
+        </div>
+        <div style="background:var(--surface-2); border:1px solid var(--border); border-radius:8px; padding:12px; margin-top:8px;">
+          <div style="font-size:12px; font-weight:bold; color:var(--accent); margin-bottom:4px;">💡 Recommended Android OS Setting:</div>
+          <p style="font-size:12px; color:var(--text-dim); margin:0; line-height:1.5;">To prevent Android OS from suspending TradeLog in the background, long-press the app icon on your home screen → <b>App Info (ⓘ)</b> → <b>Battery</b> → Select <b>Unrestricted</b>.</p>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h3>💾 Export Data</h3>
+        <p class="settings-hint">Export your observations and trade log to a file you can keep, share, or open in Excel.</p>
+        <button id="export-open-btn" class="btn-primary" style="margin-top:4px;">Export…</button>
+      </div>
+
+      <div class="settings-section">
+        <h3>🧹 Tag Cleanup</h3>
+        <p class="settings-hint">New tags are always saved lowercase. If you have older entries with mixed-case tags (e.g. "FOMO" and "fomo" as separate tags), run this once to merge them.</p>
+        <button id="normalize-tags-btn" class="btn-secondary" style="margin-top:4px;">Normalize tags now</button>
+        <p class="settings-hint" id="normalize-tags-status"></p>
+      </div>
+
+      <div class="settings-section">
+        <h3>📊 Dashboard</h3>
+        <label for="default-sort-select">Default grouping</label>
+        <select id="default-sort-select">
+          <option value="date">Date (newest first, priority within day)</option>
+          <option value="priority">Priority (high first)</option>
+          <option value="tags">Tags</option>
+        </select>
+        <p class="settings-hint">Used when the app loads. You can still switch grouping from the Dashboard.</p>
+      </div>
+
+      <div class="settings-section">
+        <h3>📈 Candle Checklist</h3>
+        <label for="default-candle-template-select">Default template (auto-loaded on tab open)</label>
+        <select id="default-candle-template-select">
+          <option value="">— None (pick manually) —</option>
+        </select>
+        <p class="settings-hint">When you switch to the Candle Checklist tab, this template will be selected automatically.</p>
+      </div>
+
+      <div class="settings-section" id="timer-settings-container">
+        <h3>⏱️ Candle Repeat Timers & Alarms</h3>
+        <p class="settings-hint">Configure repeat 5m & 15m candle close timer notifications, active days, operating session hours, and special milestone alerts.</p>
+        
+        <!-- Active Days -->
+        <label style="margin-top:12px; margin-bottom:6px; display:block; font-size:13px; font-weight:600;">Active Days of the Week</label>
+        <div class="days-toggle-group" style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px;">
+          <button type="button" class="day-toggle-pill active" data-day="1">Mon</button>
+          <button type="button" class="day-toggle-pill active" data-day="2">Tue</button>
+          <button type="button" class="day-toggle-pill active" data-day="3">Wed</button>
+          <button type="button" class="day-toggle-pill active" data-day="4">Thu</button>
+          <button type="button" class="day-toggle-pill active" data-day="5">Fri</button>
+          <button type="button" class="day-toggle-pill" data-day="6">Sat</button>
+          <button type="button" class="day-toggle-pill" data-day="0">Sun</button>
+        </div>
+
+        <!-- Session Hours & Anchor -->
+        <div class="timer-settings-grid" style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap:12px; margin-bottom:14px;">
+          <div>
+            <label for="timer-setting-from-time" style="margin-top:0;">From Time</label>
+            <input type="time" id="timer-setting-from-time" value="09:15" style="width:100%; padding:6px 8px; font-family:var(--font-mono);" />
+          </div>
+          <div>
+            <label for="timer-setting-to-time" style="margin-top:0;">To Time</label>
+            <input type="time" id="timer-setting-to-time" value="15:30" style="width:100%; padding:6px 8px; font-family:var(--font-mono);" />
+          </div>
+          <div>
+            <label for="timer-setting-anchor-time" style="margin-top:0;">Anchor / Sync Time</label>
+            <input type="time" id="timer-setting-anchor-time" value="09:15" style="width:100%; padding:6px 8px; font-family:var(--font-mono);" />
+          </div>
+        </div>
+
+        <!-- Sound selections -->
+        <div class="timer-sounds-grid" style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-bottom:14px;">
+          <div>
+            <label for="timer-setting-sound-5m" style="margin-top:0;">5-Min Timer Sound</label>
+            <div style="display:flex; gap:6px;">
+              <select id="timer-setting-sound-5m" style="flex:1;">
+                <option value="chime">Melodic Chime</option>
+                <option value="radar">Radar Sonar</option>
+                <option value="bell">Resonant Bell</option>
+                <option value="beep">Digital Beep</option>
+                <option value="special">Grand Harmonic Chord</option>
+              </select>
+              <button type="button" id="timer-test-sound-5m" class="btn-small btn-secondary" title="Test Sound">▶ Test</button>
+            </div>
+          </div>
+          <div>
+            <label for="timer-setting-sound-15m" style="margin-top:0;">15-Min Timer Sound</label>
+            <div style="display:flex; gap:6px;">
+              <select id="timer-setting-sound-15m" style="flex:1;">
+                <option value="radar">Radar Sonar</option>
+                <option value="chime">Melodic Chime</option>
+                <option value="bell">Resonant Bell</option>
+                <option value="beep">Digital Beep</option>
+                <option value="special">Grand Harmonic Chord</option>
+              </select>
+              <button type="button" id="timer-test-sound-15m" class="btn-small btn-secondary" title="Test Sound">▶ Test</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Special Time Notifications -->
+        <div style="background:var(--surface-2); border:1px solid var(--border); border-radius:8px; padding:12px; margin-bottom:14px;">
+          <h4 style="margin:0 0 6px; font-size:13px; color:var(--accent);">⭐ Special Time Notifications</h4>
+          <p class="settings-hint" style="margin-bottom:8px;">Add specific times (e.g. 09:15, 10:00, 15:00) to play a dedicated milestone sound alert.</p>
+          
+          <div id="timer-special-times-list" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+            <!-- Special time tags injected here -->
+          </div>
+
+          <div style="display:flex; gap:8px; align-items:center; margin-bottom:10px; flex-wrap:wrap;">
+            <input type="time" id="timer-add-special-input" style="padding:6px 8px; font-family:var(--font-mono);" />
+            <button type="button" id="timer-add-special-btn" class="btn-small btn-small-primary">+ Add Special Time</button>
+          </div>
+
+          <div style="display:flex; gap:8px; align-items:center;">
+            <label for="timer-setting-sound-special" style="margin:0; font-size:12px; white-space:nowrap;">Special Sound:</label>
+            <select id="timer-setting-sound-special" style="flex:1;">
+              <option value="special">Grand Harmonic Chord</option>
+              <option value="bell">Resonant Bell</option>
+              <option value="chime">Melodic Chime</option>
+              <option value="radar">Radar Sonar</option>
+              <option value="beep">Digital Beep</option>
+            </select>
+            <button type="button" id="timer-test-sound-special" class="btn-small btn-secondary" title="Test Special Sound">▶ Test</button>
+          </div>
+        </div>
+
+        <button type="button" id="timer-save-settings-btn" class="btn-primary" style="width:100%; margin-top:6px;">Save Timer Settings</button>
+      </div>
+
+      <div class="settings-section">
+        <h3>🤖 Categorization</h3>
+        <p class="settings-hint">New observations are scanned for keywords and suggested a category/folder. You can accept or dismiss each suggestion from the Dashboard.</p>
+      </div>
+
+      <div class="settings-section">
+        <h3>📋 Pre-Trade Checklists</h3>
+        <p class="settings-hint">Create checklists to run before executing any trade. A "Default" checklist is always available.</p>
+
+        <!-- Checklist selector -->
+        <div class="cl-manage-row">
+          <select id="cl-manage-select" style="flex:1"></select>
+          <button id="cl-new-btn" class="btn-small btn-small-primary">+ New</button>
+          <button id="cl-delete-cl-btn" class="btn-small" style="color:var(--high)">Delete</button>
+        </div>
+
+        <!-- Checklist name editor (hidden unless new/rename) -->
+        <div id="cl-name-row" class="cl-name-row hidden">
+          <input type="text" id="cl-name-input" placeholder="Checklist name (e.g. Long Setup)" />
+          <button id="cl-name-save-btn" class="btn-small btn-small-primary">Save name</button>
+        </div>
+
+        <!-- Items editor -->
+        <div id="cl-items-editor" class="cl-items-editor">
+          <!-- items injected here -->
+        </div>
+        <div class="cl-add-item-row">
+          <input type="text" id="cl-new-item-input" placeholder="Add a checklist item…" />
+          <button id="cl-add-item-btn" class="btn-small btn-small-primary">Add</button>
+        </div>
+      </div>
+      <div class="settings-section">
+        <h3>🧠 AI Coach — Groq API Key</h3>
+        <p class="settings-hint">Free forever, no credit card. Get your key at <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a> (sign up with Google, takes 1 minute).</p>
+        <label for="gemini-key-input">Groq API Key</label>
+        <div class="api-key-row">
+          <input type="password" id="gemini-key-input" placeholder="gsk_..." autocomplete="off" />
+          <button id="gemini-key-toggle" class="icon-btn" title="Show/hide key">👁</button>
+        </div>
+        <div id="gemini-key-status" class="settings-hint"></div>
+        <button id="gemini-key-save-btn" class="btn-primary" style="margin-top:10px;">Save key</button>
+      </div>
+
+      <div class="settings-section">
+        <h3>📁 Google Drive Folder</h3>
+        <p class="settings-hint">100% free, no credit card required. Used to list images inside shared Google Drive folders.</p>
+        <label for="google-key-input">Google API Key</label>
+        <div class="api-key-row">
+          <input type="password" id="google-key-input" placeholder="AIzaSy..." autocomplete="off" />
+          <button id="google-key-toggle" class="icon-btn" title="Show/hide key">👁</button>
+        </div>
+        <div id="google-key-status" class="settings-hint"></div>
+        <button id="google-key-save-btn" class="btn-primary" style="margin-top:10px;">Save key</button>
+      </div>
+
+      <div class="settings-section">
+        <h3>🔒 Trade Log Passcode</h3>
+        <p class="settings-hint">Set a 4-digit passcode to lock the Trade Log tab. The lock resets each time you navigate away from the tab — re-enter the passcode to view it again.</p>
+        <label for="trade-passcode-input">Passcode</label>
+        <div class="api-key-row">
+          <input type="password" id="trade-passcode-input" class="trade-passcode-input" inputmode="numeric" maxlength="4" pattern="[0-9]*" placeholder="4 digits (e.g. 1234)" autocomplete="off" />
+          <button id="trade-passcode-toggle" class="icon-btn" title="Show/hide passcode">👁</button>
+        </div>
+        <div id="trade-passcode-status" class="settings-hint"></div>
+        <button id="trade-passcode-save-btn" class="btn-primary" style="margin-top:10px;">Save passcode</button>
+        <button id="trade-passcode-remove-btn" class="btn-secondary" style="margin-top:6px;">Remove passcode</button>
+      </div>
+
+      <div class="settings-section">
+        <h3>📡 TradingView Webhook</h3>
+        <p class="settings-hint">Receive TradingView alerts directly in your journal.</p>
+        
+        <!-- State 1: No token -->
+        <div id="tv-token-setup" class="hidden">
+          <button id="tv-generate-token-btn" class="btn-primary">Set Up Webhook</button>
+        </div>
+        
+        <!-- State 2: Token active -->
+        <div id="tv-token-active" class="hidden">
+          <label>Webhook URL (paste into TradingView alert)</label>
+          <div class="tv-url-box" id="tv-webhook-url-box" style="display:flex;align-items:center;background:var(--surface-3);border:1px solid var(--border);border-radius:6px;padding:8px 12px;margin:8px 0;font-family:monospace;font-size:13px;word-break:break-all;">
+            <span id="tv-webhook-url-text" style="flex:1;"></span>
+            <button id="tv-token-reveal-btn" class="btn-small btn-secondary" style="margin-left:8px;">Reveal</button>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:12px;margin-bottom:20px;">
+            <button id="tv-copy-url-btn" class="btn-primary">Copy URL</button>
+            <button id="tv-regenerate-token-btn" class="btn-secondary">Regenerate Token</button>
+          </div>
+
+          <h4 style="margin-top:20px; margin-bottom:8px;">Telegram Push Integration</h4>
+          <p class="settings-hint">Sends push notifications directly to your Telegram chat or channel.</p>
+          <label for="settings-tg-token">Telegram Bot Token</label>
+          <input type="password" id="settings-tg-token" style="width:100%;margin-bottom:8px;" placeholder="e.g. 123456789:ABCdefGhI..." />
+          
+          <label for="settings-tg-chatid">Telegram Chat ID / Channel Username</label>
+          <input type="text" id="settings-tg-chatid" style="width:100%;margin-bottom:12px;" placeholder="e.g. -100123456789 or @mychannel" />
+          
+          <div style="display:flex; gap:8px; margin-bottom:20px; margin-top:8px;">
+            <button id="settings-tg-save-btn" class="btn-small" style="background:var(--grad-green); color:#04140A; border:none; flex:1; padding:10px 14px;">Save Telegram Config</button>
+            <button id="settings-tg-test-btn" class="btn-small" style="flex:1; padding:10px 14px;">Send Test Message</button>
+          </div>
+
+          <h4 style="margin-top:20px; margin-bottom:8px;">Sequence Tracking Settings</h4>
+          <label for="settings-seq-multiplier">Sequence Timeout Multiplier (times the timeframe)</label>
+          <input type="number" id="settings-seq-multiplier" min="1" max="100" style="width:100px;margin-bottom:12px;" value="6" />
+          <button id="settings-seq-save-btn" class="btn-small" style="background:var(--grad-green); color:#04140A; border:none; display:block; width:100%; padding:10px 14px; margin-top:4px;">Save Sequence Timeout</button>
+
+          <h4 style="margin-top:20px; margin-bottom:8px;">🔔 System & Push Notification Preferences</h4>
+          
+          <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:12px; background:var(--surface-2,#1a1a1a); border:1px solid var(--border,#333); border-radius:8px; padding:14px;">
+            <div>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <label class="toggle-switch">
+                  <input type="checkbox" id="settings-summary-notif-toggle" checked />
+                  <span></span>
+                </label>
+                <span style="font-size:13px; font-weight:600; color:var(--text,#fff);">New Summary & Level Updates ("HH:MM AM/PM &lt;Asset&gt; Summary synced")</span>
+              </div>
+              <p class="settings-hint" style="margin:4px 0 0 46px; font-size:11px;">Fires a browser pop-up notification (e.g. "08:30 PM Gold Summary synced") when fresh plans sync.</p>
+            </div>
+
+            <div>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <label class="toggle-switch">
+                  <input type="checkbox" id="settings-alert-notif-toggle" />
+                  <span></span>
+                </label>
+                <span style="font-size:13px; font-weight:600; color:var(--text,#fff);">TradingView & Live Signal Alerts</span>
+              </div>
+              <p class="settings-hint" style="margin:4px 0 0 46px; font-size:11px;">Fires system notifications for every incoming TradingView alert or private Telegram signal.</p>
+            </div>
+
+            <div>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <label class="toggle-switch">
+                  <input type="checkbox" id="settings-sequence-notif-toggle" checked />
+                  <span></span>
+                </label>
+                <span style="font-size:13px; font-weight:600; color:var(--text,#fff);">SMC Pattern & Sequence Rule Trigger Alerts</span>
+              </div>
+              <p class="settings-hint" style="margin:4px 0 0 46px; font-size:11px;">Fires system notifications and rich toasts when a multi-candle sequence completes.</p>
+            </div>
+
+            <div>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <label class="toggle-switch">
+                  <input type="checkbox" id="settings-copilot-notif-toggle" />
+                  <span></span>
+                </label>
+                <span style="font-size:13px; font-weight:600; color:var(--text,#fff);">AI Co-Pilot & System Run Alerts</span>
+              </div>
+              <p class="settings-hint" style="margin:4px 0 0 46px; font-size:11px;">Fires system notifications when AI Co-Pilot background analysis runs complete or find trade setups.</p>
+            </div>
+
+            <div style="margin-top:8px; border-top:1px solid var(--border,#333); padding-top:10px;">
+              <div style="display:flex; gap:8px; align-items:center;">
+                <button type="button" id="btn-test-webpush" class="btn-small btn-small-primary" style="flex:1; padding:8px 12px;">▶ Test Lock-Screen Push Notification</button>
+              </div>
+              <div id="webpush-status-badge" style="font-size:11px; font-family:var(--font-mono); margin-top:6px; color:var(--text-dim);">Status: Not tested</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="settings-section" id="telegram-scanner-settings-container">
+        <h3>📱 Telegram Private Channel Scanner (MTProto)</h3>
+        <p class="settings-hint">Configure Telegram Client credentials to automatically scan private groups/channels for trade alerts (e.g. Gold Buy / Gold Sell signals).</p>
+        
+        <label for="settings-tg-appid">Telegram App ID (API ID)</label>
+        <input type="text" id="settings-tg-appid" style="width:100%;margin-bottom:8px;" placeholder="31443675" value="31443675" />
+        
+        <label for="settings-tg-apphash">Telegram App Hash</label>
+        <div class="api-key-row" style="margin-bottom:8px;">
+          <input type="password" id="settings-tg-apphash" style="width:100%;" placeholder="d09c1517cf4c59650ab49378c357f870" value="d09c1517cf4c59650ab49378c357f870" autocomplete="off" />
+          <button id="settings-tg-apphash-toggle" class="icon-btn" title="Show/hide hash">👁</button>
+        </div>
+
+        <label for="settings-tg-private-channel">Private Channel Link / Invite</label>
+        <input type="text" id="settings-tg-private-channel" style="width:100%;margin-bottom:8px;" placeholder="https://telegram.me/+FypcEpb4LTkyYzY1" value="https://telegram.me/+FypcEpb4LTkyYzY1" />
+
+        <label for="settings-tg-filter-keywords">Filter / Search Strings (Comma separated)</label>
+        <input type="text" id="settings-tg-filter-keywords" style="width:100%;margin-bottom:12px;" placeholder="Gold Buy, Gold Sell, BUY, SELL, XAUUSD" value="Gold Buy, Gold Sell, BUY, SELL, XAUUSD" />
+
+        <div id="settings-tg-scanner-status" class="settings-hint" style="margin-bottom:8px;"></div>
+
+        <div style="display:flex; gap:8px;">
+          <button id="settings-tg-scanner-save-btn" class="btn-primary" style="flex:1;">Save Telegram Scanner Settings</button>
+        </div>
+      </div>
+
+      <div class="settings-section settings-section-signout">
+        <button id="settings-logout-btn" class="btn-secondary">Sign out</button>
+      </div>
+    </div>
+    <!-- ===== LEVELS VIEW ===== -->
+    <div id="view-levels" class="view hidden">
+        <!-- Asset Toggle -->
+        <div class="levels-asset-toolbar" id="levels-asset-toolbar">
+            <button id="btn-asset-nifty" class="btn-primary">📉 NIFTY</button>
+            <button id="btn-asset-sensex" class="btn-secondary">📊 SENSEX</button>
+            <button id="btn-asset-gold" class="btn-secondary">🪙 GOLD</button>
+            <button id="btn-asset-btc" class="btn-secondary">₿ BTC</button>
+            <button id="btn-asset-sp500" class="btn-secondary">🇺🇸 S&P 500</button>
+            <button id="btn-asset-eurusd" class="btn-secondary">💶 EUR/USD</button>
+        </div>
+        
+        <!-- Floating Live Price Widget -->
+        <div id="level-price-floater" class="hidden">
+            <div class="floater-header">
+                <span class="floater-title" id="floater-title-text">Nifty Live</span>
+                <button type="button" id="btn-toggle-floater" class="btn-close-floater">−</button>
+            </div>
+            <div class="floater-body">
+                <span id="floater-price-val">--</span>
+            </div>
+        </div>
+
+        <div class="layout-wrapper-levels">
+            <!-- LEFT COLUMN: Form and List -->
+            <div class="left-col">
+                <!-- TRADINGVIEW CHART PANEL -->
+                <div class="panel" id="tv-chart-panel" style="margin-bottom: 1.5rem;">
+                    <h2 class="collapsible-header" id="tv-chart-header">
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <span>Live Chart</span>
+                            <a id="tv-external-link" href="nifty_interactive_chart.html" target="_blank" style="font-size: 0.8rem; color: var(--accent); text-decoration: none; background: rgba(0,0,0,0.2); padding: 2px 8px; border-radius: 4px; border: 1px solid var(--border);" onclick="openInteractiveChart(this.href, '📊 Interactive Chart', event); return false;" title="Open Interactive Level Chart">↗ Web</a>
+                            <a id="tv-calc-link" href="vantage_position_calculator.html" target="_blank" style="font-size: 0.8rem; color: #fbbf24; text-decoration: none; background: rgba(245,158,11,0.15); padding: 2px 8px; border-radius: 4px; border: 1px solid rgba(245,158,11,0.4);" onclick="openVantagePositionCalculator(event); return false;" title="Open Vantage Position Size Calculator">🧮 Sizer</a>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <button type="button" class="maximize-btn" title="Maximize Panel" onclick="toggleMaximizePanel(this, event)">⛶</button>
+                            <span class="toggle-icon" id="tv-chart-icon">▶</span>
+                        </div>
+                    </h2>
+                    <div id="tv-chart-body" class="collapsible-body" style="display:none; height: 550px; padding: 0.5rem;">
+                        <div id="tv_chart_container" style="width: 100%; height: 100%; border-radius: 8px;"></div>
+                    </div>
+                </div>
+
+                <!-- EOD PERFORMANCE SCORECARD PANEL (Always visible) -->
+                <div class="panel">
+                    <div class="level-scorecard-panel" id="level-scorecard-panel" style="margin-top:0;">
+                        <div class="level-scorecard-header">
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <span style="font-size:1.15rem;">📊</span>
+                                <h3 style="margin:0; font-size:1rem; font-weight:700;">EOD Forecast Scorecard (Worked : Failed)</h3>
+                            </div>
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <button type="button" id="btn-scorecard-reset" class="btn-scorecard-reset" title="Reset all cumulative historical prediction stats">Reset Stats</button>
+                                <div class="scorecard-stats-pill" id="scorecard-total-pill">
+                                    Worked:Failed: <b id="scorecard-overall-ratio" style="color:var(--text); margin:0 4px;">0:0</b> (<span id="scorecard-overall-winrate" style="color:var(--success); font-weight:bold;">0%</span>)
+                                </div>
+                            </div>
+                        </div>
+                        <div class="scorecard-table-wrap">
+                            <table class="scorecard-table">
+                                <thead>
+                                    <tr>
+                                        <th>Source / Channel</th>
+                                        <th>Worked (W)</th>
+                                        <th>Failed (F)</th>
+                                        <th>W : F Ratio</th>
+                                        <th>Win Rate %</th>
+                                        <th class="th-muted">NA / Ignored</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="scorecard-tbody">
+                                    <!-- Dynamically generated rows -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI TRADE DECISIONS LOG PANEL (Default Collapsed) -->
+                <div class="panel" id="ai-trade-decisions-panel">
+                    <h2 class="collapsible-header" id="ai-decisions-header">
+                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                            <span>🤖 AI Trade Decisions Log</span>
+                            <span id="ai-decisions-count-badge" style="font-size:0.75rem; padding:2px 8px; border-radius:12px; background:var(--surface-2); border:1px solid var(--border); color:var(--text-dim); font-family:'JetBrains Mono', monospace; font-weight:600;">0 runs</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                            <div class="scorecard-stats-pill" id="ai-decisions-summary-pill" style="font-size:0.74rem; padding:3px 9px;">
+                                YES TP:SL: <b id="ai-decisions-tpsl-ratio" style="color:var(--text); margin:0 3px;">0:0</b> | Net Pts: <b id="ai-decisions-net-pts" style="color:var(--success); font-family:'JetBrains Mono', monospace;">+0.0</b>
+                            </div>
+                            <button type="button" id="btn-ai-decisions-scan" style="background:rgba(139,92,246,0.16); border:1px solid rgba(139,92,246,0.45); color:#c084fc; padding:4px 9px; border-radius:4px; font-size:0.73rem; font-weight:600; cursor:pointer;" title="Scan today's 5M candles for 1st directional close & 30m+ cooldown triggers">⚡ Scan 5M Closes</button>
+                            <button type="button" id="btn-ai-decisions-clear" style="background:transparent; border:1px solid var(--border); color:var(--text-dim); padding:4px 8px; border-radius:4px; font-size:0.72rem; cursor:pointer;" title="Clear logged AI trade decisions">Clear</button>
+                            <span class="toggle-icon" id="ai-decisions-toggle-icon">▶</span>
+                        </div>
+                    </h2>
+
+                    <div id="ai-decisions-body" class="collapsible-body" style="display:none;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid var(--border);">
+                            <div style="font-size:0.76rem; color:var(--text-dim);">
+                                Triggers on <b>1st 5M close</b> (above Buy / below Sell) or after <b id="ai-cooldown-label">30m</b> cooldown • Min <b id="ai-min-rr-label">1:2.0</b> R:R filter • Marks <b>TP</b> as soon as <b>TP1</b> is hit.
+                            </div>
+                            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                                <select id="filter-ai-decision" style="background:var(--surface-2); border:1px solid var(--border); color:var(--text); padding:4px 8px; border-radius:4px; font-size:0.75rem; cursor:pointer;">
+                                    <option value="ALL">All Decisions (YES &amp; NO)</option>
+                                    <option value="YES">✅ YES (Taken Trades)</option>
+                                    <option value="NO">⛔ NO (Filtered / Skipped)</option>
+                                    <option value="TP">🎯 Outcome: TP</option>
+                                    <option value="SL">🛑 Outcome: SL</option>
+                                    <option value="PENDING">⏳ Outcome: PENDING</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="scorecard-table-wrap" style="overflow-x:auto;">
+                            <table class="scorecard-table" id="ai-decisions-table">
+                                <thead>
+                                    <tr>
+                                        <th>Time / Level</th>
+                                        <th>Trade Decision</th>
+                                        <th>Type</th>
+                                        <th>Outcome (TP1 / SL)</th>
+                                        <th>Points Captured / Lost</th>
+                                        <th style="text-align:left; min-width:240px;">Logic Behind Decision</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="ai-decisions-tbody">
+                                    <tr>
+                                        <td colspan="6" style="text-align:center; color:var(--text-dim); padding:1.25rem;">
+                                            No 5M level close AI evaluations logged yet. Keep the chart open during market hours or click <b>⚡ Scan 5M Closes</b> to evaluate today's session.
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div id="ai-decisions-pagination" style="display:none; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-top:10px; padding-top:8px; border-top:1px solid var(--border); font-size:0.75rem; color:var(--text-dim);">
+                            <span id="ai-decisions-page-info">Showing 1–8 of 0</span>
+                            <div style="display:flex; align-items:center; gap:6px;">
+                                <button type="button" id="btn-ai-page-prev" class="btn-secondary" style="padding:3px 10px; font-size:0.74rem; cursor:pointer;">◀ Prev</button>
+                                <span id="ai-decisions-page-num" style="font-weight:600; color:var(--text);">Page 1 / 1</span>
+                                <button type="button" id="btn-ai-page-next" class="btn-secondary" style="padding:3px 10px; font-size:0.74rem; cursor:pointer;">Next ▶</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MAPPED LEVELS PANEL -->
+                <div class="panel">
+                    <h2 class="collapsible-header" id="levels-list-header">
+                        <span>Mapped Levels</span>
+                        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                            <input type="file" id="inp-level-upload" accept=".json" style="display:none;">
+                            <button id="btn-level-sync" style="background:transparent; border:1px solid var(--border); color:var(--text); padding:4px 8px; border-radius:4px; font-size:0.75rem; cursor:pointer;" title="Sync latest levels from daily plan">🔄 Sync Plan</button>
+                            <button id="btn-level-upload" style="background:transparent; border:1px solid var(--border); color:var(--text); padding:4px 8px; border-radius:4px; font-size:0.75rem; cursor:pointer;">Upload JSON</button>
+                            <button id="btn-level-clear" style="background:transparent; border:1px solid var(--border); color:var(--text); padding:4px 8px; border-radius:4px; font-size:0.75rem; cursor:pointer;">Clear All</button>
+                            <select id="filter-level-source" style="background:var(--surface-2); border:1px solid var(--border); color:var(--text); padding:4px 8px; border-radius:4px; font-size:0.75rem; cursor:pointer;" title="Filter by source">
+                                <option value="">All Sources</option>
+                            </select>
+                            <span id="level-count" style="font-size: 0.9rem; color: var(--text-dim); font-weight: normal;">0 Levels</span>
+                            <span class="toggle-icon">▶</span>
+                        </div>
+                    </h2>
+                    
+                    <div id="levels-list-body" class="collapsible-body" style="display:none;">
+                        <div class="levels-container" id="levels-list">
+                            <div class="empty-state-levels" id="levels-empty-state">
+                                No levels mapped yet. Add a level above to build your trade plan.
+                            </div>
+                            <!-- Cards injected here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INPUT PANEL -->
+                <div class="panel">
+                    <h2 class="collapsible-header" id="levels-form-header">
+                        <span>Plan a Trade</span>
+                        <span class="toggle-icon">▶</span>
+                    </h2>
+                    
+                    <div id="levels-form-body" class="collapsible-body" style="display:none;">
+                        <div class="form-grid" style="grid-template-columns: 1fr 1.2fr 1fr;">
+                            <div class="input-group">
+                                <label>Source / Channel</label>
+                                <input type="text" id="inp-level-source" placeholder="e.g. BT, SM, CETA, AK" value="BT">
+                                <div class="behavior-tags" id="level-source-tags" style="margin-top: 0.2rem;">
+                                    <button class="tag-btn level-source-btn active" data-val="BT">BT</button>
+                                    <button class="tag-btn level-source-btn" data-val="SM">SM</button>
+                                    <button class="tag-btn level-source-btn" data-val="CETA">CETA</button>
+                                    <button class="tag-btn level-source-btn" data-val="AK">AK</button>
+                                    <button class="tag-btn level-source-btn" data-val="PR">PR</button>
+                                    <button class="tag-btn level-source-btn" data-val="AT">AT</button>
+                                    <button class="tag-btn level-source-btn" data-val="Self">Self</button>
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label>Key Price Level / Zone</label>
+                                <input type="text" id="inp-level-price" placeholder="e.g. 24052 or 23891-24010">
+                                <div class="behavior-tags" style="margin-top: 0.2rem;">
+                                    <button class="tag-btn level-quick-btn" data-val="PDH">PDH</button>
+                                    <button class="tag-btn level-quick-btn" data-val="PDL">PDL</button>
+                                    <button class="tag-btn level-quick-btn" data-val="PDC">PDC</button>
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label>Bias / Direction</label>
+                                <select id="inp-level-bias">
+                                    <option value="bullish">Bullish (Long)</option>
+                                    <option value="bearish">Bearish (Short)</option>
+                                    <option value="neutral">Neutral (Wait & See)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="input-group" style="margin-bottom: 1.5rem;">
+                            <label>Expected Behavior at Level</label>
+                            <div class="behavior-tags" id="behavior-tags">
+                                <button class="tag-btn level-behavior-btn" data-val="Gap Up / Continuation">Gap Up / Cont.</button>
+                                <button class="tag-btn level-behavior-btn" data-val="Gap Down / Flush">Gap Down / Flush</button>
+                                <button class="tag-btn level-behavior-btn" data-val="Sweep & Reversal">Sweep & Reversal</button>
+                                <button class="tag-btn level-behavior-btn" data-val="Consolidation Box">Consolidate</button>
+                            </div>
+                            <input type="text" id="inp-level-behavior" placeholder="Type custom behavior description..." style="margin-top: 0.75rem;">
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label>Target (TP)</label>
+                                <input type="text" id="inp-level-tp" placeholder="e.g. T1:24200, T2:24350">
+                            </div>
+                            <div class="input-group">
+                                <label>Stop Loss (SL)</label>
+                                <input type="text" id="inp-level-sl" placeholder="e.g. PDC or 23940">
+                            </div>
+                        </div>
+
+                        <button id="btn-level-add" class="btn-add">+ Add Level to Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Summary & Visual Chart Map -->
+            <div class="right-col">
+                <!-- MARKET SUMMARY PANEL -->
+                <div class="panel" id="levels-summary-panel" style="display: none; margin-bottom: 1.5rem;">
+                    <h2 class="collapsible-header" id="levels-summary-header">
+                        <span>Market Summary</span>
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <button type="button" class="maximize-btn" title="Maximize Panel" onclick="toggleMaximizePanel(this, event)">⛶</button>
+                            <span class="toggle-icon">▼</span>
+                        </div>
+                    </h2>
+                    <div id="levels-summary-body" class="collapsible-body" style="display:block;">
+                        <!-- Summaries injected here -->
+                    </div>
+                </div>
+
+                <div class="panel chart-wrapper" id="visual-chart-panel">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <h2 style="margin: 0; font-size: 1.15rem; font-weight: 600;">Visual Chart Map</h2>
+                            <button type="button" class="maximize-btn" title="Maximize Panel" onclick="toggleMaximizePanel(this, event)">⛶</button>
+                        </div>
+                        <div id="chart-view-toggle-container" style="display: flex; align-items: center; gap: 6px;"></div>
+                    </div>
+                    <p id="chart-subtitle" style="margin: 0.25rem 0 1.25rem 0; color: var(--text-dim); font-size: 0.85rem;">Levels automatically plot here in sequence.</p>
+                    
+                    <div id="visual-chart-area">
+                        <div class="empty-state-levels" id="chart-empty">Add numeric price levels to see the visual map.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Toolbar: 5m Candle Reaction Checker -->
+        <div class="level-analysis-toolbar" style="margin-top: 1rem;">
+            <div class="level-analysis-left">
+                <span class="level-toolbar-icon">⚡</span>
+                <span class="level-toolbar-title">Intraday 5m Reaction Analysis</span>
+                <div class="level-date-picker-wrap">
+                    <label for="inp-level-date">Date:</label>
+                    <input type="date" id="inp-level-date" class="level-date-input" />
+                </div>
+            </div>
+            <div class="level-analysis-right" style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <button id="btn-live-alerts" class="btn-live-alerts off" type="button" title="Enable background listener for real-time Entry/Exit pop-ups">
+                    <span class="btn-icon">🔴</span> Live Alerts Off
+                </button>
+                <button id="btn-level-analyze" class="btn-level-analyze" type="button">
+                    <span class="btn-icon">🔍</span> Check First Candle In/Out
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ===== AI CO-PILOT & ML DASHBOARD VIEW ===== -->
+    <div id="view-aico-pilot" class="view hidden">
+      <div class="copilot-container" style="max-width: 1400px; margin: 0 auto; padding: 1.5rem 1rem;">
+        
+        <!-- Header Controls -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 12px;">
+          <div>
+            <h1 style="font-size: 1.35rem; font-weight: 700; color: #f8fafc; margin: 0;">🤖 AI 15M Co-Pilot & ML Outcome Matrix</h1>
+            <p style="margin: 0.2rem 0 0 0; font-size: 0.82rem; color: #94a3b8;">Real-time Multi-Asset Self-Learning System • NIFTY & XAU/USD (Gold)</p>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+            <!-- Browser/System Notification Toggle -->
+            <label style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #cbd5e1; cursor: pointer; background: rgba(0,0,0,0.3); padding: 5px 10px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+              <input type="checkbox" id="copilot-notif-toggle" style="accent-color: #38bdf8; cursor: pointer;" onchange="toggleCopilotNotifications(this.checked)">
+              <span>🔔 System Alerts</span>
+            </label>
+
+            <!-- Telegram Push Toggle -->
+            <label style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: #cbd5e1; cursor: pointer; background: rgba(0,0,0,0.3); padding: 5px 10px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+              <input type="checkbox" id="copilot-tg-toggle" style="accent-color: #34d399; cursor: pointer;" onchange="toggleCopilotTelegram(this.checked)">
+              <span>✈️ Telegram Push</span>
+            </label>
+
+            <div class="tabs-wrap" style="display: inline-flex; background: rgba(0,0,0,0.3); padding: 3px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08);">
+              <button class="main-tab active" id="copilot-tab-nifty" style="padding: 6px 14px; font-size: 12px;" onclick="switchCopilotAsset('nifty')">📈 NIFTY 50</button>
+              <button class="main-tab" id="copilot-tab-gold" style="padding: 6px 14px; font-size: 12px; color: #fbbf24;" onclick="switchCopilotAsset('gold')">🪙 GOLD (XAU/USD)</button>
+            </div>
+            <button class="btn-small" style="padding: 6px 12px; font-size: 12px;" onclick="renderAICoPilot()">↻ Refresh View</button>
+          </div>
+        </div>
+
+        <!-- Metric Cards -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 1.5rem;">
+          <div class="panel" style="padding: 14px 18px; background: #0f172a; border: 1px solid #1e293b; border-radius: 10px;">
+            <div style="font-size: 11px; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.5px;">Total Predictions Logged</div>
+            <div id="copilot-stat-total" style="font-size: 1.5rem; font-weight: 700; color: #f8fafc; margin-top: 4px;">--</div>
+          </div>
+          <div class="panel" style="padding: 14px 18px; background: #0f172a; border: 1px solid #1e293b; border-radius: 10px;">
+            <div style="font-size: 11px; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.5px;">Resolved Actionable Trades</div>
+            <div id="copilot-stat-resolved" style="font-size: 1.5rem; font-weight: 700; color: #38bdf8; margin-top: 4px;">--</div>
+          </div>
+          <div class="panel" style="padding: 14px 18px; background: #0f172a; border: 1px solid #1e293b; border-radius: 10px;">
+            <div style="font-size: 11px; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.5px;">Historical Baseline WR</div>
+            <div id="copilot-stat-winrate" style="font-size: 1.5rem; font-weight: 700; color: #34d399; margin-top: 4px;">--</div>
+          </div>
+          <div class="panel" style="padding: 14px 18px; background: #0f172a; border: 1px solid #1e293b; border-radius: 10px;">
+            <div style="font-size: 11px; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.5px;">Avg ML Model Confidence</div>
+            <div id="copilot-stat-mlconf" style="font-size: 1.5rem; font-weight: 700; color: #818cf8; margin-top: 4px;">--</div>
+          </div>
+        </div>
+
+        <!-- Coherence Matrix Card -->
+        <div class="panel" style="background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; overflow: hidden; margin-bottom: 1.5rem;">
+          <div style="padding: 12px 18px; border-bottom: 1px solid #1e293b; display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.01);">
+            <h3 id="copilot-coherence-title" style="margin: 0; font-size: 13px; font-weight: 600; color: #f8fafc;">📊 AI vs ML Coherence Analytics Matrix</h3>
+            <span style="font-size: 11px; color: #34d399; font-weight: 600;">⚡ EOD Auto-Calibrated Matrix</span>
+          </div>
+          <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 12px; text-align: left;">
+              <thead>
+                <tr style="background: #0b1120; border-bottom: 1px solid #1e293b;">
+                  <th style="padding: 10px 14px; font-weight: 600; color: #94a3b8; text-transform: uppercase; font-size: 11px;">Coherence Tier</th>
+                  <th style="padding: 10px 14px; font-weight: 600; color: #94a3b8; text-transform: uppercase; font-size: 11px;">Trigger Condition</th>
+                  <th style="padding: 10px 14px; font-weight: 600; color: #94a3b8; text-transform: uppercase; font-size: 11px;">Role & Profile</th>
+                  <th style="padding: 10px 14px; font-weight: 600; color: #94a3b8; text-transform: uppercase; font-size: 11px;">Sample Trades</th>
+                  <th style="padding: 10px 14px; font-weight: 600; color: #94a3b8; text-transform: uppercase; font-size: 11px;">Win Rate</th>
+                  <th style="padding: 10px 14px; font-weight: 600; color: #94a3b8; text-transform: uppercase; font-size: 11px;">Net PnL Pts</th>
+                  <th style="padding: 10px 14px; font-weight: 600; color: #94a3b8; text-transform: uppercase; font-size: 11px;">Profit Factor</th>
+                </tr>
+              </thead>
+              <tbody id="copilot-coherence-body">
+                <!-- Populated by JavaScript -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Workspace 2-Column Split -->
+        <div style="display: grid; grid-template-columns: 1fr 440px; gap: 16px; align-items: start;">
+          
+          <!-- Table Ledger -->
+          <div class="panel" style="background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; overflow: hidden;">
+            <div style="padding: 12px 18px; border-bottom: 1px solid #1e293b; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+              <div>
+                <h3 id="copilot-table-title" style="margin: 0; font-size: 13px; font-weight: 600; color: #f8fafc; display: inline-block;">Actionable Trades Ledger</h3>
+                <span id="copilot-table-subtitle" style="font-size: 11px; color: #34d399; margin-left: 8px;">⚡ Showing Only Actionable Setups</span>
+              </div>
+              <div style="display: flex; gap: 6px;">
+                <button id="copilot-filter-high" class="main-tab active" style="padding: 4px 10px; font-size: 11px;" onclick="setCopilotFilter('high')">🔥 High Conviction Only</button>
+                <button id="copilot-filter-all" class="main-tab" style="padding: 4px 10px; font-size: 11px;" onclick="setCopilotFilter('all')">📋 All Actionable</button>
+              </div>
+            </div>
+
+            <div style="overflow-x: auto; max-height: 600px;">
+              <table style="width: 100%; border-collapse: collapse; font-size: 12px; text-align: left;">
+                <thead>
+                  <tr style="background: #0b1120; border-bottom: 1px solid #1e293b; position: sticky; top: 0; z-index: 2;">
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">Date / Time</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">Action</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">Spot</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">SL</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">TP</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">R:R</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">AI Conf</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">ML Conf</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">Analytical WR</th>
+                    <th style="padding: 10px 12px; font-weight: 600; color: #94a3b8; font-size: 11px; text-transform: uppercase;">Outcome</th>
+                  </tr>
+                </thead>
+                <tbody id="copilot-ledger-body">
+                  <!-- Populated by JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Confluence Inspector -->
+          <div class="panel" style="background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; overflow: hidden; position: sticky; top: 1rem;">
+            <div style="padding: 12px 18px; border-bottom: 1px solid #1e293b; display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.01);">
+              <h3 style="margin: 0; font-size: 13px; font-weight: 600; color: #f8fafc;">🔍 Setup & Confluence Inspector</h3>
+              <span id="copilot-inspector-tag" style="font-size: 11px; color: #94a3b8; font-family: monospace;"></span>
+            </div>
+            <div id="copilot-inspector-content" style="padding: 16px; font-size: 12.5px; line-height: 1.6; color: #cbd5e1; max-height: 550px; overflow-y: auto;">
+              <p style="color: #64748b; text-align: center; margin-top: 50px;">Select any trade row from the table to view the 15M candle anatomy, structure, and confluence indicators.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  <!-- ===================== JOURNAL TRADE MODAL (Create/Edit T1) ===================== -->
+  <div id="journal-trade-modal" class="modal-overlay hidden">
+    <div class="modal" style="max-width: 650px;">
+      <div class="modal-header">
+        <h2 id="journal-trade-modal-title">New Trade Entry</h2>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <button type="button" id="journal-trade-bookmark-toggle" class="journal-bookmark-btn" title="Bookmark this trade">☆</button>
+          <button class="icon-btn" id="journal-trade-modal-close" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="journal-trade-modal-body">
+        <div style="font-size:12px; color:var(--text-dim); margin-bottom:10px;">
+          Trading Day: <b id="journal-trade-modal-date" style="color:var(--text);"></b> (IST)
+        </div>
+
+        <!-- Free text WYSIWYG editor -->
+        <label>Trade Notes / Execution & Psychology</label>
+        <div class="wysiwyg-container">
+          <div class="wysiwyg-toolbar" id="journal-wysiwyg-toolbar">
+            <button type="button" class="wysiwyg-tool-btn" data-command="bold" title="Bold (Ctrl+B)"><b>B</b></button>
+            <button type="button" class="wysiwyg-tool-btn" data-command="italic" title="Italic (Ctrl+I)"><i>I</i></button>
+            <button type="button" class="wysiwyg-tool-btn" data-command="underline" title="Underline (Ctrl+U)"><u>U</u></button>
+            <div class="wysiwyg-divider"></div>
+            <button type="button" class="wysiwyg-tool-btn" data-command="insertUnorderedList" title="Bullet List">• ≡</button>
+            <button type="button" class="wysiwyg-tool-btn" data-command="insertOrderedList" title="Numbered List">1. ≡</button>
+            <div class="wysiwyg-divider"></div>
+            <button type="button" class="wysiwyg-tool-btn" data-command="removeFormat" title="Clear Formatting">⌫</button>
+          </div>
+          <div class="wysiwyg-editor" id="journal-trade-text-editor" contenteditable="true" data-placeholder="Enter trade execution details, emotion/psychology, lessons learned..."></div>
+        </div>
+
+        <!-- Chart Links (Multiple Allowed) -->
+        <label>Chart Links (TradingView / Snapshot, multiple allowed)</label>
+        <div style="display:flex; gap:8px; margin-bottom:6px;">
+          <input type="url" id="journal-trade-chart-input" placeholder="Paste TradingView or chart link and tap Add" style="flex:1;" />
+          <button type="button" id="journal-trade-chart-add-btn" class="btn-small btn-small-primary">+ Add Link</button>
+        </div>
+        <div id="journal-trade-charts-list" class="journal-trade-charts-list" style="margin-bottom:12px; display:flex; flex-direction:column; gap:8px;"></div>
+
+        <!-- Images (Paste / Upload) -->
+        <label>Trade Images / Screenshots (Paste Ctrl+V or upload)</label>
+        <div class="il-image-zone" id="journal-trade-image-zone">
+          <input type="file" id="journal-trade-image-file" accept="image/*" multiple />
+          <p class="il-image-hint">Tap to select, drag & drop, or paste (Ctrl+V)</p>
+        </div>
+        <div class="il-image-grid" id="journal-trade-image-grid" style="margin-bottom:14px;"></div>
+
+        <!-- Strategy Tags (S1) -->
+        <div class="trade-tag-group">
+          <label>Strategy Tags (S)</label>
+          <div class="trade-tag-select-row">
+            <select id="journal-trade-strategy-select" style="flex:1;">
+              <option value="">-- Select Strategy --</option>
+            </select>
+            <button type="button" id="journal-trade-add-strategy-btn" class="btn-small">+ Add</button>
+            <button type="button" id="journal-trade-new-strategy-btn" class="btn-small btn-small-primary" title="Create new strategy in Dashboard">+ New</button>
+          </div>
+          <div id="journal-trade-strategy-chips" class="trade-tag-chips-wrap"></div>
+        </div>
+
+        <!-- Concept Tags (C1) -->
+        <div class="trade-tag-group">
+          <label>Concept Tags (C)</label>
+          <div class="trade-tag-select-row">
+            <select id="journal-trade-concept-select" style="flex:1;">
+              <option value="">-- Select Concept --</option>
+            </select>
+            <button type="button" id="journal-trade-add-concept-btn" class="btn-small">+ Add</button>
+            <button type="button" id="journal-trade-new-concept-btn" class="btn-small btn-small-primary" title="Create new concept in Dashboard">+ New</button>
+          </div>
+          <div id="journal-trade-concept-chips" class="trade-tag-chips-wrap"></div>
+        </div>
+
+        <!-- Mistake Tags (M1) -->
+        <div class="trade-tag-group">
+          <label>Mistake Tags (M)</label>
+          <div class="trade-tag-select-row">
+            <select id="journal-trade-mistake-select" style="flex:1;">
+              <option value="">-- Select Mistake --</option>
+            </select>
+            <button type="button" id="journal-trade-add-mistake-btn" class="btn-small">+ Add</button>
+            <button type="button" id="journal-trade-new-mistake-btn" class="btn-small btn-small-primary" title="Create new mistake in Dashboard">+ New</button>
+          </div>
+          <div id="journal-trade-mistake-chips" class="trade-tag-chips-wrap"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="journal-trade-delete-btn" class="btn-danger hidden">Delete</button>
+        <div class="modal-footer-right">
+          <button id="journal-trade-cancel-btn" class="btn-secondary">Cancel</button>
+          <button id="journal-trade-save-btn" class="btn-primary">Save Trade</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== GOOGLE DOC VIEWER MODAL ===================== -->
+  <div id="doc-viewer-modal" class="modal-overlay hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="doc-viewer-title">Strategy Document</h2>
+        <div class="doc-viewer-header-actions">
+          <button type="button" id="doc-viewer-ext-link-btn" class="doc-ext-link-btn">Open in Google Docs ↗</button>
+          <button class="icon-btn" id="doc-viewer-close" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <iframe id="doc-viewer-iframe" src="" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== OBSERVATION MODAL (Create/Edit) ===================== -->
+  <div id="obs-modal" class="modal-overlay hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="obs-modal-title">New Observation</h2>
+        <button class="icon-btn" id="obs-modal-close" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-body" id="obs-modal-body">
+        <!-- One or more .obs-entry blocks injected here -->
+      </div>
+
+      <div class="modal-footer">
+        <button id="obs-delete-btn" class="btn-danger hidden">Delete</button>
+        <button id="obs-archive-btn" class="btn-secondary hidden">Archive</button>
+        <div class="modal-footer-right">
+          <button id="obs-add-another-btn" class="btn-secondary hidden">+ Add another</button>
+          <button id="obs-cancel-btn" class="btn-secondary">Cancel</button>
+          <button id="obs-save-btn" class="btn-primary">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Template for a single observation entry within the modal -->
+  <template id="obs-entry-template">
+    <div class="obs-entry">
+      <div class="obs-entry-header hidden">
+        <span class="obs-entry-title"></span>
+        <button type="button" class="obs-entry-remove icon-btn" aria-label="Remove this observation">✕</button>
+      </div>
+
+      <div class="suggestion-banner hidden">
+        <span class="suggestion-text"></span>
+        <div class="suggestion-actions">
+          <button type="button" class="suggestion-accept btn-small btn-small-primary">Accept</button>
+          <button type="button" class="suggestion-dismiss btn-small">Dismiss</button>
+        </div>
+      </div>
+
+      <!-- Entry Type Radios -->
+      <label style="font-weight:600; margin-bottom:6px; display:block;">Entry Type</label>
+      <div class="obs-type-radio-group">
+        <label class="obs-type-chip active">
+          <input type="radio" name="obs-entry-type" value="default" checked />
+          <span>Default</span>
+        </label>
+        <label class="obs-type-chip">
+          <input type="radio" name="obs-entry-type" value="strategy" />
+          <span>Strategy</span>
+        </label>
+        <label class="obs-type-chip">
+          <input type="radio" name="obs-entry-type" value="concept" />
+          <span>Concept</span>
+        </label>
+        <label class="obs-type-chip">
+          <input type="radio" name="obs-entry-type" value="mistake" />
+          <span>Mistakes</span>
+        </label>
+      </div>
+
+      <!-- Conditional Name field (for Strategy, Concept, Mistake) -->
+      <div class="obs-name-row obs-conditional-row hidden">
+        <label class="obs-name-label" style="font-weight:600; display:block; margin-bottom:4px;">Identifier / Name <span style="color:#ef4444;">*</span></label>
+        <input type="text" class="obs-name-input" placeholder="e.g. S1_ORB_Breakout, C1_Fib_Levels, M1_Chasing" />
+      </div>
+
+      <!-- Strategy Specific Google Doc Link -->
+      <div class="obs-doc-row obs-conditional-row hidden">
+        <label style="font-weight:600; display:block; margin-bottom:4px;">Strategy Google Doc Link</label>
+        <div style="display:flex; gap:8px;">
+          <input type="url" class="obs-doc-input" placeholder="https://docs.google.com/document/d/..." style="flex:1;" />
+          <button type="button" class="btn-small obs-doc-preview-btn">Preview Doc</button>
+        </div>
+      </div>
+
+      <label>Observation / Notes</label>
+      <textarea class="obs-text" rows="5" placeholder="What did you notice today?"></textarea>
+
+      <label>Web links (optional, multiple allowed)</label>
+      <div class="obs-links-add-row">
+        <input type="url" class="obs-link-input" placeholder="https://..." />
+        <button type="button" class="btn-small btn-small-primary obs-link-add-btn">Add</button>
+      </div>
+      <div class="obs-links-list"></div>
+      <p class="paste-hint">📁 Google Drive, TradingView, Instagram Reels & YouTube video/shorts links will show playable embeds automatically</p>
+
+      <label>Images (optional, multiple allowed)</label>
+      <div class="il-image-zone obs-image-zone">
+        <input type="file" class="obs-image-file" accept="image/*" multiple />
+        <p class="il-image-hint">Tap to select, drag & drop, or paste (Ctrl+V)</p>
+      </div>
+      <div class="il-image-grid obs-image-grid"></div>
+      <label class="checkbox-row">
+        <input type="checkbox" class="obs-image-pending" />
+        <span>Add image later (mark as pending)</span>
+      </label>
+
+      <label>Tags (comma separated)</label>
+      <div class="tag-autocomplete-wrapper">
+        <input type="text" class="obs-tags" placeholder="e.g. fomo, breakout, discipline" autocomplete="off" />
+        <div class="tag-autocomplete-dropdown hidden"></div>
+      </div>
+
+      <label>Folder</label>
+      <select class="obs-folder"></select>
+
+      <label>Priority</label>
+      <select class="obs-priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+    </div>
+  </template>
+
+  <!-- ===================== PRE-TRADE CHECKLIST POPUP ===================== -->
+  <div id="checklist-modal" class="modal-overlay hidden">
+    <div class="modal checklist-modal">
+      <div class="modal-header">
+        <div class="checklist-header-left">
+          <h2 id="checklist-modal-title">Pre-Trade Check</h2>
+          <select id="checklist-picker" class="checklist-picker"></select>
+        </div>
+        <button class="icon-btn" id="checklist-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="checklist-items-body">
+        <!-- items injected dynamically -->
+      </div>
+      <div class="checklist-score-bar" id="checklist-score-bar">
+        <div class="checklist-score-fill-wrap">
+          <div class="checklist-score-fill" id="checklist-score-fill"></div>
+        </div>
+        <span id="checklist-score-text">0 / 0 passed</span>
+      </div>
+      <div class="modal-footer">
+        <button id="checklist-reset-btn" class="btn-secondary">Reset</button>
+        <div class="modal-footer-right">
+          <button id="checklist-log-btn" class="btn-primary">Log result</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CHECKLIST RESULT / LOG MODAL ===================== -->
+  <div id="checklist-result-modal" class="modal-overlay hidden">
+    <div class="modal small">
+      <div class="modal-header">
+        <h2>Log Checklist Run</h2>
+        <button class="icon-btn" id="cl-result-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="cl-result-summary" class="cl-result-summary"></div>
+
+        <label for="cl-outcome">Trade Outcome</label>
+        <select id="cl-outcome">
+          <option value="">— Select outcome —</option>
+          <option value="W">W — Win</option>
+          <option value="L">L — Loss</option>
+          <option value="CTC">CTC — Cut to Cost</option>
+        </select>
+
+        <div class="cl-analysis-grid">
+          <div>
+            <label for="cl-pre-trade">Pre-Trade Analysis</label>
+            <textarea id="cl-pre-trade" rows="4" placeholder="Setup, reasoning, plan before entering…"></textarea>
+          </div>
+          <div>
+            <label for="cl-post-trade">Post-Trade Analysis</label>
+            <textarea id="cl-post-trade" rows="4" placeholder="What happened, what you learned…"></textarea>
+          </div>
+        </div>
+
+        <label>Chart Image (optional)</label>
+        <div class="image-input-row">
+          <input type="file" id="cl-chart-image" accept="image/*" />
+          <p class="paste-hint">📋 Tip: paste an image here with Ctrl+V</p>
+          <div id="cl-chart-preview" class="image-preview hidden">
+            <img id="cl-chart-preview-img" alt="Chart" />
+            <button type="button" id="cl-chart-remove" class="img-remove-btn">✕</button>
+          </div>
+        </div>
+
+        <label for="cl-link-trade">Link to Trade Log entry (optional)</label>
+        <select id="cl-link-trade">
+          <option value="">— Not linked —</option>
+        </select>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-right">
+          <button id="cl-result-dismiss" class="btn-secondary">Dismiss</button>
+          <button id="cl-result-save" class="btn-primary">Save log</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== COPY-TO-FOLDER MODAL ===================== -->
+  <div id="copy-modal" class="modal-overlay hidden">
+    <div class="modal small">
+      <div class="modal-header">
+        <h2>Copy to folder</h2>
+        <button class="icon-btn" id="copy-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <label for="copy-folder-select">Folder</label>
+        <select id="copy-folder-select"></select>
+
+        <label for="copy-priority-select">Priority in this folder</label>
+        <select id="copy-priority-select">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-right">
+          <button id="copy-cancel-btn" class="btn-secondary">Cancel</button>
+          <button id="copy-confirm-btn" class="btn-primary">Add to folder</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== NEW FOLDER MODAL ===================== -->
+  <div id="folder-modal" class="modal-overlay hidden">
+    <div class="modal small">
+      <div class="modal-header">
+        <h2>New folder</h2>
+        <button class="icon-btn" id="folder-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <label for="new-folder-name">Folder name</label>
+        <input type="text" id="new-folder-name" placeholder="e.g. Risk Management" />
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-right">
+          <button id="folder-cancel-btn" class="btn-secondary">Cancel</button>
+          <button id="folder-confirm-btn" class="btn-primary">Create</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== TRADE LOG MODAL ===================== -->
+  <div id="trade-modal" class="modal-overlay hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="trade-modal-title">New Trade Log</h2>
+        <button class="icon-btn" id="trade-modal-close" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <label for="trade-date">Date</label>
+        <input type="date" id="trade-date" />
+
+        <label for="trade-capital">Capital</label>
+        <input type="number" id="trade-capital" inputmode="decimal" placeholder="e.g. 100000" />
+
+        <label for="trade-num">No. of Trades</label>
+        <input type="number" id="trade-num" inputmode="numeric" placeholder="e.g. 5" />
+
+        <label for="trade-gross">Gross P/L</label>
+        <input type="number" id="trade-gross" inputmode="decimal" placeholder="e.g. 1500" />
+
+        <label for="trade-net">Net P/L</label>
+        <input type="number" id="trade-net" inputmode="decimal" placeholder="e.g. 1280" />
+
+        <label for="trade-duration">Duration (e.g. 2h 30m)</label>
+        <input type="text" id="trade-duration" placeholder="e.g. 2h 30m" />
+
+        <label for="trade-comments">Comments</label>
+        <textarea id="trade-comments" rows="3" placeholder="Notes for the day…"></textarea>
+
+        <!-- Linked checklists — shown when editing an existing trade -->
+        <div id="trade-linked-checklists" class="trade-linked-checklists hidden">
+          <div class="trade-linked-checklists-header">
+            <span class="trade-linked-checklists-title">Linked Checklists</span>
+          </div>
+          <div id="trade-cl-list"></div>
+        </div>
+
+        <!-- Linked Candle Checklist runs — shown when editing an existing trade -->
+        <div id="trade-linked-candle-runs" class="trade-linked-checklists hidden">
+          <div class="trade-linked-checklists-header">
+            <span class="trade-linked-checklists-title">📈 Candle Checklist Runs</span>
+          </div>
+          <div id="trade-candle-run-list"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="trade-delete-btn" class="btn-danger hidden">Delete</button>
+        <div class="modal-footer-right">
+          <button id="trade-cancel-btn" class="btn-secondary">Cancel</button>
+          <button id="trade-save-btn" class="btn-primary">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== EXPORT MODAL ===================== -->
+  <div id="export-modal" class="modal-overlay hidden">
+    <div class="modal small">
+      <div class="modal-header">
+        <h2>Export Data</h2>
+        <button class="icon-btn" id="export-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <label>Format</label>
+        <select id="export-format-select">
+          <option value="csv">CSV (spreadsheet)</option>
+          <option value="pdf">PDF (printable / shareable)</option>
+          <option value="json">JSON (full backup)</option>
+        </select>
+        <p class="settings-hint" id="export-format-hint"></p>
+
+        <label>Date range</label>
+        <select id="export-range-select">
+          <option value="all">All time</option>
+          <option value="month">This month</option>
+          <option value="week">This week</option>
+          <option value="custom">Custom range…</option>
+        </select>
+
+        <div id="export-custom-range-row" class="export-custom-range hidden">
+          <div>
+            <label for="export-start-date">From</label>
+            <input type="date" id="export-start-date" />
+          </div>
+          <div>
+            <label for="export-end-date">To</label>
+            <input type="date" id="export-end-date" />
+          </div>
+        </div>
+
+        <label>Include</label>
+        <div class="export-checkbox-row">
+          <label class="checkbox-row"><input type="checkbox" id="export-include-obs" checked /><span>Observations</span></label>
+          <label class="checkbox-row"><input type="checkbox" id="export-include-trades" checked /><span>Trade Log</span></label>
+        </div>
+
+        <p class="settings-hint" id="export-preview-count"></p>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-right">
+          <button id="export-cancel-btn" class="btn-secondary">Cancel</button>
+          <button id="export-confirm-btn" class="btn-primary">Export</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== IMAGE LIGHTBOX ===================== -->
+  <div id="lightbox" class="modal-overlay hidden">
+    <div class="lightbox-content">
+      <button class="icon-btn lightbox-nav lightbox-prev hidden" id="lightbox-prev" aria-label="Previous image">‹</button>
+      <img id="lightbox-img" alt="Full size" />
+      <button class="icon-btn lightbox-nav lightbox-next hidden" id="lightbox-next" aria-label="Next image">›</button>
+      <span id="lightbox-counter" class="lightbox-counter hidden"></span>
+      <button class="icon-btn lightbox-rotate" id="lightbox-rotate" aria-label="Rotate image" title="Rotate 90°">⟳</button>
+      <button class="icon-btn lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    </div>
+  </div>
+
+  <!-- ===================== LEVEL REACTION (FIRST CANDLE IN/OUT) MODAL ===================== -->
+  <div id="level-reaction-modal" class="modal-overlay hidden">
+    <div class="modal level-reaction-modal-content">
+      <div class="modal-header">
+        <div class="level-modal-header-text">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="font-size:1.25rem;">⚡</span>
+            <h2 id="level-reaction-modal-title" style="margin:0; font-size:1.15rem;">Nifty 50 — First Candle In / Out Analysis</h2>
+          </div>
+          <span id="level-reaction-subtitle" style="font-size:0.85rem; color:var(--text-dim); font-family:var(--font-mono); margin-top:2px; display:block;">Evaluating 5-minute Upstox candles</span>
+        </div>
+        <button class="icon-btn" id="level-reaction-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="level-reaction-modal-body" style="max-height:75vh; overflow-y:auto;">
+        <div id="level-reaction-loading" class="hidden" style="text-align:center; padding:2.5rem 1rem;">
+          <div class="spinner" style="margin:0 auto 1rem; width:36px; height:36px; border:3px solid var(--border); border-top-color:var(--accent); border-radius:50%; animation:spin 0.8s linear infinite;"></div>
+          <p style="color:var(--text); font-weight:600; margin-bottom:4px;">Fetching Upstox 5-minute candles...</p>
+          <p style="color:var(--text-dim); font-size:0.85rem; margin:0;">Analyzing First Candle In & First Candle Out across all marked levels.</p>
+        </div>
+        <div id="level-reaction-error" class="hidden" style="padding:1.5rem; text-align:center; color:var(--high);"></div>
+        <div id="level-reaction-results" class="level-reaction-grid">
+          <!-- Cards injected dynamically -->
+        </div>
+      </div>
+      <div class="modal-footer" style="justify-content:space-between; align-items:center;">
+        <span id="level-reaction-summary-footer" style="font-size:0.85rem; color:var(--text-dim); font-family:var(--font-mono);"></span>
+        <button id="level-reaction-close-btn" class="btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== KEYBOARD SHORTCUTS CHEATSHEET ===================== -->
+  <div id="shortcuts-modal" class="modal-overlay hidden">
+    <div class="modal small">
+      <div class="modal-header">
+        <h2>Keyboard Shortcuts</h2>
+        <button class="icon-btn" onclick="document.getElementById('shortcuts-modal').classList.add('hidden')" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" style="font-size:13px; line-height:1.6;">
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Open New Observation</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">N</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Go to Dashboard Tab</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">D</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Go to Revision Tab</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">R</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Go to Trade Log Tab</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">L</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Close Modals / Cancel</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">Esc</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Toggle Shortcuts Help</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">?</span>
+        </div>
+        
+        <div style="margin-top:14px; font-weight:bold; color:var(--accent);">Revision Mode Controls:</div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Swipe Right (Reviewed)</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">→ (Right Arrow)</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Swipe Left (Attention)</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">← (Left Arrow)</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px; border-bottom:1px solid var(--border); padding-bottom:4px;">
+          <span><b>Toggle Star</b></span>
+          <span style="font-family:var(--font-mono); background:var(--surface-3); padding:2px 6px; border-radius:4px; font-weight:bold;">S</span>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-right">
+          <button class="btn-primary" onclick="document.getElementById('shortcuts-modal').classList.add('hidden')">Close Help</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="./js/data/sectors.js?v=20260803"></script>
+  <script src="./js/data/daily_plan.js?v=20260805"></script>
+  <script src="./js/config.js?v=20261030"></script>
+  <script src="./js/data/rr_config.js?v=20261028"></script>
+  <script src="./js/data/nifty_daily_plan.js?v=20260901"></script>
+  <script src="./js/data/sensex_daily_plan.js?v=20261028"></script>
+  <script src="./js/data/gold_daily_plan.js?v=20260901"></script>
+  <script src="./js/data/btc_daily_plan.js?v=20260901"></script>
+  <script src="./js/data/sp500_daily_plan.js?v=20260901"></script>
+  <script src="./js/data/eurusd_daily_plan.js?v=20261005"></script>
+  <script src="./js/data/scanned_stocks.js?v=20260803"></script>
+  <script src="./js/data/ml_coherence_data.js?v=20260818_2"></script>
+  <script src="./js/services/niftyAiDecisions.js?v=20261201"></script>
+  <script src="./js/ui/aico-pilot.js?v=20260818_2"></script>
+  <script type="module" src="app.js"></script>
+  <script type="module" src="trade-security.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', { scope: './' })
+          .then(reg => {
+            console.log('SW registered, scope:', reg.scope);
+            try { reg.update(); } catch(e) {}
+          })
+          .catch(err => console.error('SW registration failed:', err));
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+          navigator.serviceWorker.getRegistration().then(reg => {
+            if (reg) try { reg.update(); } catch(e) {}
+          });
+        }
+      });
+    }
+  </script>
+  <script>
+    function openVantagePositionCalculator(e) {
+      if (e) e.stopPropagation();
+      if (typeof window.saveSessionState === 'function') {
+        window.saveSessionState();
+      }
+      const w = 460;
+      const h = 820;
+      const left = (screen.width - w) / 2;
+      const top = (screen.height - h) / 4;
+      window.open('vantage_position_calculator.html', 'VantageCalc', `width=${w},height=${h},top=${top},left=${left},resizable=yes,scrollbars=yes`);
+    }
+
+    function openInteractiveChart(url, title, e) {
+      if (e) { e.preventDefault(); e.stopPropagation(); }
+      if (typeof window.saveSessionState === 'function') {
+        window.saveSessionState();
+      }
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>

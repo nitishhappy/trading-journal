@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-15T20:16:38+05:30",
+    "timeDisplay": "08:16 PM, Dec 15",
+    "price": "3676.0",
+    "bias": "bullish",
+    "behavior": "[TUE 20:16] [G_B1]: \u2605 PRIMARY (PD VAL $3674.63 / -1\u03c3 $3670.72): Wick sweep below PD VAL, then 5M/15M candle closes back above $3676 with expanding green tick volume; no blind limit.",
+    "tp": "$3689.40 / $3699.40",
+    "sl": "$3666.50",
+    "status": "na",
+    "spread": "SL $9.50 (1.12x 15m ATR) | R:R 1:1.4 / 1:2.5 | Risk/0.01 lot ~$9.50 | 14D ADR 46% used | VWAP -0.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T20:16:38+05:30",
+    "timeDisplay": "08:16 PM, Dec 15",
+    "price": "3692.0",
+    "bias": "bullish",
+    "behavior": "[TUE 20:16] [G_B2]: BACKUP (London Low $3691.05 / 4H EQ $3691.59): 15M candle closes above $3692 and holds on retest, with DXY still weakening.",
+    "tp": "$3704.00 / $3718.30",
+    "sl": "$3682.00",
+    "status": "na",
+    "spread": "SL $10.00 (1.18x 15m ATR) | R:R 1:1.2 / 1:2.6 | Risk/0.01 lot ~$10.00 | 14D ADR 46% used | VWAP -0.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T20:16:38+05:30",
+    "timeDisplay": "08:16 PM, Dec 15",
+    "price": "3695.5",
+    "bias": "bearish",
+    "behavior": "[TUE 20:16] [G_S1]: \u2605 PRIMARY (Deep Premium OTE $3695.13-$3700.00 / London EQ $3699.68): Spike into OTE, then 5M/15M bearish engulfing or CHoCH candle closes back below $3695.",
+    "tp": "$3683.30 / $3675.30",
+    "sl": "$3705.50",
+    "status": "na",
+    "spread": "SL $10.00 (1.18x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$10.00 | 14D ADR 46% used | VWAP -0.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T20:16:38+05:30",
+    "timeDisplay": "08:16 PM, Dec 15",
+    "price": "3708.5",
+    "bias": "bearish",
+    "behavior": "[TUE 20:16] [G_S2]: BACKUP (London High $3708.31 / PD POC $3709.12 / +2\u03c3): Sweep wick toward $3711-$3718, then 15M candle closes back below $3708.",
+    "tp": "$3695.80 / $3687.00",
+    "sl": "$3719.00",
+    "status": "na",
+    "spread": "SL $10.50 (1.24x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$10.50 | 14D ADR 46% used | VWAP -0.1\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-15T20:01:10+05:30",
     "timeDisplay": "08:01 PM, Dec 15",
     "price": "3670.5",
@@ -339,6 +387,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261215_201644",
+    "timestamp": "2026-12-15T20:16:44+05:30",
+    "timeDisplay": "08:16 PM, Dec 15",
+    "spot": "3685.74",
+    "trigger": "Structural Invalidation (-19.6 pts incremental shift from previous trigger 3705.32",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (08:15 PM IST - Dec 15, 2026 | Spot: $3685.74 | Trigger: Structural Invalidation (-19.6 pts incremental shift from previous trigger 3705.32))\n\n> ⚠️ ASSUMPTIONS: Every entry, SL and TP below is derived from the telemetry you supplied and the chart image. Nothing was fetched independently. The regime is taken as the Python gate's **EXHAUSTION / MEAN-REVERSION**. The 19:00 IST PPI print is 76 minutes old, so I treated the news lock as expired. The gate block gave an ATR corridor of $8.49–$11.46, while Module 4 gave $6.00–$8.09. I used the gate corridor, which is the mandatory one.\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- **DXY** is at 105.89 (Day -0.03%, 1H -0.14%) and below its 9/21 EMA. The inverted DXY panel is spiking upward, so the dollar is softening and that is a tailwind for gold.\n- **US10Y** is 4.87% (+0.8 bps on the day, -0.6 bps over 1H), which is stable and not a headwind.\n- **XAU/XAG** is 86.74, with silver outperforming (+2.36% vs gold +0.42%). There is no SMT divergence.\n- **News:** Core PPI and PPI printed at 19:00 IST, 76 minutes ago, so there is no pre-news lock. The 16:00 London Close fixing is still active (+14m), so fix-driven whipsaws are possible.\n- **GVZ** is 30.58 (+3.17%) and 15m ATR is expanding (1.33x), so expect wide wicks.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- **Spot at VWAP:** Spot is $3685.74 against Daily VWAP $3686.51 (z = -0.10σ), so there is no edge in the middle.\n- **ADR:** 46.5% is consumed, which leaves room for expansion.\n- **NY reversal:** The 18:45 marubozu dumped price from the $3711.68 NY sweep of London High, PDH ($3711.54) and Asian High ($3704.59) down to $3671.49. That sweep was bearish (CRT, SFP, Turtle Soup). It found a bid at **PD VAL $3674.63** and the PDL reclaim.\n- **Rebound:** Price bounced to $3692.2 and was rejected at the London Low and 4H EQ cluster ($3691.05 / $3691.59). It is now back at VWAP.\n- **Bias:** The 4H trend is bullish (spot above the 9-EMA $3682.95 and 21-EMA $3679.59), but the NY rejection is bearish. That leaves a balanced rotation between PD VAL and the $3695–$3700 premium OTE.\n- **Tick volume:** The latest bar is 0.04x average (a still-forming candle). Volume has been building since 18:30 with no climax bar, so there is no absorption confirmation yet.\n- **Magnets:** The $3700 and $3690 round numbers are above, with $3680 and $3670 below. Asian Low $3652.39 is an untouched sell-side target.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **Chop zone: $3678.00 – $3692.00.** It spans Daily-EQ $3682.80 to VWAP $3686.51, the IDM traps ($3675.70–$3682.80 and $3682.80–$3689.90) and the 4H/London Low cluster.\n- Do not take entries inside it. Wait for a sweep plus a 5M/15M reclaim close at its edges.\n- Do not place blind limits during the fixing volatility.\n\n## 4. High Momentum / Explosive Zones:\n- **Upside:** A 15M close above $3692 (London Low / 4H EQ reclaim) opens a run to Asian High $3704.59, then to PD POC $3709.12 and the Fib 1.272 at $3718.79.\n- **Downside:** A 15M close below PD VAL $3674.63 and the -1σ line at $3670.72 opens a flush to the Deep OTE $3665.60–$3670.47. Below that, the targets are the ignition OB at $3660.7 and Asian Low $3652.39, then Fib 1.272 at $3638.19.\n- **Traps:** A wick spike above $3700 that gets rejected is a trap (the NY high sweep already failed once). Overshoots of +$6.5 to +$11 beyond session extremes are normal.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n★ PRIMARY: **[G_B1]** and **[G_S1]**. The others are BACKUP.\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] ★ PRIMARY | 🟢 Long: PD VAL sweep and reclaim (mean-reversion, bullish 4H and PDL CRT) | $3676.00 (PD VAL $3674.63, -1σ $3670.72) | Wick sweep below PD VAL, then a 5M/15M close back above $3676 with expanding green tick volume. No blind limit. | $3689.40 / $3699.40 (front-runs the $3690 and $3700 magnets) | $3666.50 (below the $3671.49 sweep low and ignition OB zone; $9.50) | 1:1.41 / 1:2.46 |\n| [G_B2] BACKUP | 🟢 Long: London Low / 4H EQ reclaim (continuation) | $3692.00 (London Low $3691.05, 4H EQ $3691.59) | 15M close above $3692 that holds on a retest, with DXY still weakening. | $3704.00 (just under Asian High $3704.59) / $3718.30 (Fib 1.272 front-run) | $3682.00 (below Daily-EQ $3682.80; $10.00) | 1:1.20 / 1:2.63 |\n| [G_S1] ★ PRIMARY | 🔴 Short: Deep Premium OTE rejection (NY bearish sweep, Asian High SFP) | $3695.50 (Deep OTE $3695.13–$3700.00, London EQ $3699.68) | Spike into the OTE, then a 5M/15M bearish engulfing or CHoCH close back below $3695. | $3683.30 (Daily-EQ $3682.80 / VWAP front-run) / $3675.30 (PD VAL front-run) | $3705.50 (above Asian High $3704.59; $10.00) | 1:1.22 / 1:2.02 |\n| [G_S2] BACKUP | 🔴 Short: PD POC / London High sweep, +2σ SFP | $3708.50 (London High $3708.31, PD POC $3709.12) | Sweep wick toward $3711–$3718 (PDH / +2σ), then a 15M reclaim close back below $3708. | $3695.80 (OTE front-run) / $3687.00 (VWAP front-run) | $3719.00 (beyond +2σ $3718.09 and Fib 1.272 $3718.79; $10.50) | 1:1.21 / 1:2.05 |"
+  },
+  {
     "id": "GOLD_20261215_200115",
     "timestamp": "2026-12-15T20:01:15+05:30",
     "timeDisplay": "08:01 PM, Dec 15",
