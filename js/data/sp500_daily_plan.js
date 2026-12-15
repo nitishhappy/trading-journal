@@ -102,6 +102,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261215_210044",
+    "timestamp": "2026-12-15T21:00:44+05:30",
+    "timeDisplay": "09:00 PM, Dec 15",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**Why I stopped**\n\nThe injected context is empty:\n- Spot, Day High/Low, PDH/PDL, 48H equilibrium and swing range are all `0`.\n- ES and NQ futures are `N/A`.\n- VIX 15, DXY 104 and the 10Y yield at 4.3% look like placeholder defaults, not live readings.\n\nEvery level in Section 5, the Key Trading Levels table and the `json:app-data` block would have to be invented. That breaks the data-integrity rule. The JSON would also sync to the Trading Journal PWA and show up as real S&P 500 levels. For example, a `[SP_B1]` sweep-recovery long needs a real PDL and demand OB, and none exists here.\n\n**Likely cause**\n\nThe S&P 500 feed returned nothing when the prompt was built. That is the primary `/api/sp500Ohlc` TradingView/Firestore feed, with the `/api/marketCandles?symbol=SP500` and Yahoo `^GSPC` fallbacks behind it. The garbled `â€“` and `ðŸ‡ºðŸ‡¸` characters also suggest an encoding problem in the prompt-builder script.\n\n**Options**\n\n1. **Retry live fetch (recommended):** I check the S&P 500 feed hierarchy (`/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`). If real candles come back, I compute the levels and write the full update. If they don't, I report which feeds failed.\n2. **You paste real values:** Give me the spot, day high/low, PDH/PDL, swing range and ES/NQ readings, and I'll generate the update immediately.\n3. **Diagnose the prompt builder:** I trace why the context came through as zeros and fix the script, including the encoding issue, without generating a briefing.\n\nWhich option do you want?"
+  },
+  {
     "id": "SP500_20261215_203145",
     "timestamp": "2026-12-15T20:31:45+05:30",
     "timeDisplay": "08:31 PM, Dec 15",
