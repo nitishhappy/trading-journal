@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-15T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 15",
+    "price": "84420",
+    "bias": "bullish",
+    "behavior": "[TUE 13:30] [B1]: Judas Sweep below Equal Lows (84,410.48) into 84,380\u201384,410 followed by a strong 5m bullish engulfing close back above 84,420",
+    "tp": "84,598 / 84,683",
+    "sl": "84,335",
+    "status": "na",
+    "spread": "Buy 84,400 CE + Sell 84,600 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 15",
+    "price": "84685",
+    "bias": "bullish",
+    "behavior": "[TUE 13:30] [B2]: Sustained 5m close ABOVE 84,685 clearing the 84,683.76 Equal Highs BSL and 84,640.19 15M ORB Low",
+    "tp": "84,840 / 84,984",
+    "sl": "84,600",
+    "status": "na",
+    "spread": "Buy 84,700 CE + Sell 84,900 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 15",
+    "price": "84640",
+    "bias": "bearish",
+    "behavior": "[TUE 13:30] [S1]: Liquidity sweep wick above 84,683.76 (84,690\u201384,720) that immediately rejects and closes a 5m candle back BELOW 84,640 (15M ORB Low)",
+    "tp": "84,510 / 84,415",
+    "sl": "84,730",
+    "status": "na",
+    "spread": "Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-15T13:30:59+05:30",
+    "timeDisplay": "01:30 PM, Dec 15",
+    "price": "84410",
+    "bias": "bearish",
+    "behavior": "[TUE 13:30] [S2]: Decisive 5m close BELOW 84,410 breaking the 84,410.48 Equal Lows SSL and Parabolic Ignition Order Block",
+    "tp": "84,335 / 84,213",
+    "sl": "84,485",
+    "status": "na",
+    "spread": "Buy 84,400 PE + Sell 84,200 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-15T12:40:53+05:30",
     "timeDisplay": "12:40 PM, Dec 15",
     "price": "84600",
@@ -574,54 +622,6 @@ window.sensexDailyPlanData = [
     "sl": "84,725",
     "status": "na",
     "spread": "Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-08T13:31:43+05:30",
-    "timeDisplay": "01:31 PM, Dec 08",
-    "price": "84730",
-    "bias": "bullish",
-    "behavior": "[TUE 13:31] [B1]: Dip into 84,727.76 - 84,778.44 with 5m bullish rejection closing back above 84,780",
-    "tp": "84,979 / 85,011",
-    "sl": "84,680",
-    "status": "na",
-    "spread": "Buy 84,800 CE + Sell 85,000 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-08T13:31:43+05:30",
-    "timeDisplay": "01:31 PM, Dec 08",
-    "price": "85012",
-    "bias": "bullish",
-    "behavior": "[TUE 13:31] [B2]: Sustained 5m/15m close ABOVE 85,012 clearing the 84,996.46 - 85,011.27 Bearish Supply Base",
-    "tp": "85,150 / 85,231",
-    "sl": "84,940",
-    "status": "na",
-    "spread": "Buy 85,000 CE + Sell 85,200 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-08T13:31:43+05:30",
-    "timeDisplay": "01:31 PM, Dec 08",
-    "price": "84996",
-    "bias": "bearish",
-    "behavior": "[TUE 13:31] [S1]: Rejection at 84,979.08 - 85,011.27 (-140.39 flush origin) with 5m bearish close below 84,975",
-    "tp": "84,859 / 84,730",
-    "sl": "85,060",
-    "status": "na",
-    "spread": "Buy 85,000 PE + Sell 84,800 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-08T13:31:43+05:30",
-    "timeDisplay": "01:31 PM, Dec 08",
-    "price": "84727",
-    "bias": "bearish",
-    "behavior": "[TUE 13:31] [S2]: Sustained 5m/15m close BELOW 84,727 breaking the 1H/2H floor and 84,778.44 Daily EQ",
-    "tp": "84,554 / 84,330",
-    "sl": "84,810",
-    "status": "na",
-    "spread": "Buy 84,700 PE + Sell 84,500 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
   },
   {
     "source": "AI",
@@ -1443,6 +1443,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261215_133103",
+    "timestamp": "2026-12-15T13:31:03+05:30",
+    "timeDisplay": "01:31 PM, Dec 15",
+    "spot": "84661.13",
+    "trigger": "Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (01:30 PM IST - Dec 15, 2026 | Spot: 84661.13 | Trigger: Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Equilibrium Compression Band (84,509.60 – 84,598.62): Price action inside this zone straddles the 2H Swing-EQ (84,509.60), the 1H Micro-EQ strict chop anchor (84,547.12), and the Macro 50% Daily Equilibrium (84,598.62), creating high risk of two-sided wicks and theta decay.\n- Upper Shelf / ORB Low Overlap (84,640.19 – 84,683.76): Spot is currently hovering between the 15M ORB Low (84,640.19) and Equal Highs BSL (84,683.76); avoid mid-range entries until price either absorbs BSL with a firm close above 84,685 or rejects back below 84,640.\n- Lower Shelf Dead Zone (84,420.00 – 84,509.60): Mid-range drift between the Parabolic Ignition Order Block and 2H Swing-EQ lacks directional edge ahead of the Institutional Power Hour.\n\n4. High Momentum / Explosive Zones:\n- Bullish Breakout & BSL Absorption (5m Close > 84,685.00): Equal Highs (BSL) are clustered at 84,683.76 (2 taps); a sustained 5m close above 84,685 clears resting buy-side stops and opens an expansion leg back into the 15M ORB toward 84,840 and the Macro Day High (84,984.44).\n- Bullish Judas Sweep & Ignition Reclaim (Sweep < 84,410.48, Reclaim > 84,420.00): Equal Lows (SSL) at 84,410.48 sit directly atop the Parabolic Ignition Order Block (84,410.48 – 84,417.54, origin of +119.01 expansion); a liquidity probe below 84,410.48 followed by an immediate spring reclaim signals institutional demand absorption.\n- Bearish Stop-Hunt SFP Mean Reversion (Wick > 84,683.76, Close < 84,640.19): A false breakout probe above 84,683.76 that snaps back and closes below the 15M ORB Low (84,640.19) traps breakout longs and triggers rapid rotation toward 84,547.12 and 84,410.48.\n- Bearish Shelf Breakdown (5m Close < 84,410.00): A decisive breakdown below the 84,410.48 Equal Lows SSL and Parabolic Ignition Base invalidates the 1H consolidation shelf, exposing the 2H Swing Low (84,335.43) and Macro Day Low (84,212.80).\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (Bullish Ignition OB Spring Reclaim): Wait for a Judas Sweep below Equal Lows (84,410.48) into 84,380–84,410 followed by a strong 5m bullish engulfing close back above 84,420. | TP: 84,598 / 84,683 | SL: 84,335 | 💡 Buy 84,400 CE + Sell 84,600 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (BSL Breakout & 15M ORB Re-Entry): Sustained 5m close ABOVE 84,685 (clearing 84,683.76 Equal Highs BSL and 84,640.19 15M ORB Low) with institutional follow-through. | TP: 84,840 / 84,984 | SL: 84,600 | 💡 Buy 84,700 CE + Sell 84,900 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (BSL Stop-Hunt SFP Mean Reversion): Liquidity sweep wick above 84,683.76 (84,690–84,720) that immediately rejects and closes a 5m candle back BELOW 84,640 (15M ORB Low). | TP: 84,510 / 84,415 | SL: 84,730 | 💡 Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (Ignition Base & 1H Shelf Breakdown): Decisive 5m close BELOW 84,410 (breaking the 84,410.48 Equal Lows SSL and Parabolic Ignition OB) with expanding bearish momentum. | TP: 84,335 / 84,213 | SL: 84,485 | 💡 Buy 84,400 PE + Sell 84,200 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261215_124059",
     "timestamp": "2026-12-15T12:40:59+05:30",
     "timeDisplay": "12:40 PM, Dec 15",
