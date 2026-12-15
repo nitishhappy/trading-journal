@@ -102,6 +102,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261215_200045",
+    "timestamp": "2026-12-15T20:00:45+05:30",
+    "timeDisplay": "08:00 PM, Dec 15",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "The feed that fills the S&P 500 context failed or returned empty. Per the Data Integrity rules, I won't generate setups from zeros or from stale or synthetic levels. A \"data unavailable\" result is acceptable, and fake levels are not.\n\n**What's likely wrong (not yet verified):**\n- The `/api/sp500Ohlc` Firestore/TradingView webhook feed may be empty or stale.\n- The fallbacks may also have failed: `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`.\n- The date is Dec 15, 2026, so the context may be a template run or a test.\n\n**Options:**\n1. I check the feed chain (`sp500Ohlc`, then `marketCandles`, then Yahoo `^GSPC`), find which link failed, and report back. I can then regenerate the update with real levels if any feed returns data.\n2. You re-run the briefing once the feed is live, or paste the real spot, day high/low and PDH/PDL values. I'll then produce the full 5-section update with the Section 5 table, the Key Trading Levels Summary and the `json:app-data` block.\n3. I output a skeleton in the exact required format with every price marked \"DATA UNAVAILABLE\". The JSON would have an empty `levels` array and a NEUTRAL bias, so nothing is synced with fake numbers.\n\nTell me which option you want. I'm not changing any files until you reply."
+  },
+  {
     "id": "SP500_20261215_190450",
     "timestamp": "2026-12-15T19:04:50+05:30",
     "timeDisplay": "07:04 PM, Dec 15",
