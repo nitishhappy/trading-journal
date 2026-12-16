@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-16T05:46:09+05:30",
+    "timeDisplay": "05:46 AM, Dec 16",
+    "price": "3675.5",
+    "bias": "bullish",
+    "behavior": "[WED 05:46] [G_B1]: BACKUP (SSL 3672.75 Judas sweep): Counter-trend long only after a sweep of 3672.75 and a 15m close back above 3675.00 with the sweep wick completed.",
+    "tp": "$3684.40 / $3689.50",
+    "sl": "$3668.50",
+    "status": "na",
+    "spread": "SL $7.00 (1.38x 15m ATR) | R:R 1:1.3 / 1:2.0 | Risk/0.01 lot ~$7.00 | 14D ADR 29% used | VWAP -2.7\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T05:46:09+05:30",
+    "timeDisplay": "05:46 AM, Dec 16",
+    "price": "3693.5",
+    "bias": "bullish",
+    "behavior": "[WED 05:46] [G_B2]: BACKUP (Daily VWAP -2\u03c3 3693.15): Counter-trend long only on a 15m close above 3693.15 with expanding green volume and DXY turning down.",
+    "tp": "$3702.50 / $3708.50",
+    "sl": "$3686.00",
+    "status": "na",
+    "spread": "SL $7.50 (1.48x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$7.50 | 14D ADR 29% used | VWAP -2.7\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T05:46:09+05:30",
+    "timeDisplay": "05:46 AM, Dec 16",
+    "price": "3696.5",
+    "bias": "bearish",
+    "behavior": "[WED 05:46] [G_S1]: BACKUP (Asian High 3694.74 / Fib 1.272 3696.84): Short after a wick above 3694.74 and a 5M/15M bearish close back below 3694.74.",
+    "tp": "$3687.50 / $3681.00",
+    "sl": "$3703.50",
+    "status": "na",
+    "spread": "SL $7.00 (1.38x 15m ATR) | R:R 1:1.3 / 1:2.2 | Risk/0.01 lot ~$7.00 | 14D ADR 29% used | VWAP -2.7\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T05:46:09+05:30",
+    "timeDisplay": "05:46 AM, Dec 16",
+    "price": "3684.9",
+    "bias": "bearish",
+    "behavior": "[WED 05:46] [G_S2]: \u2605 PRIMARY (Asian Low / Fib 1.272 3684.93): Breakdown short on a 15m close below 3684.93 with expanding red volume, or a failed 5M retest from below.",
+    "tp": "$3675.50 / $3669.50",
+    "sl": "$3692.40",
+    "status": "na",
+    "spread": "SL $7.50 (1.48x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$7.50 | 14D ADR 29% used | VWAP -2.7\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-16T04:46:09+05:30",
     "timeDisplay": "04:46 AM, Dec 16",
     "price": "3685.0",
@@ -483,6 +531,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261216_054613",
+    "timestamp": "2026-12-16T05:46:13+05:30",
+    "timeDisplay": "05:46 AM, Dec 16",
+    "spot": "3687.34",
+    "trigger": "Structural Invalidation (-16.5 pts incremental shift from previous trigger 3703.82",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (05:45 AM IST - Dec 16, 2026 | Spot: $3687.34 | Trigger: Structural Invalidation (-16.5 pts incremental shift from previous trigger 3703.82))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is 105.807 (day -0.11%) and sits above its 9/21 EMA, so it is a mild headwind for gold. The inverted DXY panel is flat, so it isn't confirming the drop in gold.\n- US10Y is 4.84% (-2 bps on the day). XAU/XAG shows no SMT divergence. Silver is up more than gold, which is mildly constructive.\n- GVZ is 29.15, which is high.\n- Core Retail Sales and Retail Sales print at 19:00 IST. There is no fixing within 90 minutes, so there is no news restriction now.\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- The hard regime is TREND DOWN: spot is below Daily VWAP (3708.38) and ADR consumed is only 28.6%, so there is room to run.\n- A bearish impulse took price from the VWAP -1σ band through PD POC (3697.96) to the Asian Low (3687.03), which is still untouched.\n- The Asian regime is a strong bearish trend engine, so don't fade early before Fib 1.272 (3684.93).\n- Sell-side liquidity: 1H shelf low and SSL at 3672.75, with the PD VAL at 3679.50 above it.\n- Buy-side targets are the Asian High (3694.74) and the VWAP -2σ band (3693.15). The chart shows price rejected at the -1σ band.\n- Shorts are `★ PRIMARY`; both longs are counter-trend `BACKUP`.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- **3687.20–3690.80** is the dead zone right now. It is between the Asian Low and the micro-EQ shelf high, with a 0.02x tick-volume read and a thin $0.21 spread.\n- **3679.97–3681.80** (micro/swing EQ) is a chop anchor. Don't initiate trades there.\n- Don't enter early with a bloated $12–$14 stop. Wait for a sweep wick and a 5M/15M close first.\n\n**4. High Momentum / Explosive Zones:**\n- A 15m close below 3684.93 (Asian Fib 1.272) opens an air pocket to 3680 and then to the SSL at 3672.75. Fib 1.414 is at 3683.84.\n- A sweep of 3672.75 followed by a close back above it can trigger a spring squeeze toward 3684–3690.\n- A reclaim above 3693.15 (VWAP -2σ) with expanding volume squeezes toward the Asian High (3694.74) and the 3696.84 Fib.\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_S2] ★ PRIMARY | Breakdown continuation SHORT (Asian Low / Fib 1.272) | $3684.90 (Asian Fib 1.272) | 15m candle closes below 3684.93 with expanding red volume. Or a 5M retest from below that is rejected. | $3675.50 (front-runs SSL 3672.75) / $3669.50 (below the $3670 magnet) | $3692.40 (7.5 risk) | 1.25 / 2.05 |\n| [G_S1] BACKUP | Sweep-fade SHORT (Asian High 1.272 / IDM trap) | $3696.50 (Fib 1.272 at 3696.84) | Wick above 3694.74 and a 5M/15M bearish close back under it. SL goes beyond the wick. | $3687.50 (above the Asian Low) / $3681.00 (above the 3680 magnet) | $3703.50 (7.0 risk) | 1.29 / 2.21 |\n| [G_B1] BACKUP (counter-trend) | Spring reclaim LONG (SSL 3672.75 / Judas sweep) | $3675.50 | Sweep of 3672.75 (3 taps), then a 15m close back above 3675. Wait for the completed sweep wick. | $3684.40 (front-runs Fib 1.272 down) / $3689.50 (front-runs $3690) | $3668.50 (7.0 risk) | 1.27 / 2.00 |\n| [G_B2] BACKUP (counter-trend) | VWAP -2σ reclaim LONG (mean-reversion) | $3693.50 | 15m close above 3693.15 (-2σ) with the DXY panel turning up and volume expansion. | $3702.50 (above -1σ 3700.77) / $3708.50 (VWAP) | $3686.00 (7.5 risk) | 1.20 / 2.00 |\n\n**Priority:** [G_S2] is the main play. Don't short a bounce blindly. [G_S1] only applies if price rallies into the 3694–3697 sweep zone and gets rejected.\n\n`"
+  },
+  {
     "id": "GOLD_20261216_044613",
     "timestamp": "2026-12-16T04:46:13+05:30",
     "timeDisplay": "04:46 AM, Dec 16",
