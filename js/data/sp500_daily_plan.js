@@ -1,6 +1,94 @@
 window.sp500DailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "6906.81",
+    "bias": "bullish",
+    "behavior": "[WED 21:06] [SP_B1]: 10:05 EST displacement FVG retest after PDL (6,893.48) sweep",
+    "tp": "6927.51 / 6934.79",
+    "sl": "6889.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "6934.79",
+    "bias": "bullish",
+    "behavior": "[WED 21:06] [SP_B2]: Day High & BSL clearance opening vacuum toward 48H Equilibrium (6,958.26)",
+    "tp": "6958.26 / 6983.92",
+    "sl": "6922.20",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "6958.26",
+    "bias": "bearish",
+    "behavior": "[WED 21:06] [SP_S1]: 48H Equilibrium supply rejection zone with DXY (106.39) & 10Y (4.875%) headwinds",
+    "tp": "6934.79 / 6912.34",
+    "sl": "6970.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "6891.38",
+    "bias": "bearish",
+    "behavior": "[WED 21:06] [SP_S2]: Day Low & 48H Low breakdown triggering SSL liquidation cascade",
+    "tp": "6870.00 / 6850.00",
+    "sl": "6904.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "6900.6",
+    "bias": "bullish",
+    "behavior": "[WED 21:06] [SP_KB2]: 10:05 EST institutional displacement origin & bullish OB base",
+    "tp": "6924.09 / 6934.79",
+    "sl": "6889.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "6893.48",
+    "bias": "bullish",
+    "behavior": "[WED 21:06] [SP_KB3]: Previous Day Low (Dec 15) liquidity pool for stop-run reversals",
+    "tp": "6918.65 / 6934.79",
+    "sl": "6886.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "6891.38",
+    "bias": "bullish",
+    "behavior": "[WED 21:06] [SP_KB4]: Today's Day Low & 48H Low structural demand floor",
+    "tp": "6912.34 / 6931.09",
+    "sl": "6883.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T21:06:03+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "price": "7025.14",
+    "bias": "bearish",
+    "behavior": "[WED 21:06] [SP_KS1]: Previous Day High (Dec 15) & 48H High institutional supply ceiling",
+    "tp": "6983.92 / 6958.26",
+    "sl": "7038.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-16T20:32:01+05:30",
     "timeDisplay": "08:32 PM, Dec 16",
     "price": "6893.5",
@@ -41,17 +129,6 @@ window.sp500DailyPlanData = [
     "behavior": "[WED 20:32] [SP_S2]: 5M/15M close below Day Low (6891.38) triggering downside cascade",
     "tp": "6865.00 / 6850.00",
     "sl": "6904.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-16T20:32:01+05:30",
-    "timeDisplay": "08:32 PM, Dec 16",
-    "price": "6891.38",
-    "bias": "bullish",
-    "behavior": "[WED 20:32] [SP_KB1]: Today's Day Low and PDL sweep low (6891.38)",
-    "tp": "6916.50 / 6931.00",
-    "sl": "6885.00",
     "status": "na"
   },
   {
@@ -113,33 +190,11 @@ window.sp500DailyPlanData = [
     "source": "AI",
     "timestamp": "2026-12-16T20:01:58+05:30",
     "timeDisplay": "08:01 PM, Dec 16",
-    "price": "6893.48",
-    "bias": "bullish",
-    "behavior": "[WED 20:01] [SP_B1]: Sweep below Dec 15 PDL (6893.48) and 5M reclaim back above 6895.00",
-    "tp": "6930.01 / 6983.92",
-    "sl": "6875.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-16T20:01:58+05:30",
-    "timeDisplay": "08:01 PM, Dec 16",
     "price": "6930.01",
     "bias": "bullish",
     "behavior": "[WED 20:01] [SP_B2]: 15M Opening Range close firmly above Today's Day High (6930.01)",
     "tp": "6983.92 / 7010.04",
     "sl": "6914.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-16T20:01:58+05:30",
-    "timeDisplay": "08:01 PM, Dec 16",
-    "price": "7025.14",
-    "bias": "bearish",
-    "behavior": "[WED 20:01] [SP_S1]: Bearish displacement rejection at Dec 15 PDH (7025.14) / Dec 11 Low (7029.13) Supply OB",
-    "tp": "6983.92 / 6930.01",
-    "sl": "7045.00",
     "status": "na"
   },
   {
@@ -311,6 +366,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261216_210607",
+    "timestamp": "2026-12-16T21:06:07+05:30",
+    "timeDisplay": "09:06 PM, Dec 16",
+    "spot": "6912.34",
+    "trigger": "Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift",
+    "source": "SP500-AI",
+    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:04 PM IST - Dec 16, 2026 | Spot: $6,912.34 | Trigger: Scheduled 09:00 PM IST Update (London Close & Mid-Day Liquidity Shift))\n\n> *(Data Integrity Note: The injected prompt context reported `0` for `^GSPC` spot/OHLC and `N/A` for futures; live market data was fetched directly from the canonical Yahoo Finance `^GSPC` spot mirror and intermarket feeds at 10:35 AM EST / 09:04 PM IST.)*\n\n## 1. Global Macro & US Intermarket Dynamics:\n* **Spot & Futures Positioning:** `^GSPC` is trading at **$6,912.34** (10:35 AM EST 5m close `6,911.66`), down from the prior session's `6,984.49` (Dec 14) / `6,893.76` (Dec 15) sequence. **ES Futures (`ES=F`)** sit at **6,987.50** (+0.40% vs. `6,959.75` prior close) and **NQ Futures (`NQ=F`)** at **26,324.25** (+1.18% vs. `26,016.25` prior close), showing tech/growth relative strength attempting to stabilize the broader index.\n* **Volatility, Dollar & Yields:** **VIX (`^VIX`)** is elevated at **24.59** (down slightly from `25.40` prior close, still signaling wide intraday swings and heightened option gamma). **DXY (`DX-Y.NYB`)** is firm at **106.39** (up from `105.72`), and the **US 10Y Yield (`^TNX`)** is elevated at **4.875%** (up from `4.839%`), creating a persistent macro headwind against runaway equity multiple expansion.\n* **US Macro News Guard:** Clean calendar; price action is driven purely by liquidity engineering around London Close (11:30 AM EST / 10:00 PM IST approaching) and NY mid-morning order flow.\n\n## 2. SMC & Session Liquidity Confluence:\n* **48-Hour Structural Range:** 48H High (PDH, Dec 15) is **7,025.14** and 48H Low (Today's Day Low) is **6,891.38**, placing **48H Equilibrium at 6,958.26**. At **$6,912.34**, `^GSPC` remains in the **Discount** half of the 48H range.\n* **Intraday Liquidity Sweep & Displacement:**\n  * `^GSPC` opened at **6,929.51**, printed a 15-minute Opening Range (09:30–09:45 EST) of **6,916.46 – 6,931.09**, and then flushed sharply below **Previous Day Low (PDL: 6,893.48)** to sweep Sell-Side Liquidity (SSL) at **6,891.38** (09:55 EST).\n  * Immediately following the SSL sweep, institutional buyers triggered a high-displacement bullish engulfing leg at 10:05 EST (`6,901.61 -> 6,924.09`), clearing the 15M ORB High to print **Day High at 6,934.79** (10:15 EST) before rotating back down to **6,911.66 – 6,912.34**.\n* **Active POIs:**\n  * **Bullish FVG / Demand OB:** **6,900.60 – 6,914.30** (origin of the 10:05 EST displacement leg that broke short-term market structure).\n  * **Overhead Supply / Equilibrium:** **6,934.79** (intraday BSL / Day High), **6,958.26** (48H Equilibrium), **6,983.92** (Dec 14 Low), and **7,025.14** (PDH / 48H High).\n\n## 3. Live Chop Zone / No-Trade Zone:\n* **Chop / No-Trade Zone:** **6,912.34 – 6,927.51** (mid-range compression between the 10:05 EST displacement body and the 10:10–10:25 EST distribution cluster).\n* **Why Avoid:** With VIX at `24.59` and `^GSPC` sitting inside the middle of today's `6,891.38 – 6,934.79` range, entries here face two-way stop hunts ahead of London Close. Wait for price to either test the **6,900.60 – 6,906.81** demand pocket or cleanly break **6,934.79** / **6,891.38**.\n\n## 4. High Momentum / Explosive Zones:\n* **Upside Squeeze Trigger (`> 6,934.79`):** A 5m/15m close above **6,934.79** clears today's Buy-Side Liquidity (BSL) and opens a fast vacuum move toward **6,958.26** (48H Equilibrium) and **6,983.92** (Dec 14 Low).\n* **Downside Liquidation Trigger (`< 6,891.38`):** A 5m/15m close below **6,891.38** invalidates the 10:05 EST recovery, traps dip buyers from the PDL sweep, and triggers an accelerated SSL liquidation cascade into uncharted lower intraday price discovery.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | High-Probability Long / Liquidity Sweep Recovery (Demand OB / PDL Sweep) | `6,900.60 – 6,906.81` (or re-sweep of `6,893.48`) | 5m bullish engulfing / wick rejection inside the 10:05 EST displacement FVG (`6,900.60–6,906.81`) or after a shallow sweep of PDL (`6,893.48`) | `6,927.51` / `6,934.79` | `6,889.00` | `1 : 2.3` |\n| **[SP_B2]** | High-Momentum Breakout Long (Day High / BSL Clearance) | `6,934.79` | Strong 5m/15m candle close firmly above `6,934.79` followed by a shallow hold above `6,931.09` (15M ORB High) | `6,958.26` / `6,983.92` | `6,922.20` | `1 : 2.8` |\n| **[SP_S1]** | High-Probability Short / Supply Rejection (Supply OB / PDH Rejection) | `6,958.26` (or `7,025.14` PDH) | Exhaustion wick / 5m bearish CHoCH at 48H Equilibrium (`6,958.26`) or PDH (`7,025.14`) with rising DXY/10Y yield pressure | `6,934.79` / `6,912.34` | `6,970.00` | `1 : 2.5` |\n| **[SP_S2]** | High-Momentum Breakdown Short (Day Low / SSL Liquidation Cascade) | `6,891.38` | Impulsive 5m/15m candle close below `6,891.38` (Day Low & 48H Low) failing to immediately reclaim `6,893.48` | `6,870.00` / `6,850.00` | `6,904.00` | `1 : 2.4` |\n\n### Key Trading Levels Summary\n\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| `6,906.81` | Support / Demand Zone | **[SP_KB1]** | `[SP_KB1]` Top of 10:05 EST displacement FVG / primary intraday pullback support | `6,927.51 / 6,934.79` | `6,898.00` |\n| `6,900.60` | Support / Demand OB | **[SP_KB2]** | `[SP_KB2]` 10:05 EST institutional displacement origin & bullish OB base | `6,924.09 / 6,934.79` | `6,889.00` |\n| `6,893.48` | Support / PDL Sweep | **[SP_KB3]** | `[SP_KB3]` Previous Day Low (Dec 15) — key liquidity pool for stop-run reversals | `6,918.65 / 6,934.79` | `6,886.00` |\n| `6,891.38` | Deep Structural Demand | **[SP_KB4]** | `[SP_KB4]` Today's Day Low & 48H Low — last line of structural demand before breakdown | `6,912.34 / 6,931.09` | `6,883.00` |\n| `7,025.14` | Primary Resistance / PDH | **[SP_KS1]** | `[SP_KS1]` Previous Day High (Dec 15) & 48H High — major institutional supply ceiling | `6,983.92 / 6,958.26` | `7,038.00` |\n| `6,891.38` | Breakdown Floor / SSL | **[SP_KS2]** | `[SP_KS2]` Day Low & 48H Low SSL — decisive 5m close below triggers liquidation cascade | `6,870.00 / 6,850.00` | `6,904.00` |"
+  },
+  {
     "id": "SP500_20261216_203206",
     "timestamp": "2026-12-16T20:32:06+05:30",
     "timeDisplay": "08:32 PM, Dec 16",
@@ -354,14 +418,5 @@ window.sp500DailyPlanSummary = [
     "trigger": "Intraday Tactical Refresh",
     "source": "SP500-AI",
     "text": "**Why I stopped**\n\nThe live context you sent is empty:\n- Spot, Day High/Low, PDH/PDL, 48H Equilibrium and Swing Range are all `0`.\n- ES and NQ futures are `N/A`.\n- The heading template shows `Spot: $0`, but its trigger text references a previous trigger at 6994.74. So the upstream data injection failed after that run.\n\nYour data-integrity rules forbid fabricating levels or candles. Every setup ([SP_B1] to [SP_S2]) and every key level ([SP_KB1] to [SP_KS2]) needs real price anchors. If I invented them, the TP/SL levels and the JSON sync to the PWA would be wrong.\n\n**Options**\n1. **Pull the data from the canonical feeds.** I would fetch ^GSPC candles in this order: `/api/sp500Ohlc` (TradingView/Firestore), then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`. I would then derive spot, day high/low, PDH/PDL and equilibrium from them. I would label the output as built from those feeds, with the actual pull time. Tell me if you want this.\n2. **You paste the real numbers.** Send spot, day high/low, PDH/PDL and the swing range, and I'll produce the update in the exact 5-section format with the tables and the `json:app-data` block.\n3. **Investigate the failed injection.** I can check why the context builder sent zeros. The cause is probably a feed or token failure in the S&P briefing runner.\n\nWhich one do you want?"
-  },
-  {
-    "id": "SP500_20261215_210044",
-    "timestamp": "2026-12-15T21:00:44+05:30",
-    "timeDisplay": "09:00 PM, Dec 15",
-    "spot": "",
-    "trigger": "Intraday Tactical Refresh",
-    "source": "SP500-AI",
-    "text": "**Why I stopped**\n\nThe injected context is empty:\n- Spot, Day High/Low, PDH/PDL, 48H equilibrium and swing range are all `0`.\n- ES and NQ futures are `N/A`.\n- VIX 15, DXY 104 and the 10Y yield at 4.3% look like placeholder defaults, not live readings.\n\nEvery level in Section 5, the Key Trading Levels table and the `json:app-data` block would have to be invented. That breaks the data-integrity rule. The JSON would also sync to the Trading Journal PWA and show up as real S&P 500 levels. For example, a `[SP_B1]` sweep-recovery long needs a real PDL and demand OB, and none exists here.\n\n**Likely cause**\n\nThe S&P 500 feed returned nothing when the prompt was built. That is the primary `/api/sp500Ohlc` TradingView/Firestore feed, with the `/api/marketCandles?symbol=SP500` and Yahoo `^GSPC` fallbacks behind it. The garbled `â€“` and `ðŸ‡ºðŸ‡¸` characters also suggest an encoding problem in the prompt-builder script.\n\n**Options**\n\n1. **Retry live fetch (recommended):** I check the S&P 500 feed hierarchy (`/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`). If real candles come back, I compute the levels and write the full update. If they don't, I report which feeds failed.\n2. **You paste real values:** Give me the spot, day high/low, PDH/PDL, swing range and ES/NQ readings, and I'll generate the update immediately.\n3. **Diagnose the prompt builder:** I trace why the context came through as zeros and fix the script, including the encoding issue, without generating a briefing.\n\nWhich option do you want?"
   }
 ];
