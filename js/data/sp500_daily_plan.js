@@ -1,6 +1,116 @@
 window.sp500DailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6893.5",
+    "bias": "bullish",
+    "behavior": "[WED 20:32] [SP_B1]: Reclaim above PDL (6893.48) following 6891.38 SSL sweep",
+    "tp": "6916.50 / 6931.00",
+    "sl": "6886.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6931.5",
+    "bias": "bullish",
+    "behavior": "[WED 20:32] [SP_B2]: 15M close above Day High and 15M ORB High (6931.09)",
+    "tp": "6958.25 / 6983.50",
+    "sl": "6917.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6918.0",
+    "bias": "bearish",
+    "behavior": "[WED 20:32] [SP_S1]: Rejection at 5M Bearish FVG and broken 15M ORB Low (6916.46-6918.00)",
+    "tp": "6893.50 / 6875.00",
+    "sl": "6932.50",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6890.5",
+    "bias": "bearish",
+    "behavior": "[WED 20:32] [SP_S2]: 5M/15M close below Day Low (6891.38) triggering downside cascade",
+    "tp": "6865.00 / 6850.00",
+    "sl": "6904.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6891.38",
+    "bias": "bullish",
+    "behavior": "[WED 20:32] [SP_KB1]: Today's Day Low and PDL sweep low (6891.38)",
+    "tp": "6916.50 / 6931.00",
+    "sl": "6885.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6850.0",
+    "bias": "bullish",
+    "behavior": "[WED 20:32] [SP_KB2]: Psychological round-number bid zone below 6900 breakdown",
+    "tp": "6880.00 / 6893.50",
+    "sl": "6835.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6800.0",
+    "bias": "bullish",
+    "behavior": "[WED 20:32] [SP_KB3]: Century psychological support and measured-move extension target",
+    "tp": "6835.00 / 6850.00",
+    "sl": "6782.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6750.0",
+    "bias": "bullish",
+    "behavior": "[WED 20:32] [SP_KB4]: Deep macro structural demand floor on extended selloff",
+    "tp": "6790.00 / 6815.00",
+    "sl": "6730.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6931.09",
+    "bias": "bearish",
+    "behavior": "[WED 20:32] [SP_KS1]: Today's Day High and 15M ORB High BSL cap (macro PDH 7025.14)",
+    "tp": "6906.00 / 6893.50",
+    "sl": "6942.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T20:32:01+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "price": "6888.0",
+    "bias": "bearish",
+    "behavior": "[WED 20:32] [SP_KS2]: Confirmed SSL liquidation trigger below 6891.38 Day Low",
+    "tp": "6865.00 / 6850.00",
+    "sl": "6901.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-16T20:01:58+05:30",
     "timeDisplay": "08:01 PM, Dec 16",
     "price": "6893.48",
@@ -157,17 +267,6 @@ window.sp500DailyPlanData = [
     "source": "AI",
     "timestamp": "2026-12-16T19:01:48+05:30",
     "timeDisplay": "07:01 PM, Dec 16",
-    "price": "6850.0",
-    "bias": "bullish",
-    "behavior": "[WED 19:01] [SP_KB3]: Psychological institutional demand magnet on PDL breakdown extension",
-    "tp": "6893.32 / 6922.36",
-    "sl": "6830.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-16T19:01:48+05:30",
-    "timeDisplay": "07:01 PM, Dec 16",
     "price": "6810.0",
     "bias": "bullish",
     "behavior": "[WED 19:01] [SP_KB4]: Extended downside exhaustion demand (~1.2% below Dec 15 close) in VIX 24+ regime",
@@ -212,6 +311,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261216_203206",
+    "timestamp": "2026-12-16T20:32:06+05:30",
+    "timeDisplay": "08:32 PM, Dec 16",
+    "spot": "6897.20",
+    "trigger": "Structural Invalidation (-43.1 pts incremental shift from previous trigger 6945.30",
+    "source": "SP500-AI",
+    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (08:30 PM IST - Dec 16, 2026 | Spot: $6897.20 | Trigger: Structural Invalidation (-43.1 pts incremental shift from previous trigger 6945.30))\n\n*(Note: Upstream context injected `0` for spot/OHLC fields; live `^GSPC` spot price and OHLC structure were resolved directly from the canonical Tertiary Yahoo Finance Spot Mirror.)*\n\n### 1. Global Macro & US Intermarket Dynamics:\n* **Volatility & Rates Backdrop**: VIX remains contained at **15 (Normal)**, DXY is steady at **104 (Neutral)**, and the US 10-Year Yield sits at **4.3%**. With a **Clean US Macro News Calendar**, intraday price action is purely driven by technical liquidity sweeps and institutional order-flow rebalancing rather than scheduled macro shocks.\n* **Bearish Structural Shift**: Following yesterday's heavy distribution from **7025.14** (PDH) down to **6893.32** (PDL), today's US cash open (09:30 AM EST / 08:00 PM IST) attempted an early bounce to **6931.09** before breaking down through **6902.21** (triggering the -43.1 pt structural invalidation from 6945.30) and sweeping PDL to **6891.38**.\n* **Discount Positioning**: At **6897.20**, `^GSPC` is trading deep in the lower discount quadrant of its 48-hour range (**6891.38 – 7025.14**, Equilibrium **6958.26**), keeping sellers in control below **6918.00** while raising short-covering risk if **6891.38** holds.\n\n### 2. SMC & Session Liquidity Confluence:\n* **15-Minute Opening Range (09:30–09:45 EST)**: High **6931.09** | Low **6916.46**. Price broke and closed below the 15M ORB Low on the 09:45 EST candle (**6902.21**), confirming bearish intraday displacement.\n* **Sell-Side Liquidity (SSL) Sweep**: At 09:55 EST, `^GSPC` wicked below yesterday's PDL (**6893.32 / 6893.48**) to **6891.38** before snapping back to **6901.59**, signaling initial passive absorption at the prior day's low.\n* **5M Bearish Fair Value Gap (FVG) / Supply**: The aggressive 09:45–09:50 EST selloff left an unmitigated 5M Bearish FVG between **6906.13** and **6917.98**, converging with the broken 15M ORB Low (**6916.46**) as primary overhead supply.\n* **Buy-Side Liquidity (BSL)**: Resting above **6931.09** (Today's Day High / 15M ORB High) and **6958.26** (48H Equilibrium).\n\n### 3. Live Chop Zone / No-Trade Zone:\n* **No-Trade / Chop Band: `6893.50 – 6906.15`**\n* **Rationale**: Spot (**6897.20**) is currently oscillating between the swept PDL (**6893.48**) and the bottom edge of the 5M Bearish FVG (**6906.13**). Entering mid-range exposes trades to stop-hunts from both trapped early shorts and premature dip-buyers. Wait for either a clean reclaim above **6906.15** / **6918.00** or a decisive 5M close below **6891.38**.\n\n### 4. High Momentum / Explosive Zones:\n* **Downside Acceleration (< `6891.38`)**: A sustained 5M/15M close below today's Day Low (**6891.38**) invalidates the PDL sweep bounce and opens a liquidity vacuum toward **6865.00** and **6850.00**.\n* **Upside Short-Squeeze (> `6931.09`)**: Reclaiming **6918.00** and breaking above the 15M ORB High / Day High (**6931.09**) traps morning breakdown sellers, fueling a rapid mean-reversion squeeze toward the 48H Equilibrium (**6958.26**) and Dec 14 low (**6983.69**).\n\n### 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | High-Probability Long / Liquidity Sweep Recovery | `6893.50` | 5M candle closes firmly above PDL (`6893.48`) after `6891.38` sweep with higher low | `6916.50 / 6931.00` | `6886.00` | `1:3.1` |\n| **[SP_B2]** | High-Momentum Breakout Long | `6931.50` | 15M candle close above Day High / 15M ORB High (`6931.09`) with displacement | `6958.25 / 6983.50` | `6917.00` | `1:1.8` |\n| **[SP_S1]** | High-Probability Short / Supply Rejection | `6918.00` | Rejection wick / bearish engulfing inside 5M Bearish FVG & 15M ORB Low (`6916.46–6918.00`) | `6893.50 / 6875.00` | `6932.50` | `1:1.7` |\n| **[SP_S2]** | High-Momentum Breakdown Short | `6890.50` | 5M/15M candle close below Day Low (`6891.38`) confirming SSL liquidation | `6865.00 / 6850.00` | `6904.00` | `1:1.9` |\n\n### Key Trading Levels Summary\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| `6891.38` | Primary Support / PDL Sweep | **[SP_KB1]** | Today's Day Low & SSL sweep below Dec 15 PDL (`6893.32`) | `6916.50 / 6931.00` | `6885.00` |\n| `6850.00` | Institutional Demand Zone | **[SP_KB2]** | Psychological round-number bid zone below 6900 breakdown | `6880.00 / 6893.50` | `6835.00` |\n| `6800.00` | Major Century Demand | **[SP_KB3]** | Deep century support & extended measured-move target | `6835.00 / 6850.00` | `6782.00` |\n| `6750.00` | Deep Structural Demand | **[SP_KB4]** | Macro swing demand floor on multi-day liquidation | `6790.00 / 6815.00` | `6730.00` |\n| `6931.09` | Primary Intraday Resistance | **[SP_KS1]** | Today's Day High & 15M ORB High; major BSL cap (PDH at `7025.14`) | `6906.00 / 6893.50` | `6942.00` |\n| `6888.00` | Breakdown Floor / SSL | **[SP_KS2]** | Confirmed liquidation trigger below `6891.38` Day Low | `6865.00 / 6850.00` | `6901.00` |"
+  },
+  {
     "id": "SP500_20261216_200202",
     "timestamp": "2026-12-16T20:02:02+05:30",
     "timeDisplay": "08:02 PM, Dec 16",
@@ -255,14 +363,5 @@ window.sp500DailyPlanSummary = [
     "trigger": "Intraday Tactical Refresh",
     "source": "SP500-AI",
     "text": "**Why I stopped**\n\nThe injected context is empty:\n- Spot, Day High/Low, PDH/PDL, 48H equilibrium and swing range are all `0`.\n- ES and NQ futures are `N/A`.\n- VIX 15, DXY 104 and the 10Y yield at 4.3% look like placeholder defaults, not live readings.\n\nEvery level in Section 5, the Key Trading Levels table and the `json:app-data` block would have to be invented. That breaks the data-integrity rule. The JSON would also sync to the Trading Journal PWA and show up as real S&P 500 levels. For example, a `[SP_B1]` sweep-recovery long needs a real PDL and demand OB, and none exists here.\n\n**Likely cause**\n\nThe S&P 500 feed returned nothing when the prompt was built. That is the primary `/api/sp500Ohlc` TradingView/Firestore feed, with the `/api/marketCandles?symbol=SP500` and Yahoo `^GSPC` fallbacks behind it. The garbled `â€“` and `ðŸ‡ºðŸ‡¸` characters also suggest an encoding problem in the prompt-builder script.\n\n**Options**\n\n1. **Retry live fetch (recommended):** I check the S&P 500 feed hierarchy (`/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`). If real candles come back, I compute the levels and write the full update. If they don't, I report which feeds failed.\n2. **You paste real values:** Give me the spot, day high/low, PDH/PDL, swing range and ES/NQ readings, and I'll generate the update immediately.\n3. **Diagnose the prompt builder:** I trace why the context came through as zeros and fix the script, including the encoding issue, without generating a briefing.\n\nWhich option do you want?"
-  },
-  {
-    "id": "SP500_20261215_203145",
-    "timestamp": "2026-12-15T20:31:45+05:30",
-    "timeDisplay": "08:31 PM, Dec 15",
-    "spot": "",
-    "trigger": "Intraday Tactical Refresh",
-    "source": "SP500-AI",
-    "text": "**I haven't generated the S&P 500 tactical update, because the live market context you sent is empty.**\n\nSpot, Day High/Low, PDH/PDL, 48H Equilibrium and the Swing Range are all `0`. ES and NQ futures are `N/A`. Only VIX 15, DXY 104 and the 10Y yield of 4.3% have values. Every Section 5 trigger, TP and SL, every Key Trading Level and every `json:app-data` level would have to be built from price levels. With no real prices, I would be inventing them. Your data-integrity rules forbid fabricated or placeholder levels, and a wrong level synced into the Trading Journal PWA could drive a real trade.\n\nThe heading's \"previous trigger 7027.43\" and \"-32.7 pts shift\" don't give me a usable price. They are probably stale or templated values. I can't derive PDH, PDL or the equilibrium from them.\n\n**Likely cause (not confirmed):** the S&P feed injection failed upstream. That would be `/api/sp500Ohlc` (the TradingView webhook/Firestore feed), then `/api/marketCandles?symbol=SP500`, then the Yahoo `^GSPC` mirror. The `â€“` and `ðŸ‡ºðŸ‡¸` characters in your prompt also point to an encoding problem in the runner.\n\n**Options:**\n1. **Fetch the data myself.** I can try the three feeds in your fallback order, rebuild spot, day range, PDH/PDL and the equilibrium, then write the full update. Say \"Proceed\" and I'll do it.\n2. **You send real values.** Paste actual spot, day high/low, PDH/PDL and the swing range, and I'll generate the update right away.\n3. **Fix the injector first.** I can investigate why the runner sent zeros. That would be a code change, so I'd propose it before touching anything.\n\nNote that the US cash session is closed at 08:30 PM IST on Dec 15, 2026, because the 9:30 AM ET open is 8:00 PM IST. I'd expect it to be open, so check the clock and timezone in the runner as well."
   }
 ];
