@@ -1,6 +1,94 @@
 window.sp500DailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "6893.32",
+    "bias": "bullish",
+    "behavior": "[WED 18:03] [SP_B1]: Dec 15 PDL ($6,893.32) / Nov 20 low ($6,882.66) sweep and 5M reclaim above $6,900.00",
+    "tp": "6950.00 / 6983.70",
+    "sl": "6875.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "7025.14",
+    "bias": "bullish",
+    "behavior": "[WED 18:03] [SP_B2]: 15M candle close above Dec 15 PDH ($7,025.14) confirming short-covering expansion",
+    "tp": "7066.00 / 7126.60",
+    "sl": "7002.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "7010.0",
+    "bias": "bearish",
+    "behavior": "[WED 18:03] [SP_S1]: 48H Equilibrium ($7,010.00) & PDH ($7,025.14) gap-up supply rejection with 5M/15M CHoCH",
+    "tp": "6960.00 / 6920.00",
+    "sl": "7042.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "6882.66",
+    "bias": "bearish",
+    "behavior": "[WED 18:03] [SP_S2]: Nov 20 structural swing low ($6,882.66) breakdown triggering SSL liquidation cascade",
+    "tp": "6840.00 / 6800.00",
+    "sl": "6905.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "6950.0",
+    "bias": "bullish",
+    "behavior": "[WED 18:03] [SP_KB1]: Primary intraday pivot between Dec 15 close ($6,893.46) and Dec 14 low ($6,983.69)",
+    "tp": "6983.70 / 7010.00",
+    "sl": "6932.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "6860.0",
+    "bias": "bullish",
+    "behavior": "[WED 18:03] [SP_KB3]: Secondary demand shelf below Nov 20 low ($6,882.66) for exhaustion bounce",
+    "tp": "6910.00 / 6945.00",
+    "sl": "6840.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "6820.0",
+    "bias": "bullish",
+    "behavior": "[WED 18:03] [SP_KB4]: Deep panic-sell demand extension if elevated VIX drives full SSL flush",
+    "tp": "6882.00 / 6920.00",
+    "sl": "6798.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T18:03:57+05:30",
+    "timeDisplay": "06:03 PM, Dec 16",
+    "price": "7025.14",
+    "bias": "bearish",
+    "behavior": "[WED 18:03] [SP_KS1]: Dec 15 PDH and primary supply OB above 48H Equilibrium ($7,010.00)",
+    "tp": "6960.00 / 6920.00",
+    "sl": "7042.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-15T19:04:46+05:30",
     "timeDisplay": "07:04 PM, Dec 15",
     "price": "6984.0",
@@ -102,6 +190,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261216_180403",
+    "timestamp": "2026-12-16T18:04:03+05:30",
+    "timeDisplay": "06:04 PM, Dec 16",
+    "spot": "6893.46",
+    "trigger": "Scheduled 06:00 PM IST Update (US Macro Data & Pre-Market Trap Analysis",
+    "source": "SP500-AI",
+    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (06:00 PM IST - Dec 16, 2026 | Spot: $6,893.46 | Trigger: Scheduled 06:00 PM IST Update (US Macro Data & Pre-Market Trap Analysis))\n\n> *Data Integrity Note: The upstream context feed passed `0` / `N/A` placeholders; live spot and intermarket telemetry below was resolved directly from the canonical Yahoo Finance feeds (`^GSPC`, `ES=F`, `NQ=F`, `^VIX`, `DX-Y.NYB`, `^TNX`) as of 06:00 PM IST (07:30 AM EST).*\n\n## 1. Global Macro & US Intermarket Dynamics:\n* **Spot & Pre-Market Divergence:** `^GSPC` closed Dec 15 at **$6,893.46** (right on its session low of **$6,893.32**, down -91.12 pts from Dec 14's close of **$6,984.58**). However, overnight US index futures are staging an aggressive relief bounce ahead of the 09:30 AM EST (08:00 PM IST) cash open: **ES Futures (`ES=F`)** trade at **6,998.50** (+0.56% vs. 6,959.75 prev close) and **NQ Futures (`NQ=F`)** lead at **26,307.25** (+1.12% vs. 26,016.25 prev close).\n* **Volatility & Macro Headwinds:** **VIX (`^VIX`)** sits elevated at **24.49** (down slightly from 25.40, signaling wide intraday ATR and heightened stop-hunt risk). **DXY (`DX-Y.NYB`)** is firm at **106.404** (+0.65%) alongside the **10Y Yield (`^TNX`)** at **4.839%**, creating a macro ceiling that makes chasing a pre-market gap-up directly into overhead supply dangerous without cash-open confirmation.\n* **US Macro News Guard:** Clean Calendar — price action will be governed purely by liquidity sweeps, opening-range positioning, and intermarket yield/dollar flows.\n\n## 2. SMC & Session Liquidity Confluence:\n* **48-Hour Structure:** The 48H range spans **$6,893.32 – $7,126.60**, placing **48H Equilibrium** at **$7,009.96 (~$7,010.00)**. Cash price closed in deep discount at **$6,893.46**, while ES pre-market futures (`6,998.50`) imply an opening test right into the **Dec 14 Low ($6,983.69) – 48H Equilibrium ($7,010.00)** zone.\n* **Buy-Side Liquidity (BSL) & Supply:** Overhead BSL rests above **Dec 15 PDH ($7,025.14)** and **Dec 14 High ($7,126.60)**. Because Dec 15 sold off impulsively from `7,025.14` to `6,893.32`, the **`7,010.00 – 7,025.14`** band acts as a prime Bearish Supply Order Block / Gap-Up Trap zone if early buyers fail to hold above `7,000`.\n* **Sell-Side Liquidity (SSL) & Demand:** Immediate SSL sits below **Dec 15 PDL ($6,893.32)** and the **Nov 20, 2026 Swing Low ($6,882.66)** — a critical multi-week structural floor.\n\n## 3. Live Chop Zone / No-Trade Zone:\n* **Chop / Indecision Band:** **$6,965.00 – $7,000.00** (bridging the Dec 14 Low at `$6,983.69` and psychological `$7,000` handle).\n* **Why Avoid:** With `VIX` at `24.49` and ES futures implying a ~100-point cash gap-up from `$6,893.46` into `$6,983 – $7,000`, the first 15 minutes (08:00–08:15 PM IST) are prone to violent two-sided wicks as overnight longs take profit and trapped shorts cover. Wait for the **15M Opening Range** to close before committing capital.\n\n## 4. High Momentum / Explosive Zones:\n* **Bullish Expansion Trigger (`> $7,025.14`):** A decisive 15M candle close above **Dec 15 PDH ($7,025.14)** invalidates the Dec 15 breakdown, forces systematic short-covering, and opens an air pocket toward **$7,066.17** (Dec 11 close) and **$7,126.60** (Dec 14 high).\n* **Bearish Liquidation Trigger (`< $6,882.66`):** A clean breakdown and retest failure below the **Nov 20 Swing Low ($6,882.66)** clears the last major 3-month structural floor, triggering a high-velocity SSL cascade toward **$6,840.00** and **$6,800.00**.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **[SP_B1]** | Liquidity Sweep Recovery Long | **$6,893.32 – $6,900.00** | Sweep of Dec 15 PDL (`$6,893.32`) / Nov 20 low (`$6,882.66`) followed by 5M bullish engulfing reclaim above `$6,900.00` | $6,950.00 / $6,983.70 | $6,875.00 | 1 : 3.0+ |\n| **[SP_B2]** | High-Momentum Breakout Long | **$7,025.14** | 15M candle close firmly above Dec 15 PDH (`$7,025.14`) with NQ leadership and shallow retest hold above `$7,015.00` | $7,066.00 / $7,126.60 | $7,002.00 | 1 : 2.5+ |\n| **[SP_S1]** | Supply Rejection Short | **$7,010.00 – $7,025.14** | Pre-market gap-up stalls into 48H Eq (`$7,010.00`) / PDH (`$7,025.14`) with 5M/15M bearish CHoCH or long upper wick rejection | $6,960.00 / $6,920.00 | $7,042.00 | 1 : 2.6+ |\n| **[SP_S2]** | High-Momentum Breakdown Short | **$6,882.66** | 5M/15M close below Nov 20 structural low (`$6,882.66`) with DXY strength (`>106.40`) and failed bounce below `$6,893.00` | $6,840.00 / $6,800.00 | $6,905.00 | 1 : 2.8+ |\n\n### Key Trading Levels Summary\n\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **$6,950.00** | Support / Intraday Pivot | **[SP_KB1]** | Mid-range intraday demand pivot between Dec 15 close (`$6,893.46`) and Dec 14 low (`$6,983.69`) | $6,983.70 / $7,010.00 | $6,932.00 |\n| **$6,893.32** | Support / PDL Demand | **[SP_KB2]** | Dec 15 PDL and cash close liquidity pool; primary sweep-and-reclaim long zone | $6,950.00 / $6,983.70 | $6,878.00 |\n| **$6,860.00** | Structural Demand | **[SP_KB3]** | Secondary demand shelf below Nov 20 low (`$6,882.66`) for exhaustion bounce attempts | $6,910.00 / $6,945.00 | $6,840.00 |\n| **$6,820.00** | Deep Structural Demand | **[SP_KB4]** | Deep panic-sell demand extension if `VIX > 25` drives a full SSL liquidation flush | $6,882.00 / $6,920.00 | $6,798.00 |\n| **$7,025.14** | Resistance / PDH Supply | **[SP_KS1]** | Dec 15 PDH and Supply OB just above 48H Equilibrium (`$7,010.00`); primary gap-up rejection zone | $6,960.00 / $6,920.00 | $7,042.00 |\n| **$6,882.66** | Breakdown Floor / SSL | **[SP_KS2]** | Nov 20, 2026 multi-week swing low; clean breakdown triggers accelerated SSL liquidation | $6,840.00 / $6,800.00 | $6,905.00 |"
+  },
+  {
     "id": "SP500_20261215_211618",
     "timestamp": "2026-12-15T21:16:18+05:30",
     "timeDisplay": "09:16 PM, Dec 15",
@@ -145,14 +242,5 @@ window.sp500DailyPlanSummary = [
     "trigger": "Scheduled 07:00 PM IST Update (US RTH Opening Bell & ORB",
     "source": "SP500-AI",
     "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (07:03 PM IST - Dec 15, 2026 | Spot: $6,984.58 | Trigger: Scheduled 07:00 PM IST Update (US RTH Opening Bell & ORB))\n\n## 1. Global Macro & US Intermarket Dynamics:\n* **Data Feed Note:** The upstream prompt context supplied placeholder zeros (`0` / `N/A`); live spot and intermarket telemetry below was fetched directly from the canonical Yahoo Finance Spot Mirror (`^GSPC`) and futures/rates feeds prior to the US RTH opening bell (09:30 AM EST / 20:00 IST).\n* **S&P 500 Spot (`^GSPC`):** Last completed RTH close (Dec 14) at **6,984.58** after an intraday selloff from **7,126.60** (PDH) down to **6,983.69** (PDL).\n* **Futures Overnight Positioning:** **ES (`ES=F`)** is trading at **7,106.75** (+52.50 / +0.74% vs. 7,054.25 prev close; range 7,058.75–7,126.00) and **NQ (`NQ=F`)** at **26,533.50** (+272.75 / +1.04% vs. 26,260.75 prev close), signaling a strong pre-market risk-on bid and likely gap-up toward the Dec 14 mid-range / 48H equilibrium at the RTH open.\n* **Volatility & Rates:** **VIX (`^VIX`)** is elevated at **23.30** (cooling from 24.61 prev close), **DXY (`DX-Y.NYB`)** is firm at **106.04**, and the **US 10Y Yield (`^TNX`)** sits at **4.859%**. Elevated yields and VIX > 20 require strict 15-minute Opening Range (ORB) confirmation before fading or chasing the open.\n* **US Macro News Guard:** Clean Calendar.\n\n## 2. SMC & Session Liquidity Confluence:\n* **48H Range & Equilibrium:** Dec 11–Dec 14 swing range spans **6,983.69 – 7,126.60**, placing **48H Equilibrium (50%) at 7,055.15**.\n* **Buy-Side Liquidity (BSL) / Supply Pools:**\n  * **7,124.74 – 7,126.60:** Double-top BSL cluster formed by Dec 11 High (`7124.74`) and Dec 14 PDH (`7126.60`).\n  * **7,085.94:** Dec 14 16:30 UTC 1H Bearish Order Block / institutional selloff origin.\n* **Sell-Side Liquidity (SSL) / Demand Pools:**\n  * **7,002.79 – 7,005.53:** Dec 14 intraday demand shelf just above the 7,000 psychological handle.\n  * **6,983.69 – 6,984.58:** Dec 14 PDL and closing low; primary SSL pool resting below yesterday's low.\n  * **6,882.66:** 1-Month macro swing low / deep structural demand.\n\n## 3. Live Chop Zone / No-Trade Zone:\n* **No-Trade / Chop Zone:** **7,029.00 – 7,055.00**\n* **Rationale:** This band bridges the Dec 11 Low (`7029.13`), Dec 14 afternoon bounce high (`7036.04`), and the 48H Equilibrium (`7055.15`). With VIX at 23.30 and ES futures pointing to an opening gap into this mid-range, taking entries inside 7,029–7,055 invites two-sided stop-hunts during the first 15 minutes of US RTH. Wait for the 15M ORB close and a clean break/retest outside this zone.\n\n## 4. High Momentum / Explosive Zones:\n* **Bullish Expansion Above 7,127.00 (PDH Breakout):** Clearing the Dec 11/Dec 14 double-top BSL (`7124.74–7126.60`) triggers short-covering toward Dec 9 low / supply at **7,157.31** and **7,205.00**.\n* **Bearish Liquidation Below 6,983.00 (PDL Breakdown):** A sustained 5m/15m close below **6,983.69** sweeps Dec 14 SSL and opens an air pocket toward **6,940.00** and the 1M macro low at **6,882.66**.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [SP_B1] | High-Probability Long / Liquidity Sweep Recovery (Demand OB / PDL Sweep) | 6984.00 | Sweep below 6983.69 PDL followed by 5m/15m bullish engulfing close back above 6985.00 with rising momentum | 7035.00 / 7055.00 | 6965.00 | 1:2.68 / 1:3.74 |\n| [SP_B2] | High-Momentum Breakout Long (Day High / BSL Clearance) | 7127.00 | 15m ORB or 5m candle close firmly above 7126.60 PDH with shallow pullback hold above 7124.00 | 7157.00 / 7205.00 | 7105.00 | 1:1.36 / 1:3.55 |\n| [SP_S1] | High-Probability Short / Supply Rejection (Supply OB / PDH Rejection) | 7125.00 | Wick rejection / bearish CHoCH on 5m after testing 7124.74–7126.60 double-top BSL zone | 7086.00 / 7055.00 | 7145.00 | 1:1.95 / 1:3.50 |\n| [SP_S2] | High-Momentum Breakdown Short (Day Low / SSL Liquidation Cascade) | 6982.00 | 5m/15m close below 6983.69 PDL with failed retest of 6985.00 and expanding downside displacement | 6940.00 / 6883.00 | 7005.00 | 1:1.83 / 1:4.30 |\n\n### Key Trading Levels Summary\n\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 7003.00 | Primary Support / Demand OB | [SP_KB1] | Dec 14 16:30–17:30 UTC intraday demand base (7002.79) aligned with 7,000 psychological support | 7035.00 / 7055.00 | 6982.00 |\n| 6984.00 | Support / PDL & SSL Pool | [SP_KB2] | Dec 14 PDL (6983.69) and closing low (6984.58); prime liquidity sweep and reclaim level | 7035.00 / 7055.00 | 6965.00 |\n| 6940.00 | Support / Intermediate Demand | [SP_KB3] | Intermediate macro liquidity shelf between PDL and 1M swing low | 6984.00 / 7003.00 | 6918.00 |\n| 6883.00 | Deep Structural Demand | [SP_KB4] | 1-Month macro swing low (6882.66); major higher-timeframe demand floor | 6940.00 / 6984.00 | 6855.00 |\n| 7126.60 | Primary Resistance / PDH & BSL | [SP_KS1] | Dec 14 PDH (7126.60) & Dec 11 High (7124.74) double-top buy-side liquidity cluster | 7086.00 / 7055.00 | 7145.00 |\n| 7086.00 | Breakdown Origin / 1H Supply OB | [SP_KS2] | Dec 14 16:30 UTC 1H bearish order block (7085.94) marking institutional selloff origin | 7055.00 / 7029.00 | 7105.00 |"
-  },
-  {
-    "id": "SP500_20261214_221623",
-    "timestamp": "2026-12-14T22:16:23+05:30",
-    "timeDisplay": "10:16 PM, Dec 14",
-    "spot": "",
-    "trigger": "Intraday Tactical Refresh",
-    "source": "SP500-AI",
-    "text": "Unable to generate the **S&P 500 (`^GSPC`) Intraday Tactical Update** because the required live spot market data is missing (`0` / `N/A`) in the provided context:\n\n- **Current Spot Price:** `0`\n- **Day High / Day Low:** `0` / `0`\n- **Previous Day High (PDH) / Previous Day Low (PDL):** `0` / `0`\n- **48H Equilibrium / Swing Range:** `0` / `0 – 0`\n- **ES Futures / NQ Futures:** `N/A` / `N/A`\n\nPer the **Strict Data Integrity** and **Constraint & Skipping Transparency** rules, I cannot fabricate or estimate price levels, liquidity zones, trade setups (`[SP_B1]`, `[SP_B2]`, `[SP_S1]`, `[SP_S2]`), key levels (`[SP_KB1]`–`[SP_KB4]`, `[SP_KS1]`–`[SP_KS2]`), or a `json:app-data` payload when upstream market data is unavailable.\n\n### Next Steps\n1. Verify the upstream `^GSPC` feed (TradingView webhook `/api/sp500Ohlc`, backend `/api/marketCandles?symbol=SP500`, or Yahoo Finance `^GSPC` mirror) and re-run the briefing script.\n2. Alternatively, share the live `^GSPC` **Spot Price**, **Day High/Low**, and **PDH/PDL** values here, and I will generate the full tactical update and `json:app-data` block."
   }
 ];
