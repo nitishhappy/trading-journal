@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-16T09:30:51+05:30",
+    "timeDisplay": "09:30 AM, Dec 16",
+    "price": "84200",
+    "bias": "bullish",
+    "behavior": "[WED 09:30] [B1]: 5m close above 84,200 after ORB closes with expanding green volume",
+    "tp": "84,334 / 84,407",
+    "sl": "84,060",
+    "status": "na",
+    "spread": "Buy 84,200 CE + Sell 84,400 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T09:30:51+05:30",
+    "timeDisplay": "09:30 AM, Dec 16",
+    "price": "84640",
+    "bias": "bullish",
+    "behavior": "[WED 09:30] [B2]: Sustained 5m close above 84,640 and retest hold, confirming BSL sweep failed and supply OB 84,602 is absorbed",
+    "tp": "84,723 / 84,900",
+    "sl": "84,560",
+    "status": "na",
+    "spread": "Buy 84,600 CE + Sell 84,800 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T09:30:51+05:30",
+    "timeDisplay": "09:30 AM, Dec 16",
+    "price": "84060",
+    "bias": "bearish",
+    "behavior": "[WED 09:30] [S1]: 15m close below 84,060 with expanding red volume, with no reclaim of the ORB low",
+    "tp": "83,900 / 83,750",
+    "sl": "84,160",
+    "status": "na",
+    "spread": "Buy 84,000 PE + Sell 83,800 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-16T09:30:51+05:30",
+    "timeDisplay": "09:30 AM, Dec 16",
+    "price": "84600",
+    "bias": "bearish",
+    "behavior": "[WED 09:30] [S2]: Wick above 84,622 equal highs that closes back below 84,600 on the 5m, confirming rejection and mean reversion",
+    "tp": "84,407 / 84,200",
+    "sl": "84,700",
+    "status": "na",
+    "spread": "Buy 84,600 PE + Sell 84,400 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-16T09:17:12+05:30",
     "timeDisplay": "09:17 AM, Dec 16",
     "price": "84000",
@@ -1539,6 +1587,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261216_093055",
+    "timestamp": "2026-12-16T09:30:55+05:30",
+    "timeDisplay": "09:30 AM, Dec 16",
+    "spot": "84096",
+    "trigger": "Extreme Directional Flush (367 pts move >= 330 pts threshold",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (09:30 AM IST - Dec 16, 2026 | Spot: 84096 | Trigger: Extreme Directional Flush (367 pts move >= 330 pts threshold))\n\n**4. SENSEX Analysis & Key Levels**\n\n| Level | Type | Logic/Significance |\n|---|---|---|\n| ⚪ 84622.54 | BSL / Equal Highs (4 taps) | Top of the 1H shelf. Stop-hunt SFP risk. |\n| 🔴 84602.55 | Bearish Supply OB | Origin of the -113.55 flush. |\n| ⚪ 84407.46 | 1H Micro-EQ | Strict chop anchor. |\n| ⚪ 84334.64 | ORB High / Day High | 15M opening range ceiling. |\n| ⚪ 84197.71 | Daily 50% EQ | Spot is below it, in discount. |\n| 🟢 84060.79 | ORB Low / Day Low | Spot is about 35 pts above it. A 15m close below it confirms continuation. |\n\n- Spot sits in the lower part of the 15M ORB, below Daily EQ, so the bias is neutral to bearish until 84197 is reclaimed.\n- Wait for the 15M ORB close before any reversal entry. Don't trade the 09:25 candle.\n\n3. Live Chop Zone / No-Trade Zone:\n- Chop Zone (84060 - 84200): Inside the ORB lower half and Daily EQ. Wait for a 5m close outside it.\n- No-Trade Zone (84330 - 84450): ORB high, 1H micro-EQ and the 2H swing EQ at 84457 are stacked here. Expect rotation.\n- No-Trade (Pre-ORB close): Don't enter on the first 15 minutes of candles.\n\n**6. SMC / Price Action Perspective**\n\n4. High Momentum / Explosive Zones:\n- Liquidity Sweep (Below 84060.79): Sell-side sweep of the day low. A 15m close below with red volume expands toward 83900 and 83750. If it reclaims instead, it is a sweep and reversal.\n- Bearish Expansion (Break 84060 and hold): Sell stops sit under the ORB low. Momentum is likely fast, with no demand structure until 83900.\n- Bullish Reclaim (5m close above 84200 and 84334): Takes back Daily EQ and ORB high. Targets are 84407 and then the supply OB at 84602.\n- BSL Stop-Hunt SFP (84602 - 84640): Four equal highs sit just above the supply OB. A wick above 84622 that closes back below is a short-covering trap and a fade to 84407.\n- Supply Breakout (5m close above 84640 with absorption): Invalidates the SFP and opens the 2H high at 84723.\n\n**7. Tactical Trading Plan & Action Triggers**\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (Daily EQ Reclaim): 5m close above 84200 after the ORB closes, with expanding green volume. | TP: 84334 / 84407 | SL: 84060 | 💡 Buy 84200 CE + Sell 84400 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Supply Breakout After SFP Fails): 5m close above 84640 that holds on a retest. | TP: 84723 / 84900 | SL: 84560 | 💡 Buy 84600 CE + Sell 84800 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (ORB Low Breakdown): 15m close below 84060 with expanding red volume. | TP: 83900 / 83750 | SL: 84160 | 💡 Buy 84000 PE + Sell 83800 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (BSL Sweep Rejection): Wick above 84622 that closes back below 84600 on the 5m. | TP: 84407 / 84200 | SL: 84700 | 💡 Buy 84600 PE + Sell 84400 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20261216_091716",
     "timestamp": "2026-12-16T09:17:16+05:30",
     "timeDisplay": "09:17 AM, Dec 16",
