@@ -2927,6 +2927,15 @@
 
         function reloadPlanDataScript(assetName) {
             return new Promise((resolve) => {
+                let settled = false;
+                const finish = (ok) => {
+                    if (settled) return;
+                    settled = true;
+                    clearTimeout(timeoutId);
+                    resolve(ok);
+                };
+                const timeoutId = setTimeout(() => finish(false), 4000);
+
                 const scriptId = `dyn-${assetName}-script`;
                 const oldScript = document.getElementById(scriptId);
                 if (oldScript) oldScript.remove();
@@ -2941,11 +2950,11 @@
                     const histScript = document.createElement('script');
                     histScript.id = histId;
                     histScript.src = `js/data/nifty_historical_briefings.js?t=${Date.now()}`;
-                    histScript.onload = () => resolve(true);
-                    histScript.onerror = () => resolve(true);
+                    histScript.onload = () => finish(true);
+                    histScript.onerror = () => finish(true);
                     document.body.appendChild(histScript);
                 };
-                script.onerror = () => resolve(false);
+                script.onerror = () => finish(false);
                 document.body.appendChild(script);
             });
         }
