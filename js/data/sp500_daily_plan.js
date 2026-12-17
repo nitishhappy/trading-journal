@@ -1,13 +1,90 @@
 window.sp500DailyPlanData = [
 {
     "source": "AI",
-    "timestamp": "2026-12-17T23:25:56+05:30",
-    "timeDisplay": "11:25 PM, Dec 17",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
     "price": "7157.25",
     "bias": "bullish",
-    "behavior": "[THU 23:25] [SP_B1]: 5M pullback low & liquidity sweep recovery trigger above 7160.00",
-    "tp": "7177.00 / 7190.00",
-    "sl": "7148.00",
+    "behavior": "[THU 23:32] [SP_B1]: Sweep of 12:20 EST SSL (7157.25) into 7154.25 FVG with 5M bullish CHoCH",
+    "tp": "7178.95 / 7200.00",
+    "sl": "7147.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "price": "7178.95",
+    "bias": "bullish",
+    "behavior": "[THU 23:32] [SP_B2]: 5M/15M close above Day High & 5D High (7178.95) BSL clearance",
+    "tp": "7200.67 / 7225.00",
+    "sl": "7168.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "price": "7204.89",
+    "bias": "bearish",
+    "behavior": "[THU 23:32] [SP_S1]: Bearish 5M MSS rejection inside Dec 7-8 HTF Supply OB (7200.67-7204.89)",
+    "tp": "7178.95 / 7160.00",
+    "sl": "7216.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "price": "7154.25",
+    "bias": "bearish",
+    "behavior": "[THU 23:32] [SP_S2]: 5M close below 7157.25 SSL and 7154.25 Bull FVG triggering liquidation cascade",
+    "tp": "7130.32 / 7124.53",
+    "sl": "7166.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "price": "7161.0",
+    "bias": "bullish",
+    "behavior": "[THU 23:32] [SP_KB1]: Primary intraday support at 11:40 / 12:30 5M Bull FVG (7160.69-7164.14)",
+    "tp": "7178.95 / 7200.00",
+    "sl": "7151.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "price": "7126.6",
+    "bias": "bullish",
+    "behavior": "[THU 23:32] [SP_KB2]: Dec 14 HTF high flipped to support aligned with 10:40 Bull FVG (7124.53-7130.32)",
+    "tp": "7157.25 / 7175.00",
+    "sl": "7115.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "price": "7097.26",
+    "bias": "bullish",
+    "behavior": "[THU 23:32] [SP_KB3]: 15M Opening Range High & 09:45 Bull FVG (7097.26-7104.34) breakout origin",
+    "tp": "7126.60 / 7154.00",
+    "sl": "7085.00",
+    "status": "na"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T23:32:51+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "price": "7055.47",
+    "bias": "bullish",
+    "behavior": "[THU 23:32] [SP_KB4]: Session Open / Day Low & Gap-Up Base above 48H Equilibrium (7032.39)",
+    "tp": "7097.26 / 7125.00",
+    "sl": "7040.00",
     "status": "na"
   },
   {
@@ -52,28 +129,6 @@ window.sp500DailyPlanData = [
     "behavior": "[THU 23:25] [SP_KB2]: 21:35-21:40 IST 15M bullish continuation shelf",
     "tp": "7158.00 / 7175.00",
     "sl": "7128.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-17T23:25:56+05:30",
-    "timeDisplay": "11:25 PM, Dec 17",
-    "price": "7126.6",
-    "bias": "bullish",
-    "behavior": "[THU 23:25] [SP_KB3]: Dec 14 swing high flipped into institutional demand base",
-    "tp": "7155.00 / 7177.00",
-    "sl": "7116.00",
-    "status": "na"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-17T23:25:56+05:30",
-    "timeDisplay": "11:25 PM, Dec 17",
-    "price": "7055.47",
-    "bias": "bullish",
-    "behavior": "[THU 23:25] [SP_KB4]: Dec 17 session open & gap-up demand origin",
-    "tp": "7095.00 / 7125.00",
-    "sl": "7042.00",
     "status": "na"
   },
   {
@@ -212,6 +267,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261217_233253",
+    "timestamp": "2026-12-17T23:32:53+05:30",
+    "timeDisplay": "11:32 PM, Dec 17",
+    "spot": "7178.87",
+    "trigger": "Structural Invalidation (+67.2 pts incremental shift from previous trigger 7108.83",
+    "source": "SP500-AI",
+    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (11:30 PM IST - Dec 17, 2026 | Spot: $7178.87 | Trigger: Structural Invalidation (+67.2 pts incremental shift from previous trigger 7108.83))\n\n> *Data Integrity Note: The automated context payload arrived with `0` spot placeholders and stale intermarket values. Per the Canonical Market Data Hierarchy, live `^GSPC` Spot (`7178.87`), OHLC, and intermarket feeds were fetched directly from the Yahoo Finance Spot Mirror.*\n\n1. Global Macro & US Intermarket Dynamics:\n- **Index Momentum & Gap Expansion**: `^GSPC` opened with a massive gap-up at `7055.47` (clearing Previous Day High `6993.77` and Previous Close `6974.08`) and has rallied **+204.79 pts (+2.94%)** to print a fresh intraday and 5-day high at `7178.95` (currently `7178.87` at 13:02 EST).\n- **Intermarket Confirmation**:\n  - **VIX (`^VIX`)**: Crushed **-13.38%** to `20.59`, confirming aggressive short-covering and systematic volatility compression.\n  - **US Dollar Index (`DX-Y.NYB`)**: Softened **-0.43%** to `106.16`, providing a tailwind for risk assets.\n  - **10Y Treasury Yield (`^TNX`)**: Ticked up **+1.72%** to `4.979%` on risk-on rotation out of bonds into equities.\n  - **Futures Leadership**: `NQ=F` (`27570.75`, **+3.96%**) is outperforming `ES=F` (`7241.00`, **+2.96%**), signaling institutional mega-cap tech accumulation.\n- **Macro Calendar**: Clean US macro calendar for the remainder of the session, leaving price action driven purely by intraday liquidity and dealer gamma positioning.\n\n2. SMC & Session Liquidity Confluence:\n- **Market Structure**: Firmly **Bullish** on 5M, 15M, and 1H timeframes. Price invalidated the prior `7108.83` trigger zone, cleared the Dec 11 (`7124.74`) and Dec 14 (`7126.60`) HTF swing highs, and is pressing into fresh Buy-Side Liquidity (BSL) at `7178.95`.\n- **15M Opening Range (09:30–09:45 EST)**: `7055.47 – 7097.26`. Price broke cleanly above the 15M ORB High (`7097.26`) at 09:45 EST, leaving an unfilled Bullish FVG (`7097.26 – 7104.34`) and never looked back.\n- **Active 5M/15M Fair Value Gaps (FVGs) & Order Blocks**:\n  - Immediate Bull FVG: `7171.70 – 7173.61` (12:45 EST) and `7162.42 – 7167.08` (12:30 EST).\n  - Intraday Higher Low (SSL): `7157.25` (12:20 EST pullback low), resting directly above the `7154.25 – 7154.61` Bull FVG.\n  - Major Structural Flip Zone: `7124.53 – 7130.32` (10:40 EST Bull FVG aligned with Dec 11/14 HTF highs).\n- **48H Range & Equilibrium**: `48H High: 7178.87` | `48H Low (PDL): 6885.91` | `48H Equilibrium: 7032.39`. Spot is trading deep in the upper premium quadrant.\n- **Overhead HTF Supply**: `7200.67 – 7204.89` (Dec 7–8 breakdown lows turned Supply OB) and `7266.13` (Dec 10 high).\n\n3. Live Chop Zone / No-Trade Zone:\n- **No-Trade / Chop Band (`7167.00 – 7176.50`)**: Price is extended +123 pts off the Day Low (`7055.47`) and sitting just below `7178.95` resistance. Entering fresh longs mid-range inside `7167.00 – 7176.50` offers poor Risk:Reward and exposes entries to sudden profit-taking sweeps.\n- **Rule**: Wait for either a clean 5M/15M close above `7178.95` for continuation, or a controlled pullback into `7160.69 – 7157.25` demand.\n\n4. High Momentum / Explosive Zones:\n- **Upside Breakout Zone (`> 7178.95`)**: A sustained 5M candle close above `7178.95` clears intraday BSL and triggers a fast gamma-squeeze leg toward the psychological `7200.00` handle and the `7204.89` HTF Supply OB.\n- **Downside Liquidation / Air-Pocket (`< 7154.25`)**: A decisive breakdown below the `7157.25` intraday Higher Low and `7154.25` FVG invalidates the afternoon bullish structure, opening a rapid mean-reversion flush into the `7126.60` HTF flip zone.\n\n5. 5-Min / 15-Min Action Plan & Triggers (Direct Index Trading):\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| `[SP_B1]` | High-Probability Long / Liquidity Sweep Recovery | `7157.25` | Sweep of 12:20 EST SSL (`7157.25`) into `7154.25` FVG followed by a 5M bullish engulfing / CHoCH close back above `7162.50` | `7178.95` / `7200.00` | `7147.00` | `1 : 2.1` |\n| `[SP_B2]` | High-Momentum Breakout Long | `7178.95` | 5M/15M full-body candle close above `7178.95` Day High with expanding futures (`ES=F`) volume and no upper-wick rejection | `7200.67` / `7225.00` | `7168.00` | `1 : 2.0` |\n| `[SP_S1]` | High-Probability Short / Supply Rejection | `7204.89` | Rejection wick / bearish 5M MSS inside the `7200.67 – 7204.89` Dec 7–8 HTF Supply OB | `7178.95` / `7160.00` | `7216.00` | `1 : 2.3` |\n| `[SP_S2]` | High-Momentum Breakdown Short | `7154.25` | 5M close below `7157.25` SSL and `7154.25` Bull FVG with bearish displacement and VIX ticking above `21.00` | `7130.32` / `7124.53` | `7166.00` | `1 : 2.1` |\n\n### Key Trading Levels Summary\n| Level | Type | Setup | Logic / Significance | Take Profit (TP) | Stop Loss (SL) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| `7161.00` | Support / Demand Zone | `[SP_KB1]` | Primary intraday support at 11:40 / 12:30 5M Bull FVG (`7160.69 – 7164.14`) above `7157.25` SSL | `7178.95` / `7200.00` | `7151.00` |\n| `7126.60` | Support / HTF Flip | `[SP_KB2]` | Dec 14 HTF high flipped to support, confluencing with 10:40 Bull FVG (`7124.53 – 7130.32`) | `7157.25` / `7175.00` | `7115.00` |\n| `7097.26` | Support / ORB High | `[SP_KB3]` | 15M Opening Range High & 09:45 Bull FVG (`7097.26 – 7104.34`) institutional breakout origin | `7126.60` / `7154.00` | `7085.00` |\n| `7055.47` | Deep Structural Demand | `[SP_KB4]` | Today's Open / Day Low & Gap-Up Base (just above `7032.39` 48H Equilibrium) | `7097.26` / `7125.00` | `7040.00` |\n| `7204.89` | Resistance / HTF Supply | `[SP_KS1]` | Primary overhead resistance at Dec 7–8 HTF breakdown lows (`7200.67 – 7204.89`) | `7178.95` / `7160.00` | `7216.00` |\n| `7154.25` | Breakdown Floor / SSL | `[SP_KS2]` | Structural breakdown floor below 12:20 SSL (`7157.25`) & 11:30 FVG; loss triggers air-pocket flush | `7130.32` / `7124.53` | `7166.00` |"
+  },
+  {
     "id": "SP500_20261217_232558",
     "timestamp": "2026-12-17T23:25:58+05:30",
     "timeDisplay": "11:25 PM, Dec 17",
