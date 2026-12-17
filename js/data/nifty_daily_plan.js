@@ -1,6 +1,54 @@
 window.dailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-17T09:17:57+05:30",
+    "timeDisplay": "09:17 AM, Dec 17",
+    "price": "25665",
+    "bias": "bullish",
+    "behavior": "[THU 09:17] [B1]: Morning sweep below 25,637 into 25,600-25,625 followed by strong 5m reclaim above 25,665 with Futures volume",
+    "tp": "25,740 / 25,810",
+    "sl": "25,595",
+    "status": "na",
+    "spread": "Buy 25,650 CE + Sell 25,700 CE (Next Wk) | R:R: ~2.15 | Risk: ~8.0% | TP1: +17.2% | TP2: +31.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T09:17:57+05:30",
+    "timeDisplay": "09:17 AM, Dec 17",
+    "price": "25815",
+    "bias": "bullish",
+    "behavior": "[THU 09:17] [B2]: Sustained 5m close ABOVE 25,815 with expanding Nifty Futures volume confirming short-covering",
+    "tp": "25,880 / 25,950",
+    "sl": "25,755",
+    "status": "na",
+    "spread": "Buy 25,800 CE + Sell 25,850 CE (Next Wk) | R:R: ~2.25 | Risk: ~7.8% | TP1: +17.6% | TP2: +32.4%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T09:17:57+05:30",
+    "timeDisplay": "09:17 AM, Dec 17",
+    "price": "25630",
+    "bias": "bearish",
+    "behavior": "[THU 09:17] [S1]: Clean 5m close BELOW 25,630 breaking PDL 25,637 and 15m ORB Low with expanding Futures volume",
+    "tp": "25,550 / 25,480",
+    "sl": "25,685",
+    "status": "na",
+    "spread": "Buy 25,650 PE + Sell 25,600 PE (Next Wk) | R:R: ~2.10 | Risk: ~8.5% | TP1: +17.8% | TP2: +30.5%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-17T09:17:57+05:30",
+    "timeDisplay": "09:17 AM, Dec 17",
+    "price": "25780",
+    "bias": "bearish",
+    "behavior": "[THU 09:17] [S2]: Pullback into 25,780-25,810 1H supply zone showing 5m bearish engulfing or wick rejection below 25,775",
+    "tp": "25,670 / 25,620",
+    "sl": "25,845",
+    "status": "na",
+    "spread": "Buy 25,800 PE + Sell 25,750 PE (Next Wk) | R:R: ~2.20 | Risk: ~8.2% | TP1: +18.0% | TP2: +31.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-16T15:46:49+05:30",
     "timeDisplay": "03:46 PM, Dec 16",
     "price": "25657.85",
@@ -2830,59 +2878,20 @@ window.dailyPlanData = [
     "sl": "25695.58",
     "status": "na",
     "spread": "Buy 25700 PE (08-Dec) @ ~Rs 170 (Delta 0.50, IV 13.6%) | Prem SL ~Rs 157 (-8%) | TP1 ~Rs 207 (+22%) | TP2 ~Rs 224 (+32%) | Option R:R 1:2.9 / 1:4.2 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 843"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-03T09:18:55+05:30",
-    "timeDisplay": "09:18 AM, Dec 03",
-    "price": "25815",
-    "bias": "bullish",
-    "behavior": "[THU 09:18] [B1]: Sustained 5m close ABOVE 25,815 holding Dec 2 PDH (25,813.85) as support post 15M ORB",
-    "tp": "25,895 / 25,985",
-    "sl": "25,775",
-    "status": "na",
-    "spread": "Buy 25,800 CE + Sell 25,850 CE (Next Wk) | R:R: ~2.00 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-03T09:18:55+05:30",
-    "timeDisplay": "09:18 AM, Dec 03",
-    "price": "25895",
-    "bias": "bullish",
-    "behavior": "[THU 09:18] [B2]: Sustained 5m close ABOVE 25,895 reclaiming Dec 1 Close (25,893.25) with active futures volume",
-    "tp": "25,990 / 26,075",
-    "sl": "25,855",
-    "status": "na",
-    "spread": "Buy 25,900 CE + Sell 25,950 CE (Next Wk) | R:R: ~2.38 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-03T09:18:55+05:30",
-    "timeDisplay": "09:18 AM, Dec 03",
-    "price": "25810",
-    "bias": "bearish",
-    "behavior": "[THU 09:18] [S1]: Sustained 5m close BELOW 25,810 failing Dec 2 PDH (25,813.85) and breaking 15M ORB Low",
-    "tp": "25,735 / 25,675",
-    "sl": "25,850",
-    "status": "na",
-    "spread": "Buy 25,800 PE + Sell 25,750 PE (Next Wk) | R:R: ~1.88 | Risk: ~8.5% | TP1: +16.0% | TP2: +29.5%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-03T09:18:55+05:30",
-    "timeDisplay": "09:18 AM, Dec 03",
-    "price": "25670",
-    "bias": "bearish",
-    "behavior": "[THU 09:18] [S2]: Sustained 5m close BELOW 25,670 (Dec 2 PDC, 15M 200 EMA, and 50% Daily EQ) confirming bear continuation",
-    "tp": "25,580 / 25,535",
-    "sl": "25,710",
-    "status": "na",
-    "spread": "Buy 25,650 PE + Sell 25,600 PE (Next Wk) | R:R: ~2.25 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
   }
 ];
 
 window.dailyPlanSummary = [
 {
+    "id": "NIFTY_20261217_091801",
+    "timestamp": "2026-12-17T09:18:01+05:30",
+    "timeDisplay": "09:18 AM, Dec 17",
+    "spot": "3694.70",
+    "trigger": "Pre-Market Briefing",
+    "source": "AI Pre-Market Briefing",
+    "text": "1. Global Market Sentiment:\n- Wall Street closed sharply higher overnight on Dec 16, led by a strong rebound in technology and AI-linked semiconductor stocks: S&P 500 gained +1.17% to 6,974.08, Nasdaq Composite surged +1.48% to 23,448.50, and Dow Jones added +0.43% to 47,916.42.\n- Asian equities are trading mixed-to-positive in early Dec 17 trade: Japan's Nikkei 225 is up over +2.5% near 59,510 and South Korea's Kospi is higher, while Hong Kong's Hang Seng is mildly lower (-0.37% near 21,875).\n- Overall global risk sentiment is cautiously constructive (risk-on in US/North Asia equities), though tempered by elevated Brent crude oil and upcoming central bank policy decisions (ECB and Bank of England).\n\n2. Overnight Market Moves:\n- NIFTY 50 (Dec 16 Spot Close): Closed at 25,666.70 (-233.90 pts / -0.90%), after opening at 25,791.15, hitting an intraday high of 25,880.40, and sliding to a low of 25,637.00.\n- GIFT Nifty (Pre-Market Dec 17): Trading around 25,620–25,635, indicating a flat to mildly negative start (~30–45 pts below Dec 16 spot close) right near the previous day's low.\n- Gold (`GC=F`): Trading higher near $3,694.70/oz (up from $3,638.80), reflecting persistent macro hedging demand.\n- Brent Crude (`BZ=F`): Elevated near $86.36/bbl amid Middle East supply concerns, acting as a macro headwind for Indian equities.\n- USD/INR (`INR=X`): Hovering near 92.09–92.29, tracking broader US dollar firmness.\n- India VIX (Dec 16 Close): Settled at 14.58 (+0.20 / mild uptick during the afternoon sell-off).\n\n3. Major News & Events:\n- Institutional Flows (Dec 16): FIIs extended their cash buying streak for a third consecutive session with net inflows of +₹1,984.41 Cr, though they continue to hold net short positions in index futures; DIIs turned net sellers at -₹426.36 Cr.\n- Previous Session Sectoral Drag: Heavy profit-booking in IT and PSU Bank stocks dragged Sensex down 922.59 pts (-1.09% to 83,537.32) and Nifty below 25,700.\n- Macro & Trade Themes: Markets are watching the newly signed India–EU Free Trade Agreement (duty-free access tailwinds for textiles, apparel, leather, footwear, and gems & jewelry), Patanjali Foods' ₹965 Cr open-market buyback approval, and upcoming ECB/BoE rate decisions.\n\n4. NIFTY Analysis & Key Levels:\n- Daily Market Bias: ⚪ NEUTRAL-TO-BEARISH (Score: -1.5 / 5 | Bias Invalidation Floor: Sustained 15m close above 25,815).\n- 5-Pillar Rationale: (1) Global Equity Cues (+1.0): US tech rebound & Nikkei strength supportive; (2) GIFT Nifty / Opening Structure (-0.5): Indicating flat/mildly weak open near 25,620–25,635; (3) Macro & Crude/INR (-1.0): Brent >$86 and INR >92.00 cap upside; (4) Institutional Positioning (-0.5): FII cash buying offset by FII index futures shorts and DII selling; (5) Price Structure (-0.5): Dec 16 broke below the 25,800–25,815 multi-day range floor, shifting short-term structure bearish below 25,815.\n- Previous Day's Price Action: Nifty opened weak at 25,791.15 (gap-down from Dec 15 close of 25,900.60), tested 25,880.40 in the first 15 minutes, and trended steadily lower through the session to close near the lows at 25,666.70 (PDL 25,637.00).\n- Current Structure & Scenarios: Short-term 1H/15m structure is bearish-to-sideways inside a 25,637–25,880 range, while the higher-timeframe daily trend remains range-bound between 25,457 and 26,150. Holding 25,600–25,637 on a morning liquidity sweep keeps a relief bounce toward 25,750–25,810 alive; clean acceptance below 25,630 opens 25,550 and 25,480.\n\n| Level | Type (Support/Resistance/Liquidity) | Logic & Significance |\n|---|---|---|\n| 🔴 26,150.55 | HTF Extreme Resistance | 60-Day / Multi-Week Macro Swing High (HTF extreme extension target) |\n| 🔴 26,142.05 | HTF Resistance | Dec 8 Swing Peak & Major Buy-Side Liquidity Pool |\n| 🔴 26,050.20 | Resistance | Dec 15 Swing High / Supply Zone Ceiling |\n| 🔴 25,880.40 | Resistance / Liquidity | Dec 16 Previous Day High (PDH) & Morning Rejection High |\n| 🟢 25,815.00 | Explosive Breakout / Supply Pivot | Dec 15 Low & Dec 16 09:30 Breakdown Origin; reclaim triggers short-covering |\n| 🔴 25,780.00 | Resistance / Supply | Dec 16 1H Bearish Supply / Lower-High Rejection Zone |\n| ⚪ 25,666.70 | Neutral Pivot | Dec 16 Cash Close; intraday equilibrium near open |\n| 🔴 25,637.00 | Breakdown Support / Liquidity | Dec 16 Previous Day Low (PDL) & Sell-Side Liquidity Pool |\n| 🟢 25,630.00 | Support / Liquidity Sweep | GIFT Nifty Open Zone & PDL Stop-Hunt Reclaim Pivot |\n| 🟢 25,549.90 | Support | Dec 11 Swing Low / Prior Demand Base |\n| 🟢 25,457.15 | HTF Demand Support | Dec 4 Macro Demand Floor (HTF downside extension target) |\n\n5. SMC & Session Liquidity Confluence:\n- Sell-Side Liquidity (SSL): Stacked directly below Dec 16 PDL (25,637.00) down to 25,600, making an opening sweep into 25,600–25,630 a high-probability liquidity event.\n- Buy-Side Liquidity (BSL): Resting above Dec 16 lower highs at 25,740, 25,821, and PDH 25,880.40.\n- Order Blocks & FVGs: Bearish 15m/1H FVG and supply block sits at 25,780–25,815 (formed during Dec 16's 09:30–09:45 breakdown); lower bullish daily demand OB rests at 25,457–25,550.\n- BOS / CHoCH: Dec 16 printed a 1H Break of Structure (BOS) to the downside by taking out Dec 14–15 lows (25,798 / 25,815). A 5m/15m Change of Character (CHoCH) back to bullish requires reclaiming 25,757–25,815.\n- Premium / Discount: Inside the recent 25,457–26,150 swing, spot at 25,666 sits in the Discount zone (<25,803 equilibrium), favoring patience against chasing shorts blindly at lows unless 25,630 breaks with volume.\n\n6. 5-Min / 15-Min Action Plan & Index Triggers:\n- 15-Minute Opening Range (ORB) Rule: Do NOT take a counter-trend reversal on the 09:25 AM candle; wait for the 09:15–09:30 AM 15m candle to close. Reversal longs require a firm close above the 15m ORB High with expanding Nifty Futures volume; breakdown shorts require a firm close below the 15m ORB Low.\n- [Explosive Upside Short-Covering] (Sustained 5m close > 25,815): Reclaiming the Dec 15–16 breakdown pivot traps Dec 16 afternoon shorts and triggers rapid FVG expansion toward 25,880 and 25,950.\n- [Explosive Downside Long-Unwinding] (Sustained 5m close < 25,630): Clean acceptance below PDL 25,637 with rising Futures volume flushes resting stops toward Dec 11 low 25,550 and Dec 4 base 25,480.\n- Extreme Gap Contingency Plan (>100–150 pts Gap): On a >120 pt gap-up above 25,785, avoid chasing the open—wait for a 15m ORB breakout above 25,815 or a pullback hold at 25,750. On a >120 pt gap-down below 25,545, avoid panic-shorting into Dec 4 demand (25,457–25,480); trade only a 15m ORB breakdown below 25,450 or a confirmed reclaim of 25,550.\n- No-Trade / Chop Zone: Avoid fresh directional option buying between 25,645 and 25,725 if price oscillates inside overlapping 5m wicks with flat Futures volume.\n- [B1] BUY Setup 1 (PDL Sweep & Reclaim): Morning liquidity sweep below 25,637 into 25,600–25,625 followed by a strong 5m close back above 25,665 (confirming 15m ORB High break or bullish engulfing with Futures volume). | TP: 25,740 / 25,810 | SL: 25,595 | 💡 Buy 25,650 CE + Sell 25,700 CE (Next Wk) | R:R: ~2.15 | Risk: ~8.0% | TP1: +17.2% | TP2: +31.0%.\n- [B2] BUY Setup 2 (Explosive Breakout Above 25,815 Supply): Sustained 5m close ABOVE 25,815 with expanding Nifty Futures volume confirming short-covering absorption. | TP: 25,880 / 25,950 | SL: 25,755 | 💡 Buy 25,800 CE + Sell 25,850 CE (Next Wk) | R:R: ~2.25 | Risk: ~7.8% | TP1: +17.6% | TP2: +32.4%.\n- [S1] SELL Setup 1 (PDL Breakdown & Acceptance): Clean 5m close BELOW 25,630 (breaking PDL 25,637 and 15m ORB Low) with expanding Nifty Futures volume. | TP: 25,550 / 25,480 | SL: 25,685 | 💡 Buy 25,650 PE + Sell 25,600 PE (Next Wk) | R:R: ~2.10 | Risk: ~8.5% | TP1: +17.8% | TP2: +30.5%.\n- [S2] SELL Setup 2 (Bearish Supply Rejection at 25,780–25,810): Intraday pullback into Dec 16 1H supply zone (25,780–25,810) forming a 5m bearish engulfing or long upper-wick rejection below 25,775. | TP: 25,670 / 25,620 | SL: 25,845 | 💡 Buy 25,800 PE + Sell 25,750 PE (Next Wk) | R:R: ~2.20 | Risk: ~8.2% | TP1: +18.0% | TP2: +31.5%.\n\n7. Risk Warning & Expiry / Decay Dynamics:\n- Expiry Context: Today (Thursday, Dec 17, 2026) is NOT a Nifty 50 expiry day (Nifty weekly expiry is Tuesday, next on Dec 22; BSE Sensex weekly expiry is today).\n- VIX & Theta Decay: With India VIX at 14.58 and global cues mixed (US tech rally vs. Brent crude >$86 and FII index futures shorts), choppy opening rotation between 25,630 and 25,730 can cause rapid theta decay on current-week naked options. Prefer Next-Week 50-pt debit spreads as structured in Section 6, and wait strictly for 15m ORB / Futures volume confirmation before entering."
+  },
+  {
     "id": "NIFTY_20261216_154655",
     "timestamp": "2026-12-16T15:46:55+05:30",
     "timeDisplay": "03:46 PM, Dec 16",
