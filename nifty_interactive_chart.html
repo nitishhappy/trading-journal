@@ -257,6 +257,26 @@
             box-shadow: 0 0 12px rgba(139, 92, 246, 0.55);
         }
 
+        /* Show High / Show All R:R Toggle Button */
+        .btn-header.btn-min-rr {
+            background: rgba(56, 189, 248, 0.14);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            font-weight: 600;
+        }
+
+        .btn-header.btn-min-rr:hover {
+            background: rgba(56, 189, 248, 0.24);
+            border-color: rgba(56, 189, 248, 0.55);
+            color: #fff;
+        }
+
+        .btn-header.btn-min-rr.show-all {
+            background: rgba(16, 185, 129, 0.18);
+            color: #34d399;
+            border-color: rgba(16, 185, 129, 0.45);
+        }
+
         /* Mobile Responsive Header (Option B: Two-Line Left Lockup) */
         @media (max-width: 640px) {
             .header {
@@ -1848,6 +1868,11 @@
                 </svg>
             </button>
 
+            <!-- Show High / Show All Min R:R Toggle -->
+            <button id="btn-toggle-min-rr" class="btn-header btn-min-rr" onclick="toggleMinRRFilter()" title="Showing R:R ≥ 1:1.5 levels. Click to show all levels.">
+                <span id="min-rr-btn-text">Show High</span>
+            </button>
+
             <!-- Primary Levels Button (Purple accent) -->
             <button id="btn-toggle-triggers" class="btn-header btn-levels-primary" onclick="toggleTriggersPanel()" title="Toggle Key Trading Levels Panel">
                 <span id="triggers-btn-text">Levels</span>
@@ -2083,6 +2108,7 @@
             initAlertsSettings();
             initIndicatorSettings();
             initHighRRFilter();
+            updateMinRRFilterUI();
             checkEmbedMode();
             initChartApp();
             setupEventListeners();
@@ -3218,6 +3244,37 @@
             updateHighRRFilterUI();
         }
 
+        let showAllMinRR = false;
+
+        function updateMinRRFilterUI() {
+            const btn = document.getElementById('btn-toggle-min-rr');
+            const label = document.getElementById('min-rr-btn-text');
+            const minRR = getMinLevelDisplayRR();
+            if (label) {
+                label.innerText = showAllMinRR ? 'Show All' : 'Show High';
+            }
+            if (btn) {
+                if (showAllMinRR) {
+                    btn.classList.add('show-all');
+                    btn.title = `Showing ALL levels (including R:R < 1:${minRR}). Click to switch back to Show High (R:R ≥ 1:${minRR}).`;
+                } else {
+                    btn.classList.remove('show-all');
+                    btn.title = `Showing high R:R levels (R:R ≥ 1:${minRR}). Click to show all levels.`;
+                }
+            }
+        }
+
+        function toggleMinRRFilter() {
+            showAllMinRR = !showAllMinRR;
+            updateMinRRFilterUI();
+            renderLevelsAndCards();
+            const minRR = getMinLevelDisplayRR();
+            showToast(
+                showAllMinRR ? "📋 Show All Levels" : "🎯 Show High R:R Only",
+                showAllMinRR ? `Displaying all levels (including R:R < 1:${minRR})` : `Hiding levels below R:R 1:${minRR}`
+            );
+        }
+
         function getMinLevelDisplayRR() {
             const niftyParams = (window.APP_CONFIG && window.APP_CONFIG.assetParamsConfig && window.APP_CONFIG.assetParamsConfig.nifty)
                 || (window.assetParamsConfig && window.assetParamsConfig.nifty);
@@ -3441,7 +3498,7 @@
 
                 const rrInfo        = getLevelRiskReward(lvl.price, lvl.sl, lvl.tp);
                 const minDisplayRR  = getMinLevelDisplayRR();
-                if (!rrInfo || rrInfo.rr1 < minDisplayRR) {
+                if (!showAllMinRR && (!rrInfo || rrInfo.rr1 < minDisplayRR)) {
                     return;
                 }
                 const isHighRR      = Boolean(rrInfo && rrInfo.isHighRR);
