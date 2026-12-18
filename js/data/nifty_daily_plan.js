@@ -1,6 +1,54 @@
 window.dailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-18T10:31:18+05:30",
+    "timeDisplay": "10:31 AM, Dec 18",
+    "price": "25630.0",
+    "bias": "bullish",
+    "behavior": "[FRI 10:31] [B1]: \u2605 PRIMARY (2H Swing-EQ / 50% Daily EQ): Pullback sweep toward 25608.45 and 5m bullish reclaim close above 25630.00 and 5m 9-EMA",
+    "tp": "25673.60 / 25700.00",
+    "sl": "25600.00",
+    "status": "na",
+    "spread": "Buy 25600 CE (22-Dec) @ ~Rs 150 (Delta 0.57, IV 11.3%) | Prem SL ~Rs 134 (-11%) | TP1 ~Rs 176 (+17%) | TP2 ~Rs 193 (+28%) | Option R:R 1:1.5 / 1:2.5 | Theta ~-Rs 2.9/hr | Risk/lot ~Rs 1,100"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-18T10:31:18+05:30",
+    "timeDisplay": "10:31 AM, Dec 18",
+    "price": "25700.0",
+    "bias": "bullish",
+    "behavior": "[FRI 10:31] [B2]: BACKUP (25700 Call OI Wall): 5m/15m bullish candle-body close above 25700.00 Call OI Wall clearing PDH 25679.65 (TP2 26000.00 is a 1-sigma stretch)",
+    "tp": "25800.00 / 26000.00",
+    "sl": "25673.60",
+    "status": "na",
+    "spread": "Buy 25700 CE (22-Dec) @ ~Rs 142 (Delta 0.53, IV 12.0%) | Prem SL ~Rs 128 (-10%) | TP1 ~Rs 200 (+41%) | TP2 ~Rs 349 (+145%) | Option R:R 1:4.1 / 1:14.7 | Theta ~-Rs 3.1/hr | Risk/lot ~Rs 911"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-18T10:31:18+05:30",
+    "timeDisplay": "10:31 AM, Dec 18",
+    "price": "25673.6",
+    "bias": "bearish",
+    "behavior": "[FRI 10:31] [S1]: \u2605 PRIMARY (1H Shelf High / Equal Highs BSL): Stop-hunt wick above 25673.60 / PDH 25679.65 followed by 5m/15m bearish close back below 25673.60",
+    "tp": "25630.00 / 25608.45",
+    "sl": "25700.00",
+    "status": "na",
+    "spread": "Buy 25700 PE (22-Dec) @ ~Rs 136 (Delta 0.51, IV 12.0%) | Prem SL ~Rs 123 (-10%) | TP1 ~Rs 159 (+17%) | TP2 ~Rs 171 (+26%) | Option R:R 1:1.7 / 1:2.6 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 869"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-18T10:31:18+05:30",
+    "timeDisplay": "10:31 AM, Dec 18",
+    "price": "25600.0",
+    "bias": "bearish",
+    "behavior": "[FRI 10:31] [S2]: BACKUP (25600 Put OI Floor): 5m/15m bearish candle-body close below 1H Micro-EQ 25608.45 and 25600.00 Put OI Floor",
+    "tp": "25559.00 / 25500.00",
+    "sl": "25630.00",
+    "status": "na",
+    "spread": "Buy 25600 PE (22-Dec) @ ~Rs 122 (Delta 0.47, IV 12.0%) | Prem SL ~Rs 108 (-12%) | TP1 ~Rs 142 (+16%) | TP2 ~Rs 175 (+43%) | Option R:R 1:1.4 / 1:3.8 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 917"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-18T09:28:09+05:30",
     "timeDisplay": "09:28 AM, Dec 18",
     "price": "25564.05",
@@ -2686,107 +2734,20 @@ window.dailyPlanData = [
     "sl": "25733.60",
     "status": "na",
     "spread": "Buy 25700 PE (08-Dec) @ ~Rs 147 (Delta 0.48, IV 14.2%) | Prem SL ~Rs 131 (-11%) | TP1 ~Rs 190 (+30%) | TP2 ~Rs 218 (+49%) | Option R:R 1:2.7 / 1:4.4 | Theta ~-Rs 2.8/hr | Risk/lot ~Rs 1,051"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T10:31:22+05:30",
-    "timeDisplay": "10:31 AM, Dec 04",
-    "price": "25600.0",
-    "bias": "bullish",
-    "behavior": "[FRI 10:31] [B1]: \u2605 PRIMARY (25600 PUT OI Floor & 1H Micro-EQ): Pullback sweep into 25594.72 followed by 5m/15m bullish reclaim close above 25600.00",
-    "tp": "25677.65 / 25732.30",
-    "sl": "25567.30",
-    "status": "na",
-    "spread": "Buy 25600 CE (08-Dec) @ ~Rs 182 (Delta 0.52, IV 15.7%) | Prem SL ~Rs 165 (-9%) | TP1 ~Rs 225 (+23%) | TP2 ~Rs 258 (+42%) | Option R:R 1:2.5 / 1:4.4 | Theta ~-Rs 3.9/hr | Risk/lot ~Rs 1,122"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T10:31:22+05:30",
-    "timeDisplay": "10:31 AM, Dec 04",
-    "price": "25732.3",
-    "bias": "bullish",
-    "behavior": "[FRI 10:31] [B2]: BACKUP (Day High / 1H Shelf High): Decisive 5m/15m candle-body close above 25732.30 clearing 25700 CALL OI Wall",
-    "tp": "25800.00 / 25820.00",
-    "sl": "25699.60",
-    "status": "na",
-    "spread": "Buy 25700 CE (08-Dec) @ ~Rs 195 (Delta 0.55, IV 15.3%) | Prem SL ~Rs 177 (-9%) | TP1 ~Rs 234 (+20%) | TP2 ~Rs 246 (+26%) | Option R:R 1:2.1 / 1:2.8 | Theta ~-Rs 3.8/hr | Risk/lot ~Rs 1,186"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T10:31:22+05:30",
-    "timeDisplay": "10:31 AM, Dec 04",
-    "price": "25699.6",
-    "bias": "bearish",
-    "behavior": "[FRI 10:31] [S1]: \u2605 PRIMARY (15M ORB High & 25700 CALL OI Wall): Rejection/sweep failure below Day High (25732.30) with 5m/15m close below 25699.60",
-    "tp": "25613.65 / 25567.30",
-    "sl": "25732.30",
-    "status": "na",
-    "spread": "Buy 25700 PE (08-Dec) @ ~Rs 145 (Delta 0.48, IV 14.1%) | Prem SL ~Rs 130 (-11%) | TP1 ~Rs 190 (+31%) | TP2 ~Rs 217 (+49%) | Option R:R 1:2.8 / 1:4.6 | Theta ~-Rs 2.8/hr | Risk/lot ~Rs 1,012"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T10:31:22+05:30",
-    "timeDisplay": "10:31 AM, Dec 04",
-    "price": "25567.3",
-    "bias": "bearish",
-    "behavior": "[FRI 10:31] [S2]: BACKUP (15M ORB Low): Decisive 5m/15m candle-body close below 25567.30 after losing 1H Micro-EQ (25594.72)",
-    "tp": "25505.60 / 25457.15",
-    "sl": "25600.00",
-    "status": "na",
-    "spread": "Buy 25600 PE (08-Dec) @ ~Rs 165 (Delta 0.51, IV 14.4%) | Prem SL ~Rs 148 (-10%) | TP1 ~Rs 198 (+20%) | TP2 ~Rs 227 (+37%) | Option R:R 1:2.0 / 1:3.7 | Theta ~-Rs 2.8/hr | Risk/lot ~Rs 1,084"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T09:43:33+05:30",
-    "timeDisplay": "09:43 AM, Dec 04",
-    "price": "25567.3",
-    "bias": "bullish",
-    "behavior": "[FRI 09:43] [B1]: Judas Sweep wick below 25,564.15 - 25,567.30 (3-tap Equal Lows) followed by 5m/15m bullish reclaim close above 25,567.30",
-    "tp": "25,633.45 / 25,677.65",
-    "sl": "25,536.80",
-    "status": "na",
-    "spread": "Buy 25,550 CE + Sell 25,600 CE (Next Wk) | R:R: ~1.75 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T09:43:33+05:30",
-    "timeDisplay": "09:43 AM, Dec 04",
-    "price": "25633.45",
-    "bias": "bullish",
-    "behavior": "[FRI 09:43] [B2]: Decisive 5m/15m bullish close ABOVE 25,633.45 (Macro 50% EQ) and follow-through above 25,677.65 with active futures volume",
-    "tp": "25,699.60 / 25,820.00",
-    "sl": "25,605.90",
-    "status": "na",
-    "spread": "Buy 25,650 CE + Sell 25,700 CE (Next Wk) | R:R: ~2.50 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T09:43:33+05:30",
-    "timeDisplay": "09:43 AM, Dec 04",
-    "price": "25677.65",
-    "bias": "bearish",
-    "behavior": "[FRI 09:43] [S1]: SFP wick into Bearish Supply Base (25,677.65 - 25,699.60) or rejection at 25,633.45 followed by 5m/15m bearish close below 25,677.65",
-    "tp": "25,605.90 / 25,567.30",
-    "sl": "25,710.00",
-    "status": "na",
-    "spread": "Buy 25,700 PE + Sell 25,650 PE (Next Wk) | R:R: ~0.88 | Risk: ~9.3% | TP1: +12.5% | TP2: +25.0%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-04T09:43:33+05:30",
-    "timeDisplay": "09:43 AM, Dec 04",
-    "price": "25564.15",
-    "bias": "bearish",
-    "behavior": "[FRI 09:43] [S2]: Decisive 5m/15m bearish candle-body close BELOW 25,564.15 breaking the 3-tap Equal Lows shelf with rising futures sell volume",
-    "tp": "25,500.00 / 25,480.75",
-    "sl": "25,605.90",
-    "status": "na",
-    "spread": "Buy 25,550 PE + Sell 25,500 PE (Next Wk) | R:R: ~2.33 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
   }
 ];
 
 window.dailyPlanSummary = [
 {
+    "id": "NIFTY_20261218_103122",
+    "timestamp": "2026-12-18T10:31:22+05:30",
+    "timeDisplay": "10:31 AM, Dec 18",
+    "spot": "25652.25",
+    "trigger": "Scheduled 10:30 AM Update (True Intraday Option Chain Mapping",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ NIFTY 50 Intraday Tactical Update (10:30 AM IST - Dec 18, 2026 | Spot: 25652.25 | Trigger: Scheduled 10:30 AM Update (True Intraday Option Chain Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- 25608.45 (1H Micro-EQ) to 25652.25 (Current Spot / 5m 9-EMA Consolidation) — Spot has recovered from the 09:15 flush (25709.60 to 25543.30) and is now rotating between 2H Swing-EQ (25630.00) and the 5-tap Equal Highs BSL cluster at 25673.60. With Stochastic RSI overbought (K=92, D=82) on the 5m chart and heavy fresh OI added on both sides at 25600 (Put +8.31M, Call +6.21M), random entries mid-range between 25608.45 and 25673.60 risk getting chopped by two-way mean reversion. Wait for either a pullback sweep to 25630.00, an SFP rejection at 25673.60, or a clean range break.\n\n4. High Momentum / Explosive Zones:\n- Bullish Wall-Break Squeeze (15m Close > 25700.00): A decisive 5m/15m candle-body close above the 25700 Call OI Wall (14.40M OI, +5.05M added today) and through the Parabolic Ignition OB base (25709.60 - 25716.70) traps intraday call writers and opens a fast expansion toward the 25800 Call OI Wall.\n- Stop-Hunt SFP Mean Reversion (Sweep > 25673.60 / 25679.65 then Close < 25673.60): Equal Highs (BSL) at 25673.60 (5 taps) and PDH (25679.65) sit just above spot while 5m StochRSI is overbought (92/82). A liquidity wick above 25673.60 that fails to hold and closes back below 25673.60 can trigger a sharp rotation back to 2H Swing-EQ (25630.00) and 1H Micro-EQ (25608.45).\n- Bearish Floor Breakdown (5m/15m Close < 25600.00): A clean break and candle-body close below 1H Micro-EQ (25608.45) and the 25600 Put OI Floor (15.17M OI, +8.31M added today) forces put writers to cover, accelerating a flush toward the 15M ORB Low (25559.00), Day Low (25543.30), and the 25500 Put OI Floor.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (★ PRIMARY | 2H Swing-EQ / 50% Daily EQ pullback/sweep long): Wait for a controlled pullback into 2H Swing-EQ (25630.00) or a liquidity sweep toward 1H Micro-EQ (25608.45) followed by a 5m bullish rejection wick and candle-body reclaim close back above 25630.00 and the 5m 9-EMA. | TP: 25673.60 / 25700.00 | SL: 25600.00 | 💡 Buy 25600 CE (22-Dec) @ ~Rs 150 (Delta 0.57, IV 11.3%) | Prem SL ~Rs 134 (-11%) | TP1 ~Rs 176 (+17%) | TP2 ~Rs 193 (+28%) | Option R:R 1:1.5 / 1:2.5 | Theta ~-Rs 2.9/hr | Risk/lot ~Rs 1,100\n- [B2] BUY Setup 2 (BACKUP | 25700 Call OI Wall breakout long): Wait for a strong 5m/15m bullish candle-body close above the 25700.00 Call OI Wall (clearing 1H Shelf High 25673.60 and PDH 25679.65) with no immediate upper-wick rejection; note TP2 at 26000.00 is a stretch beyond the +/-173 pts 1-sigma move. | TP: 25800.00 / 26000.00 | SL: 25673.60 | 💡 Buy 25700 CE (22-Dec) @ ~Rs 142 (Delta 0.53, IV 12.0%) | Prem SL ~Rs 128 (-10%) | TP1 ~Rs 200 (+41%) | TP2 ~Rs 349 (+145%) | Option R:R 1:4.1 / 1:14.7 | Theta ~-Rs 3.1/hr | Risk/lot ~Rs 911\n- [S1] SELL Setup 1 (★ PRIMARY | 1H Shelf High / Equal Highs BSL rejection/sweep short): Wait for a stop-hunt sweep wick above the 5-tap Equal Highs BSL at 25673.60 (probing PDH 25679.65) followed by a 5m/15m bearish candle-body close back below 25673.60 while StochRSI rolls down from overbought. | TP: 25630.00 / 25608.45 | SL: 25700.00 | 💡 Buy 25700 PE (22-Dec) @ ~Rs 136 (Delta 0.51, IV 12.0%) | Prem SL ~Rs 123 (-10%) | TP1 ~Rs 159 (+17%) | TP2 ~Rs 171 (+26%) | Option R:R 1:1.7 / 1:2.6 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 869\n- [S2] SELL Setup 2 (BACKUP | 25600 Put OI Floor breakdown short): Wait for a decisive 5m/15m bearish candle-body close below both 1H Micro-EQ (25608.45) and the 25600.00 Put OI Floor (15.17M OI), confirming put-writer capitulation. | TP: 25559.00 / 25500.00 | SL: 25630.00 | 💡 Buy 25600 PE (22-Dec) @ ~Rs 122 (Delta 0.47, IV 12.0%) | Prem SL ~Rs 108 (-12%) | TP1 ~Rs 142 (+16%) | TP2 ~Rs 175 (+43%) | Option R:R 1:1.4 / 1:3.8 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 917"
+  },
+  {
     "id": "NIFTY_20261218_092813",
     "timestamp": "2026-12-18T09:28:13+05:30",
     "timeDisplay": "09:28 AM, Dec 18",
@@ -3361,14 +3322,5 @@ window.dailyPlanSummary = [
     "trigger": "Scheduled 10:30 AM Update (True Intraday Option Chain Mapping",
     "source": "AI Intraday Briefing",
     "text": "================================================================================\n🎯 DAILY MARKET BIAS & OUTLOOK\n================================================================================\n• Daily Market Bias: ⚪ NEUTRAL | Bias Score: -1.0 / +6.0 | Confidence: Neutral (Chop)\n• Bias Invalidation Floor: 25648.50 (A 15M close above 25648.50 invalidates bias)\n\n📍 Tactical Directives:\n• Primary Outlook: Rotational Range Chop. Market is consolidating within 50% equilibrium.\n• Execution: Avoid breakout chasing inside opening range box. Play mean-reversion edge fades.\n\n# ⚡ NIFTY 50 Intraday Tactical Update (10:30 AM IST - Dec 04, 2026 | Spot: 25680.90 | Trigger: Scheduled 10:30 AM Update (True Intraday Option Chain Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Strict Chop Band (25594.72 - 25677.65): Spot (25680.90) is hovering just above Day Open (25677.65) and the rising 5m 9-EMA (25658.07) after a +172.90 pt V-shaped recovery from the Bullish Ignition Base (25457.15 - 25505.60). Avoid chasing mid-range entries between 1H Micro-EQ (25594.72) / PDC (25613.65) and 15M ORB High (25699.60) while StochRSI (K 79 / D 77) sits near overbought; wait for either a clean pullback to 25600.00 or a confirmed break/rejection at the 25699.60 - 25732.30 boundary.\n\n4. High Momentum / Explosive Zones:\n- [Bullish Breakout] (5m/15m candle-body close above Day High 25732.30): Clearing the 25700 CALL OI Wall (12,144,925 OI, +3,929,965 added since 09:15) and 1H Shelf High (25732.30) opens a fast upside expansion toward the 25800 CALL OI Wall (9,324,510 OI) and PDH (25820.00).\n- [Bearish Flush] (5m/15m candle-body close below 1H Micro-EQ 25594.72 & 15M ORB Low 25567.30): Losing the 25600 PUT OI Floor (11,552,255 OI, +5,907,005 added) and 15M ORB Low (25567.30) invalidates the morning recovery and triggers rapid downside continuation into the Bullish Ignition Base (25457.15 - 25505.60) and 25500 PUT OI Floor (12,337,260 OI).\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (★ PRIMARY | 25600 PUT OI Floor & 1H Micro-EQ pullback/sweep long): Wait for a pullback sweep into 1H Micro-EQ (25594.72) followed by a 5m/15m bullish reclaim candle body closing back above 25600.00 (25600 PUT OI Floor) with StochRSI curling up from reset. | TP: 25677.65 / 25732.30 | SL: 25567.30 | 💡 Buy 25600 CE (08-Dec) @ ~Rs 182 (Delta 0.52, IV 15.7%) | Prem SL ~Rs 165 (-9%) | TP1 ~Rs 225 (+23%) | TP2 ~Rs 258 (+42%) | Option R:R 1:2.5 / 1:4.4 | Theta ~-Rs 3.9/hr | Risk/lot ~Rs 1,122\n- [B2] BUY Setup 2 (BACKUP | Day High 25732.30 breakout long): Enter on a decisive 5m/15m full candle-body close above 25732.30 (Day High / 1H Shelf High), confirming acceptance above the 25700 CALL OI Wall and 15M ORB High (25699.60). | TP: 25800.00 / 25820.00 | SL: 25699.60 | 💡 Buy 25700 CE (08-Dec) @ ~Rs 195 (Delta 0.55, IV 15.3%) | Prem SL ~Rs 177 (-9%) | TP1 ~Rs 234 (+20%) | TP2 ~Rs 246 (+26%) | Option R:R 1:2.1 / 1:2.8 | Theta ~-Rs 3.8/hr | Risk/lot ~Rs 1,186\n- [S1] SELL Setup 1 (★ PRIMARY | 15M ORB High & 25700 CALL OI Wall rejection/sweep short): Wait for a failed breakout or upper-wick sweep toward Day High (25732.30) followed by a 5m/15m bearish candle body closing back below 25699.60 (15M ORB High / 25700 CALL OI Wall) and crossing below the 5m 9-EMA. | TP: 25613.65 / 25567.30 | SL: 25732.30 | 💡 Buy 25700 PE (08-Dec) @ ~Rs 145 (Delta 0.48, IV 14.1%) | Prem SL ~Rs 130 (-11%) | TP1 ~Rs 190 (+31%) | TP2 ~Rs 217 (+49%) | Option R:R 1:2.8 / 1:4.6 | Theta ~-Rs 2.8/hr | Risk/lot ~Rs 1,012\n- [S2] SELL Setup 2 (BACKUP | 15M ORB Low breakdown short): Enter on a decisive 5m/15m candle-body close below 25567.30 (15M ORB Low) after losing 1H Micro-EQ (25594.72) and the 25600 PUT OI Floor. | TP: 25505.60 / 25457.15 | SL: 25600.00 | 💡 Buy 25600 PE (08-Dec) @ ~Rs 165 (Delta 0.51, IV 14.4%) | Prem SL ~Rs 148 (-10%) | TP1 ~Rs 198 (+20%) | TP2 ~Rs 227 (+37%) | Option R:R 1:2.0 / 1:3.7 | Theta ~-Rs 2.8/hr | Risk/lot ~Rs 1,084"
-  },
-  {
-    "id": "NIFTY_20261204_094348",
-    "timestamp": "2026-12-04T09:43:48+05:30",
-    "timeDisplay": "09:43 AM, Dec 04",
-    "spot": "92.80",
-    "trigger": "Pre-Market Briefing",
-    "source": "AI Pre-Market Briefing",
-    "text": "================================================================================\n🎯 DAILY MARKET BIAS & OUTLOOK\n================================================================================\n• Daily Market Bias: ⚪ NEUTRAL | Bias Score: -1.0 / +6.0 | Confidence: Neutral (Chop)\n• Bias Invalidation Floor: 25648.50 (A 15M close above 25648.50 invalidates bias)\n\n📍 Tactical Directives:\n• Primary Outlook: Rotational Range Chop. Market is consolidating within 50% equilibrium.\n• Execution: Avoid breakout chasing inside opening range box. Play mean-reversion edge fades.\n\nRunning the live NIFTY SMC telemetry engine to gather exact spot levels, order blocks, and liquidity zones before generating the pre-market briefing.\n> ⚠️ ASSUMPTIONS\n> - **Pre-Market Timing & Telemetry**: This briefing uses overnight global closes and Dec 3 EOD / Dec 4 pre-market web-sourced cues alongside the local `NSE:NIFTY` spot SMC telemetry (`25,605.90` reference, 1H shelf `25,567.30 - 25,699.60`) and Dec 3 EOD levels (`25,613.65`).\n> - **Option Spread Metrics**: The 50-pt Next Week (`2026-12-08`) option spread R:R, Risk %, TP1 %, and TP2 % figures are standardized structural estimates per the pre-market template rather than live NSE option-chain bid/ask quotes.\n\n1. Global Market Sentiment:\n- US equities finished mixed-to-higher overnight as tech stabilization offset pre-employment-data caution, keeping global risk sentiment mildly constructive but guarded.\n- Asian markets are trading with mixed, cautious undertones as regional participants weigh US Treasury yield fluctuations and upcoming macro catalysts.\n- Overall sentiment for Indian equities is neutral-to-cautious ahead of the RBI Monetary Policy focus, with elevated Brent crude oil (`~$92.80/bbl`) acting as a persistent macro headwind for FPI flows and domestic import-sensitive sectors.\n\n2. Overnight Market Moves:\n- S&P 500: Closed near `7,402.46` (`+0.06%`).\n- Nasdaq Composite: Closed near `24,689.01` (`+0.45%`), showing relative tech resilience.\n- Dow Jones Industrial Average: Closed near `51,257.32` (`+0.63%`).\n- GIFT Nifty: Indicated in the `25,750 - 25,779` futures range, pointing toward a flat-to-cautiously positive bias relative to spot consolidation.\n- Gold Futures: Settled near `$3,725.07/oz` (`-0.26%`).\n- Crude Oil: WTI at `~$84.12/bbl` (`-0.28%`) and Brent at `~$92.80/bbl` (`-0.15%`), remaining elevated.\n- USD/INR: Hovering around `92.87 - 93.16` (latest close near `₹92.87`), keeping currency-sensitive flows on watch.\n- India VIX: Settled at `15.31` (down `4.91%` from `16.10`), signaling cooling near-term volatility.\n\n3. Major News & Events:\n- RBI Monetary Policy Focus: Investors remain defensive and selective ahead of the Reserve Bank of India's policy stance and interest-rate commentary, keeping rate-sensitive banks and autos range-bound.\n- US Employment Data Watch: Global desks are awaiting key US labor-market prints, limiting aggressive overnight directional positioning.\n- Crude & Yield Headwinds: Brent crude holding above `$92/bbl` and US yield swings continue to cap aggressive FPI inflows into emerging markets.\n- Domestic Expiry Calendar: Today (`2026-12-04`) is NOT a weekly expiry day; the next NIFTY 50 weekly expiry is Tuesday, `2026-12-08`.\n\n4. NIFTY Analysis & Key Levels:\n- Previous Session & Structure: NIFTY Spot closed the prior session at `25,613.65` (with session range `25,480.75 - 25,820.00` and SMC reference `25,605.90`), consolidating inside a defined 2H swing envelope (`25,564.15 - 25,699.60`).\n- Current Market Structure: Price is oscillating around the lower half of the `25,567.30 - 25,699.60` 1H consolidation shelf, just below the Macro 50% Daily Equilibrium (`25,633.45`) and 2H Swing-EQ (`25,631.88`).\n- Higher Timeframe (1H / Daily) Extreme Extension Targets: Upside macro resistance sits at `25,900 - 26,000` followed by `26,200`; downside macro demand rests at `25,500` followed by `25,300`.\n- Bullish Scenario: A Judas Sweep below `25,564.15 - 25,567.30` followed by an impulsive 5m/15m reclaim, or a clean 5m/15m close above `25,633.45` with expanding Nifty Futures volume, opens a rotation toward `25,677.65 - 25,700.00` and higher into `25,820.00`.\n- Bearish Scenario: A rejection from `25,633.45` or the Bearish Supply Base (`25,677.65 - 25,699.60`), or a decisive 5m/15m body close below `25,564.15`, triggers a flush toward `25,536.80` (PDL), `25,500.00`, and `25,480.75` (Macro Day Low).\n\n| Level | Type (Support/Resistance/Liquidity) | Logic & Significance |\n|---|---|---|\n| 🔴 `26,200.00` | Resistance (HTF Extension) | Major higher-timeframe daily supply hurdle on runaway trend expansion. |\n| 🔴 `25,900.00 - 26,000.00` | Resistance (HTF Supply) | Stiff psychological and multi-session resistance zone above prior highs. |\n| 🔴 `25,820.00` | Resistance (Session High) | Prior day's upper extreme; target on sustained breakout above `25,700`. |\n| 🔴 `25,677.65 - 25,699.60` | Resistance / Supply Base | Parabolic Ignition Bearish Supply Base (origin of `-99.00` flush) & Macro Day High. |\n| ⚪ `25,631.88 - 25,633.45` | Neutral / Equilibrium Pivot | Macro 50% Daily Equilibrium (`25,633.45`) & 2H Swing-EQ (`25,631.88`); strict chop anchor. |\n| ⚪ `25,605.90 - 25,613.65` | Neutral / Spot Reference | Prior EOD close (`25,613.65`) & live chart sync (`25,605.90`) inside mid-range discount. |\n| 🟢 `25,564.15 - 25,567.30` | Support / SSL Liquidity | 3-tap Equal Lows (SSL) & 1H/2H shelf floor; prime Judas Sweep & spring reclaim zone. |\n| 🟢 `25,536.80` | Support (PDL) | Previous Day Low; key bullish invalidation floor if breached on 5m/15m close. |\n| 🟢 `25,480.75 - 25,500.00` | Support / Macro Demand | Psychological `25,500` floor & Macro Day Low (`25,480.75`); HTF downside target. |\n| 🟢 `25,300.00` | Support (HTF Extension) | Deep macro demand base if `25,480.75` fails on heavy futures volume. |\n\n5. SMC & Session Liquidity Confluence:\n- Sell-Side Liquidity (SSL): Equal Lows are tightly clustered at `25,564.15 - 25,567.30` (3 taps), creating a high-probability magnet for an opening-hour Judas Sweep before any genuine bullish spring reclaim.\n- Buy-Side Liquidity (BSL): Resting buy-stops sit above `25,633.45` (50% EQ) and above the `25,699.60` Macro Day High.\n- Order Blocks & Supply: The primary Parabolic Ignition Bearish Supply Base sits at `25,677.65 - 25,699.60` (origin of the `-99.00` point flush), while minor intraday supply sits near `25,610.65 - 25,613.90`.\n- Premium / Discount & BOS/CHoCH: Within the `25,564.15 - 25,699.60` 2H range, `25,631.88 - 25,633.45` marks the exact 50% Equilibrium. Price below `25,633.45` is in range discount, but requires a 5m/15m CHoCH/BOS reclaim above `25,633.45` (or a sweep-and-reclaim of `25,567.30`) to confirm bullish intent.\n\n6. 5-Min / 15-Min Action Plan & Index Triggers:\n- [B1] BUY Setup 1 (SSL Judas Sweep & Reclaim Long): Wait for a liquidity sweep wick below `25,564.15 - 25,567.30` followed by a 5m or 15m bullish candle-body reclaim close above `25,567.30` with expanding Nifty Futures volume. | TP: `25,633.45 / 25,677.65` | SL: `25,536.80` | 💡 Buy 25550 CE + Sell 25600 CE (Next Wk) | R:R: ~1.75 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Equilibrium Breakout & Supply Absorption Long): Wait for a decisive 5m or 15m bullish candle-body close above `25,633.45` (Macro 50% EQ) and follow-through above `25,677.65` with active futures volume confirming absorption. | TP: `25,699.60 / 25,820.00` | SL: `25,605.90` | 💡 Buy 25650 CE + Sell 25700 CE (Next Wk) | R:R: ~2.50 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Supply Base / 50% EQ Rejection Short): Wait for a failed probe or SFP wick into `25,677.65 - 25,699.60` (or rejection below `25,633.45`) followed by a 5m or 15m bearish candle-body close back below `25,677.65` / `25,631.88`. | TP: `25,605.90 / 25,567.30` | SL: `25,710.00` | 💡 Buy 25700 PE + Sell 25650 PE (Next Wk) | R:R: ~0.88 | Risk: ~9.3% | TP1: +12.5% | TP2: +25.0%.\n- [S2] SELL Setup 2 (3-Tap SSL Breakdown Flush Short): Wait for a decisive 5m or 15m bearish candle-body close below `25,564.15` breaking the 3-tap Equal Lows shelf with rising Nifty Futures sell volume. | TP: `25,500.00 / 25,480.75` | SL: `25,605.90` | 💡 Buy 25550 PE + Sell 25500 PE (Next Wk) | R:R: ~2.33 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%.\n- [Bullish Short-Covering Expansion] (5m/15m close above `25,699.60`): Clearing the Macro Day High and Parabolic Ignition Supply Base (`25,677.65 - 25,699.60`) triggers buy-stops toward `25,820.00` and `25,900.00`.\n- [Bearish Breakdown Flush] (5m/15m close below `25,564.15`): Losing the 3-tap SSL floor invalidates the consolidation base and accelerates long unwinding toward `25,536.80`, `25,500.00`, and `25,480.75`.\n- [Stop-Hunt / Judas Sweep] (Wick below `25,564.15` or above `25,699.60` with instant reclaim): Opening-hour probes beyond the `25,564.15 - 25,699.60` range without a 5m/15m body close are prime fakeout traps snapping back toward `25,633.45`.\n- 15-Minute Opening Range Filter Rule: NEVER execute a reversal entry on the 3rd 5-minute candle (`09:25 AM`). Wait for the full 15-minute Opening Range (`09:15 - 09:30 AM`) to close; longs require a firm close above the 15m ORB High with expanding futures volume, and shorts require a firm close below the 15m ORB Low.\n- Extreme Gap Contingency Plan (>100-150 pts Gap Up / Down): On a massive gap-up above `25,700`, do not chase the open—wait for the 15m ORB high breakout for trend continuation toward `25,900` or an SFP failure back into `25,699.60`. On a massive gap-down below `25,500`, avoid blind bottom-picking until a 15m ORB reclaim forms above `25,500 - 25,536.80`.\n- No-Trade / Chop Zone: Avoid mid-range option buying between `25,596.60` and `25,633.45` (around the 50% Daily/Swing Equilibrium), where two-sided mean reversion and theta decay dominate.\n\n7. Risk Warning:\n- Expiry & Volatility Dynamics: Today (`2026-12-04`) is not an expiry day (next NIFTY weekly expiry is Tuesday, `2026-12-08`), and India VIX has cooled `4.91%` to `15.31` ahead of RBI policy uncertainty.\n- Theta & Chop Risk: With VIX compressing and spot sitting mid-range below `25,633.45`, naked option buyers face elevated theta bleed in sideways rotation; prefer defined-risk 50-pt spreads and wait strictly for 5m/15m candle-body confirmation.\n- Daily Market Bias: ⚪ NEUTRAL (Cautious Range-Bound).\n- Bias Score: `0.0 / 5.0` (Balanced between mild US tech/GIFT cues and domestic RBI/crude caution).\n- Bias Invalidation Floor: `25,536.80` (bearish shift below PDL) / `25,699.60` (bullish shift above Macro Day High).\n- Tactical Directives: Trade only at range extremes (`25,564.15 - 25,567.30` SSL or `25,677.65 - 25,699.60` Supply) or confirmed 15m ORB breakouts; stay flat inside `25,596.60 - 25,633.45`.\n- 🧠 5-Pillar Rationale & Calibrated Score Breakdown:\n  - Pillar 1 (Global & Overnight Cues): `+0.5` (US indices closed slightly positive, led by Nasdaq `+0.45%` and Dow `+0.63%`, but Asian cues are mixed).\n  - Pillar 2 (Macro & Commodities): `-0.5` (Brent crude elevated near `$92.80/bbl` and USD/INR near `₹92.87` weigh on domestic risk appetite).\n  - Pillar 3 (Domestic Policy / Event Risk): `-0.5` (RBI Monetary Policy caution keeping rate-sensitive sectors defensive).\n  - Pillar 4 (Volatility / VIX Regime): `0.0` (India VIX cooled `-4.91%` to `15.31`, favoring range-bound mean reversion over runaway panic).\n  - Pillar 5 (SMC & Market Structure): `+0.5` (Spot holding above 3-tap SSL `25,564.15 - 25,567.30`, but capped below 50% Daily EQ `25,633.45` and Supply `25,677.65 - 25,699.60`)."
   }
 ];
