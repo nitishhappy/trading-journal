@@ -1,6 +1,54 @@
 window.dailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-18T09:28:09+05:30",
+    "timeDisplay": "09:28 AM, Dec 18",
+    "price": "25564.05",
+    "bias": "bullish",
+    "behavior": "[FRI 09:28] [B1]: \u2605 PRIMARY (Equal Lows SSL / 1H Shelf Low): Wait for Judas sweep wick below 25562.15 then 5m/15m candle-body reclaim close above 25564.05",
+    "tp": "25639.43 / 25660.25",
+    "sl": "25539.05",
+    "status": "na",
+    "spread": "Buy 25550 CE (22-Dec) @ ~Rs 163 (Delta 0.54, IV 13.2%) | Prem SL ~Rs 149 (-8%) | TP1 ~Rs 206 (+26%) | TP2 ~Rs 219 (+35%) | Option R:R 1:3.1 / 1:4.1 | Theta ~-Rs 3.3/hr | Risk/lot ~Rs 894"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-18T09:28:09+05:30",
+    "timeDisplay": "09:28 AM, Dec 18",
+    "price": "25640.38",
+    "bias": "bullish",
+    "behavior": "[FRI 09:28] [B2]: BACKUP (1H Micro-EQ / 2H Swing-EQ): Confirmed 15m candle-body close above 25640.38 reclaiming the 5m 9-EMA",
+    "tp": "25679.65 / 25709.60",
+    "sl": "25614.38",
+    "status": "na",
+    "spread": "Buy 25600 CE (22-Dec) @ ~Rs 178 (Delta 0.57, IV 13.2%) | Prem SL ~Rs 163 (-8%) | TP1 ~Rs 200 (+13%) | TP2 ~Rs 219 (+23%) | Option R:R 1:1.5 / 1:2.7 | Theta ~-Rs 3.3/hr | Risk/lot ~Rs 975"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-18T09:28:09+05:30",
+    "timeDisplay": "09:28 AM, Dec 18",
+    "price": "25640.38",
+    "bias": "bearish",
+    "behavior": "[FRI 09:28] [S1]: BACKUP (1H Micro-EQ / Macro 50% Daily EQ): 5m/15m bearish rejection or engulfing close below 25640.38 after sweeping 25639.43",
+    "tp": "25600.00 / 25564.05",
+    "sl": "25666.38",
+    "status": "na",
+    "spread": "Buy 25650 PE (22-Dec) @ ~Rs 142 (Delta 0.49, IV 13.3%) | Prem SL ~Rs 129 (-9%) | TP1 ~Rs 162 (+14%) | TP2 ~Rs 182 (+28%) | Option R:R 1:1.6 / 1:3.1 | Theta ~-Rs 2.6/hr | Risk/lot ~Rs 829"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-18T09:28:09+05:30",
+    "timeDisplay": "09:28 AM, Dec 18",
+    "price": "25562.15",
+    "bias": "bearish",
+    "behavior": "[FRI 09:28] [S2]: \u2605 PRIMARY (15M ORB Low / Day Low): Confirmed 15m candle-body close below 25562.15 holding below the 5m 9-EMA",
+    "tp": "25500.00 / 25455.90",
+    "sl": "25588.15",
+    "status": "na",
+    "spread": "Buy 25600 PE (22-Dec) @ ~Rs 159 (Delta 0.52, IV 13.6%) | Prem SL ~Rs 146 (-9%) | TP1 ~Rs 193 (+21%) | TP2 ~Rs 220 (+38%) | Option R:R 1:2.5 / 1:4.5 | Theta ~-Rs 2.6/hr | Risk/lot ~Rs 881"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-18T09:25:51+05:30",
     "timeDisplay": "09:25 AM, Dec 18",
     "price": "25564.15",
@@ -2739,6 +2787,15 @@ window.dailyPlanData = [
 
 window.dailyPlanSummary = [
 {
+    "id": "NIFTY_20261218_092813",
+    "timestamp": "2026-12-18T09:28:13+05:30",
+    "timeDisplay": "09:28 AM, Dec 18",
+    "spot": "25565.05",
+    "trigger": "Structural Invalidation (>80.0 pts shift from Day Open 25709.60",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ NIFTY 50 Intraday Tactical Update (09:27 AM IST - Dec 18, 2026 | Spot: 25565.05 | Trigger: Structural Invalidation (>80.0 pts shift from Day Open 25709.60))\n\n3. Live Chop Zone / No-Trade Zone:\n- Mid-range equilibrium chop sits around the 1H Micro-EQ / 2H Swing-EQ at 25640.38 and Macro 50% Daily Equilibrium at 25639.43, where yesterday's afternoon consolidation rotated before today's opening flush.\n- Opening Drive / ORB Discovery (09:15-09:45) carries high gamma and wide spreads, and Spot at 25567.00 is sitting directly on Equal Lows (SSL) at 25564.05 and Day Low / 15M ORB Low at 25562.15; avoid chasing inside this 25562.15-25600.00 pocket until either a confirmed 15m ORB breakdown below 25562.15 or a completed Judas sweep and 5m/15m reclaim above 25564.05 prints.\n\n4. High Momentum / Explosive Zones:\n- Bullish Reversal / Spring (Judas sweep below 15M ORB Low 25562.15 followed by 5m/15m body reclaim above Equal Lows 25564.05): With green WVF compression bars spiking and StochRSI deeply oversold on the 5m chart, a failed breakdown can trigger a fast mean-reversion squeeze toward Macro 50% Daily Equilibrium 25639.43 and PDC 25660.25.\n- Bearish Breakdown Continuation (Confirmed 15m candle-body close below 15M ORB Low / Day Low 25562.15): Price remains well below the downward-sloping 5m 9-EMA (25623.30) with heavy 09:15 CALL OI added at 25600 and 25700; losing 25562.15 opens a clean liquidity run into the 25500.00 Put OI floor and PDL 25455.90.\n- Overhead Supply Rejection (Pullback into 1H Micro-EQ 25640.38 / Bearish Supply Base 25709.60-25716.70): Any weak bounce that stalls and prints a bearish rejection close below 25640.38 risks trapping early buyers and rotating back down to 25600.00 and 25564.05.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (★ PRIMARY | Equal Lows (SSL) & 1H Shelf Low pullback/sweep long): Wait for a Judas sweep wick below Day Low / 15M ORB Low 25562.15 followed by a 5m/15m candle-body reclaim close above Equal Lows / 1H Shelf Low 25564.05 as StochRSI curls out of oversold. | TP: 25639.43 / 25660.25 | SL: 25539.05 | 💡 Buy 25550 CE (22-Dec) @ ~Rs 163 (Delta 0.54, IV 13.2%) | Prem SL ~Rs 149 (-8%) | TP1 ~Rs 206 (+26%) | TP2 ~Rs 219 (+35%) | Option R:R 1:3.1 / 1:4.1 | Theta ~-Rs 3.3/hr | Risk/lot ~Rs 894\n- [B2] BUY Setup 2 (BACKUP | 1H Micro-EQ / 2H Swing-EQ breakout long): Enter only on a confirmed 15m candle-body close above 1H Micro-EQ / 2H Swing-EQ 25640.38 after reclaiming the 5m 9-EMA. | TP: 25679.65 / 25709.60 | SL: 25614.38 | 💡 Buy 25600 CE (22-Dec) @ ~Rs 178 (Delta 0.57, IV 13.2%) | Prem SL ~Rs 163 (-8%) | TP1 ~Rs 200 (+13%) | TP2 ~Rs 219 (+23%) | Option R:R 1:1.5 / 1:2.7 | Theta ~-Rs 3.3/hr | Risk/lot ~Rs 975\n- [S1] SELL Setup 1 (BACKUP | 1H Micro-EQ / Macro 50% Daily EQ rejection/sweep short): Enter on a 5m/15m bearish rejection or engulfing candle closing back below 1H Micro-EQ 25640.38 after an intraday sweep above Macro 50% Daily Equilibrium 25639.43. | TP: 25600.00 / 25564.05 | SL: 25666.38 | 💡 Buy 25650 PE (22-Dec) @ ~Rs 142 (Delta 0.49, IV 13.3%) | Prem SL ~Rs 129 (-9%) | TP1 ~Rs 162 (+14%) | TP2 ~Rs 182 (+28%) | Option R:R 1:1.6 / 1:3.1 | Theta ~-Rs 2.6/hr | Risk/lot ~Rs 829\n- [S2] SELL Setup 2 (★ PRIMARY | 15M ORB Low / Day Low breakdown short): Enter on a confirmed 15m candle-body close below 15M ORB Low / Day Low 25562.15 with price holding below the 5m 9-EMA. | TP: 25500.00 / 25455.90 | SL: 25588.15 | 💡 Buy 25600 PE (22-Dec) @ ~Rs 159 (Delta 0.52, IV 13.6%) | Prem SL ~Rs 146 (-9%) | TP1 ~Rs 193 (+21%) | TP2 ~Rs 220 (+38%) | Option R:R 1:2.5 / 1:4.5 | Theta ~-Rs 2.6/hr | Risk/lot ~Rs 881"
+  },
+  {
     "id": "NIFTY_20261218_092554",
     "timestamp": "2026-12-18T09:25:54+05:30",
     "timeDisplay": "09:25 AM, Dec 18",
