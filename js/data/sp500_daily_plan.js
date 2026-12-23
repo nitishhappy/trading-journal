@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_224551",
+    "timestamp": "2026-12-23T22:45:51+05:30",
+    "timeDisplay": "10:45 PM, Dec 23",
+    "spot": "7334.04",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**Why I stopped:** every price field in the payload is `0`: Spot, Day High and Low, PDH and PDL, 48H Equilibrium, and Swing Range. ES and NQ futures are `N/A`. The only real-looking numbers are in the trigger text: Spot $7334.04 and Max Plan Target $7204.89. The heading template shows `Spot: $0`, which contradicts that trigger.\n\nYour data-integrity rules forbid inventing levels, so I can't produce the following from this payload:\n- the Section 5 entries, take-profits and stop-losses\n- the `[SP_KB*]` and `[SP_KS*]` rows\n- the `json:app-data` block\n\nAny numbers I filled in would be fabricated, and the sync script would push them into the PWA.\n\n**Likely cause (not confirmed):** the S&P 500 feed failed upstream, or the prompt template was filled before the data fetch finished. The mojibake in the template (`â€“`, `ðŸ‡ºðŸ‡¸`) also suggests an encoding problem in the runner.\n\n**Options:**\n1. **Re-run with real data.** Fix the feed, or paste the actual Spot, Day High and Low, PDH and PDL, and Equilibrium. I'll then generate the full 5-section briefing.\n2. **I fetch the data.** I'd use your canonical hierarchy: `/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`. I'd then build the briefing from what comes back. I'd flag it if every source fails.\n3. **Partial briefing.** I'd write only the qualitative Sections 1, 3 and 4 and mark all levels \"Data Unavailable\". The `json:app-data` block would have an empty `levels` array and the bias set to NEUTRAL. I'd use this only if you want something to sync anyway.\n\nWhich option do you want? I'd recommend 2."
+  },
+  {
     "id": "SP500_20261223_223049",
     "timestamp": "2026-12-23T22:30:49+05:30",
     "timeDisplay": "10:30 PM, Dec 23",
