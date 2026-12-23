@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_204542",
+    "timestamp": "2026-12-23T20:45:42+05:30",
+    "timeDisplay": "08:45 PM, Dec 23",
+    "spot": "7338.36",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**The problem:** Spot, Day High/Low, PDH/PDL, 48H equilibrium and swing range are all `0`, and ES/NQ futures are `N/A`. Only VIX 15, DXY 104 and the 10Y at 4.3% are populated.\n\nThe `$7338.36` and `$7204.89` figures appear only in the heading template. They conflict with the `Spot: 0` in the context, so I can't treat them as live data.\n\n**Why I stopped:**\n- Every Section 5 entry, trigger, TP and SL, and every Key Trading Level, has to be a real price. Building them on zeros would mean inventing levels.\n- Your data-integrity rule forbids fabricated data. \"Data unavailable\" is the acceptable output.\n- The usual cause is that the S&P 500 feed didn't populate. The feed chain is the `/api/sp500Ohlc` TradingView/Firestore feed, then `/api/marketCandles?symbol=SP500`, then the Yahoo `^GSPC` mirror. Check whether the webhook is still posting.\n\n**Options:**\n1. **Re-run with live data.** Send the populated context, or tell me to pull `^GSPC` from the fallback feeds. I need the deployed API base URL for that.\n2. **Give me the real levels by hand.** If you give me Spot, Day High/Low, PDH/PDL and the 48H range, I'll produce the full 5-section update with the setups table, key levels table and `json:app-data` block.\n3. **Get a \"data unavailable\" stub.** I'll output the exact heading and 5 headers, with Section 5 and the levels marked \"N/A – feed unavailable\". The JSON would have an empty `levels` array and a neutral bias, so nothing bad syncs to the PWA.\n\nWhich one do you want?"
+  },
+  {
     "id": "SP500_20261223_203048",
     "timestamp": "2026-12-23T20:30:48+05:30",
     "timeDisplay": "08:30 PM, Dec 23",

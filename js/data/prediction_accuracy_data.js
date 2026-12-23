@@ -77,8 +77,8 @@ window.predictionAccuracyLevels = [
     "sl": "46,223.59",
     "tp_val": 46957.33,
     "sl_val": 46223.59,
-    "status": "waiting",
-    "entry_triggered_at": null,
+    "status": "active",
+    "entry_triggered_at": "2026-12-23T15:10:00+00:00",
     "outcome_time": null,
     "max_favorable_excursion": 0.0,
     "max_adverse_excursion": 0.0,
@@ -182,9 +182,9 @@ window.predictionAccuracyLevels = [
     "sl": "$3581.00",
     "tp_val": 3563.0,
     "sl_val": 3581.0,
-    "status": "active",
+    "status": "success",
     "entry_triggered_at": "2026-12-23T14:30:00+00:00",
-    "outcome_time": null,
+    "outcome_time": "2026-12-23T15:00:00+00:00",
     "max_favorable_excursion": 0.0,
     "max_adverse_excursion": 0.0,
     "created_at": "2026-12-23 14:32:08"
@@ -245,8 +245,8 @@ window.predictionAccuracyLevels = [
     "sl": "$3554.00",
     "tp_val": 3572.0,
     "sl_val": 3554.0,
-    "status": "waiting",
-    "entry_triggered_at": null,
+    "status": "active",
+    "entry_triggered_at": "2026-12-23T15:00:00+00:00",
     "outcome_time": null,
     "max_favorable_excursion": 0.0,
     "max_adverse_excursion": 0.0,
@@ -10515,7 +10515,7 @@ window.predictionAccuracySummary = [
     "failed": 39,
     "win_rate": 37.1,
     "triggered_rate": 43.97,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 56,
@@ -10529,7 +10529,7 @@ window.predictionAccuracySummary = [
     "failed": 80,
     "win_rate": 36.51,
     "triggered_rate": 34.15,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 318,
@@ -10543,7 +10543,7 @@ window.predictionAccuracySummary = [
     "failed": 7,
     "win_rate": 36.36,
     "triggered_rate": 16.18,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 119,
@@ -10557,7 +10557,7 @@ window.predictionAccuracySummary = [
     "failed": 66,
     "win_rate": 35.92,
     "triggered_rate": 37.59,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 62,
@@ -10571,7 +10571,7 @@ window.predictionAccuracySummary = [
     "failed": 100,
     "win_rate": 35.48,
     "triggered_rate": 42.82,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 60,
@@ -10585,7 +10585,7 @@ window.predictionAccuracySummary = [
     "failed": 6,
     "win_rate": 33.33,
     "triggered_rate": 6.38,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3,
@@ -10599,7 +10599,7 @@ window.predictionAccuracySummary = [
     "failed": 24,
     "win_rate": 31.43,
     "triggered_rate": 39.33,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 2,
@@ -10613,21 +10613,21 @@ window.predictionAccuracySummary = [
     "failed": 65,
     "win_rate": 26.97,
     "triggered_rate": 80.91,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 1,
     "asset": "btc",
     "setup_tag": "B1",
     "total_predictions": 370,
-    "waiting": 1,
-    "active": 0,
+    "waiting": 0,
+    "active": 1,
     "inactive": 153,
     "success": 58,
     "failed": 158,
     "win_rate": 26.85,
-    "triggered_rate": 58.38,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "triggered_rate": 58.65,
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 59,
@@ -10641,7 +10641,7 @@ window.predictionAccuracySummary = [
     "failed": 19,
     "win_rate": 24.0,
     "triggered_rate": 17.61,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 7461,
@@ -10655,7 +10655,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 512,
@@ -10669,7 +10669,7 @@ window.predictionAccuracySummary = [
     "failed": 2,
     "win_rate": 75.0,
     "triggered_rate": 72.73,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 509,
@@ -10683,7 +10683,7 @@ window.predictionAccuracySummary = [
     "failed": 6,
     "win_rate": 33.33,
     "triggered_rate": 81.82,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 510,
@@ -10697,7 +10697,7 @@ window.predictionAccuracySummary = [
     "failed": 6,
     "win_rate": 33.33,
     "triggered_rate": 81.82,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 511,
@@ -10711,7 +10711,7 @@ window.predictionAccuracySummary = [
     "failed": 8,
     "win_rate": 20.0,
     "triggered_rate": 90.91,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 8904,
@@ -10725,7 +10725,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 100.0,
     "triggered_rate": 4.55,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 338,
@@ -10733,13 +10733,13 @@ window.predictionAccuracySummary = [
     "setup_tag": "G_S2",
     "total_predictions": 427,
     "waiting": 0,
-    "active": 3,
+    "active": 2,
     "inactive": 267,
-    "success": 75,
+    "success": 76,
     "failed": 82,
-    "win_rate": 47.77,
+    "win_rate": 48.1,
     "triggered_rate": 37.47,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 336,
@@ -10753,21 +10753,21 @@ window.predictionAccuracySummary = [
     "failed": 71,
     "win_rate": 41.32,
     "triggered_rate": 28.99,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 335,
     "asset": "gold",
     "setup_tag": "G_B1",
     "total_predictions": 405,
-    "waiting": 1,
-    "active": 3,
+    "waiting": 0,
+    "active": 4,
     "inactive": 224,
     "success": 66,
     "failed": 111,
     "win_rate": 37.29,
-    "triggered_rate": 44.44,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "triggered_rate": 44.69,
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 337,
@@ -10781,7 +10781,7 @@ window.predictionAccuracySummary = [
     "failed": 88,
     "win_rate": 37.14,
     "triggered_rate": 36.57,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 50518,
@@ -10795,7 +10795,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 19,
@@ -10809,7 +10809,7 @@ window.predictionAccuracySummary = [
     "failed": 98,
     "win_rate": 45.56,
     "triggered_rate": 50.42,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 20,
@@ -10823,7 +10823,7 @@ window.predictionAccuracySummary = [
     "failed": 92,
     "win_rate": 42.5,
     "triggered_rate": 44.82,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 21,
@@ -10837,7 +10837,7 @@ window.predictionAccuracySummary = [
     "failed": 103,
     "win_rate": 40.46,
     "triggered_rate": 54.75,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 22,
@@ -10851,7 +10851,7 @@ window.predictionAccuracySummary = [
     "failed": 76,
     "win_rate": 35.59,
     "triggered_rate": 36.53,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 107077,
@@ -10865,7 +10865,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 107078,
@@ -10879,7 +10879,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 107079,
@@ -10893,7 +10893,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 107080,
@@ -10907,7 +10907,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3265,
@@ -10921,7 +10921,7 @@ window.predictionAccuracySummary = [
     "failed": 26,
     "win_rate": 57.38,
     "triggered_rate": 48.03,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3272,
@@ -10935,7 +10935,7 @@ window.predictionAccuracySummary = [
     "failed": 26,
     "win_rate": 49.02,
     "triggered_rate": 44.74,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3267,
@@ -10949,7 +10949,7 @@ window.predictionAccuracySummary = [
     "failed": 29,
     "win_rate": 48.21,
     "triggered_rate": 57.14,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 4169,
@@ -10963,7 +10963,7 @@ window.predictionAccuracySummary = [
     "failed": 16,
     "win_rate": 46.67,
     "triggered_rate": 20.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3269,
@@ -10977,7 +10977,7 @@ window.predictionAccuracySummary = [
     "failed": 9,
     "win_rate": 43.75,
     "triggered_rate": 9.76,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3271,
@@ -10991,7 +10991,7 @@ window.predictionAccuracySummary = [
     "failed": 24,
     "win_rate": 42.86,
     "triggered_rate": 52.5,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3268,
@@ -11005,7 +11005,7 @@ window.predictionAccuracySummary = [
     "failed": 33,
     "win_rate": 40.0,
     "triggered_rate": 39.57,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3270,
@@ -11019,7 +11019,7 @@ window.predictionAccuracySummary = [
     "failed": 17,
     "win_rate": 29.17,
     "triggered_rate": 24.49,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3273,
@@ -11033,7 +11033,7 @@ window.predictionAccuracySummary = [
     "failed": 39,
     "win_rate": 29.09,
     "triggered_rate": 45.08,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 3266,
@@ -11047,7 +11047,7 @@ window.predictionAccuracySummary = [
     "failed": 72,
     "win_rate": 24.21,
     "triggered_rate": 57.58,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 210326,
@@ -11061,7 +11061,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 210327,
@@ -11075,7 +11075,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 66306,
@@ -11089,7 +11089,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 226130,
@@ -11103,7 +11103,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 210329,
@@ -11117,7 +11117,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 210330,
@@ -11131,7 +11131,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 210331,
@@ -11145,7 +11145,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 210332,
@@ -11159,7 +11159,7 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   },
   {
     "id": 210333,
@@ -11173,6 +11173,6 @@ window.predictionAccuracySummary = [
     "failed": 0,
     "win_rate": 0.0,
     "triggered_rate": 0.0,
-    "updated_at": "2026-12-23T20:31:34.270480"
+    "updated_at": "2026-12-23T20:45:42.005560"
   }
 ];
