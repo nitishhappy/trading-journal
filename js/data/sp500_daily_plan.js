@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_223049",
+    "timestamp": "2026-12-23T22:30:49+05:30",
+    "timeDisplay": "10:30 PM, Dec 23",
+    "spot": "7329.53",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "I haven't produced the briefing. Under the data-integrity rules, every trigger level, TP and SL in Section 5 and in the Key Levels table would be made up, and so would the JSON block that syncs to the PWA. Pushing invented levels into the journal is worse than having no update.\n\n**What's wrong with the input:** the context block looks like an unfilled template. The data fetch probably failed or returned nothing. The likely feeds are `/api/sp500Ohlc` (primary), `/api/marketCandles?symbol=SP500` (secondary) and the Yahoo `^GSPC` mirror (tertiary).\n\n**Options:**\n1. **Re-run with real data.** I can check the SP500 feeds myself and then generate the full 5-section update.\n2. **You supply the numbers.** Send Spot, Day High/Low, PDH/PDL and the 48H range, and I'll build the update from them.\n3. **Anchor on $7329.53.** I'd treat the trigger text as the spot, but I'd still need Day High/Low and PDH/PDL. Without them, the SP_B1, SP_S1 and SP_S2 levels would be guesses.\n4. **Partial update.** I'd write only the macro section from the VIX, DXY and 10Y values, mark Sections 2–5 and the Key Levels as \"Data Unavailable\", and leave out the JSON block so nothing is synced.\n\nWhich option do you want? I recommend option 1, and I'll investigate why the feed returned zeros."
+  },
+  {
     "id": "SP500_20261223_221551",
     "timestamp": "2026-12-23T22:15:51+05:30",
     "timeDisplay": "10:15 PM, Dec 23",
