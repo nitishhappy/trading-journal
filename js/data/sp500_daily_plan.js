@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_213044",
+    "timestamp": "2026-12-23T21:30:44+05:30",
+    "timeDisplay": "09:30 PM, Dec 23",
+    "spot": "7326.38",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**Why I stopped:** Every price field in the request is `0`:\n- Spot price\n- Day high and low\n- PDH and PDL\n- 48H equilibrium\n- Swing range\n\nES and NQ futures are `N/A`. The `$7326.38 > $7204.89` figures in the heading template are only an example from the rules, not live data.\n\nUnder the data-integrity rule I won't invent S&P 500 levels, setup triggers, TP/SL values or JSON `levels` prices. Anything I wrote would be fabricated. The likely cause is that the upstream feed (`/api/sp500Ohlc` → `/api/marketCandles?symbol=SP500` → Yahoo `^GSPC`) failed, or the prompt template wasn't filled in before the run. The mojibake in the prompt (`â€“`, `ðŸ‡ºðŸ‡¸`) points to an encoding problem in the runner script as well.\n\n**How do you want to proceed?**\n1. **Fetch live data:** I pull ^GSPC candles through the canonical feed hierarchy, then generate the full update. If every feed fails, I report \"data unavailable\" and stop.\n2. **You supply the numbers:** Send the real spot, day high and low, PDH and PDL, and equilibrium, and I generate the update.\n3. **Debug the prompt:** I investigate why the runner sent zeros and fix it first. This follows the proposal and approval protocol before any edits.\n\nReply with 1, 2 or 3."
+  },
+  {
     "id": "SP500_20261223_212832",
     "timestamp": "2026-12-23T21:28:32+05:30",
     "timeDisplay": "09:28 PM, Dec 23",

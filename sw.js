@@ -1,4 +1,4 @@
-const CACHE_NAME = "trade-journal-438a7201cf";
+const CACHE_NAME = "trade-journal-57350b05d0";
 // Separate, persistent cache for image/video bytes (Drive, TradingView, etc.).
 // Unlike CACHE_NAME above, this is intentionally NOT wiped on every service
 // worker update (see activate handler) — an image cached last month should
