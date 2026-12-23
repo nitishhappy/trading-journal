@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_203048",
+    "timestamp": "2026-12-23T20:30:48+05:30",
+    "timeDisplay": "08:30 PM, Dec 23",
+    "spot": "7342.76",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**What's wrong with the input**\n- Spot, Day High/Low, PDH/PDL, the 48H equilibrium and the swing range are all `0`. The ES and NQ futures are `N/A`.\n- The trigger text mentions \"SP500 Spot $7342.76 > Max Plan Target $7204.89\", which contradicts the `Spot: 0` field.\n- The `â€“` and `ðŸ‡ºðŸ‡¸` characters in the request are garbled UTF-8, so the pipeline that builds this prompt has an encoding problem.\n- A zero-price payload suggests the upstream feed failed. Per the data-feed hierarchy that is the TradingView/Firestore `/api/sp500Ohlc` feed, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`.\n\nWithout real levels, every Setup ID, TP, SL and `json:app-data` entry in your table would be made up. If that JSON were synced to the PWA, it would put fake levels in the Trading Journal.\n\n**Options**\n1. **I pull live data now.** I fetch ^GSPC candles through the hierarchy above, derive Spot, Day High/Low, PDH/PDL and the 48H equilibrium, and then generate the full update. This is my recommendation.\n2. **You paste the real values.** I generate the update from those numbers.\n3. **I investigate the feed.** I find why the prompt builder sent zeros and the garbled characters, and propose a fix. I won't change any code until you approve it.\n\nWhich option do you want? If you choose 1, note that the market is closed or in the late session at 08:30 PM IST. Pre-US-open or the previous close may be the latest data available, and I'll label it that way."
+  },
+  {
     "id": "SP500_20261223_202420",
     "timestamp": "2026-12-23T20:24:20+05:30",
     "timeDisplay": "08:24 PM, Dec 23",
