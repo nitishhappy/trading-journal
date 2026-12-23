@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_214546",
+    "timestamp": "2026-12-23T21:45:46+05:30",
+    "timeDisplay": "09:45 PM, Dec 23",
+    "spot": "7322.99",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "> ⚠️ **ASSUMPTIONS:** I made none, and I haven't generated the update. The input data is unusable.\n\n**Why I stopped**\n- Every price field is `0`: Spot, Day High/Low, PDH/PDL, 48H Equilibrium and Swing Range. ES and NQ futures are N/A.\n- The heading template cites \"SP500 Spot $7322.99 > Max Plan Target $7204.89\". That contradicts `Spot: $0`, and I can't tell which one is real.\n- Your rules forbid fabricated or substituted data. Any levels, TPs, SLs or setups built on zeros or on a guessed price would be invented. They would also sync into the PWA through the `json:app-data` block.\n\n**Likely cause:** the live-context injection step failed. The `^GSPC` feed returned no data, so the template fell back to its defaults. It would be the S&P 500 chain from your feed hierarchy: `/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`.\n\n**Options**\n1. **Re-run with real data.** Fix or re-trigger the feed so the prompt carries real spot, day range, PDH/PDL and equilibrium values.\n2. **I pull the data myself.** I can fetch `^GSPC` through the documented fallback chain, starting with `/api/sp500Ohlc`. Then I'd build the update from real values. If every feed fails, I'll report \"Data Unavailable\".\n3. **You paste the numbers.** Give me the actual spot, high/low, PDH/PDL and equilibrium, and I'll produce the full 5-section update, the Key Levels table and the JSON block.\n\nWhich option do you want? I'll start on option 2 as soon as you say \"go ahead\"."
+  },
+  {
     "id": "SP500_20261223_213044",
     "timestamp": "2026-12-23T21:30:44+05:30",
     "timeDisplay": "09:30 PM, Dec 23",
