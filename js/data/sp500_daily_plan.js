@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_210114",
+    "timestamp": "2026-12-23T21:01:14+05:30",
+    "timeDisplay": "09:01 PM, Dec 23",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**I haven't generated the S&P 500 update because the live market context is empty.**\n\n- **Price inputs are all zero.** Spot, Day High/Low, PDH/PDL, the 48H Equilibrium and the Swing Range are all `0`.\n- **ES and NQ futures are \"N/A\".** The VIX (15), DXY (104) and 10Y yield (4.3%) look like default placeholders. They don't look like live readings.\n- **A briefing built on this would be fabricated.** Every setup (`SP_B1`, `SP_B2`, `SP_S1`, `SP_S2`), every key level (`SP_KB1`–`SP_KB4`, `SP_KS1`, `SP_KS2`) and the `json:app-data` block would need invented prices. Your data-integrity rules forbid that, and the block would also sync bad levels into the Trading Journal PWA.\n- **Likely cause.** The S&P 500 feed (`/api/sp500Ohlc`, falling back to `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`) probably returned nothing when the runner built the prompt. The prompt template then substituted zeros. The garbled characters (`â€“`, `ðŸ‡ºðŸ‡¸`) also suggest an encoding problem in the runner.\n\nIt is also Dec 23, 2026, 09:00 PM IST. That is 10:30 AM ET on a US trading day, so the market should be open and data should exist.\n\n**How do you want to proceed?**\n1. **Fetch live data myself.** I'd pull `^GSPC` candles using the feed hierarchy (TradingView/Firestore, then the backend, then Yahoo), then generate the full update in your exact format. If every feed fails, I'll tell you instead of guessing.\n2. **You paste the real values.** Send spot, day high/low, PDH/PDL and the swing range, and I'll generate the update from those.\n3. **Investigate the runner.** I'd find why the prompt was built with zeros and fix the encoding problem. That means editing code, so I'd send you a root-cause proposal first and wait for your approval.\n\nI recommend option 1."
+  },
+  {
     "id": "SP500_20261223_204542",
     "timestamp": "2026-12-23T20:45:42+05:30",
     "timeDisplay": "08:45 PM, Dec 23",
