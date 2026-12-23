@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_221551",
+    "timestamp": "2026-12-23T22:15:51+05:30",
+    "timeDisplay": "10:15 PM, Dec 23",
+    "spot": "0",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "> ⚠️ **DATA UNAVAILABLE: no update generated**\n\nEvery price field in the context you sent is `0`. That covers spot, day high and low, PDH, PDL, the 48H equilibrium and the swing range. ES and NQ futures are `N/A`. The Spot `$0` in the heading conflicts with the `$7329.83` in the trigger text. The `â€“` and `ðŸ‡ºðŸ‡¸` characters in your prompt are also mojibake, which suggests the upstream feed or template failed to populate.\n\nI haven't written the update. My data-integrity rules don't allow me to invent S&P 500 levels, Setup IDs, take-profits or stop-losses. A tactical table built on invented prices could lead to a real trade.\n\n**Options:**\n1. **Re-run with real data.** Re-trigger the briefing once the feed returns real values. I'll then produce the 5-section update, the Key Trading Levels table and the `json:app-data` block in your exact format.\n2. **I pull the data myself.** I can fetch ^GSPC candles from the canonical hierarchy, which is `/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`. I'd compute the day high and low, PDH, PDL and equilibrium from those candles. This needs your go-ahead.\n3. **You paste the numbers.** Give me spot, day high and low, PDH, PDL and the swing range, and I'll build the update from them.\n\nWhich option do you want?"
+  },
+  {
     "id": "SP500_20261223_220049",
     "timestamp": "2026-12-23T22:00:49+05:30",
     "timeDisplay": "10:00 PM, Dec 23",
