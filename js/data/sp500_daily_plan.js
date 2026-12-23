@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_220049",
+    "timestamp": "2026-12-23T22:00:49+05:30",
+    "timeDisplay": "10:00 PM, Dec 23",
+    "spot": "7325.66",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "I haven't generated the update. The live context you gave me is empty:\n\n- Spot, Day High/Low, PDH/PDL, 48H Equilibrium and Swing Range are all `0`.\n- ES and NQ futures are `N/A`.\n- The trigger text mentions \"SP500 Spot $7325.66 > Max Plan Target $7204.89\", but the heading says `Spot: $0`. The two disagree.\n\nEvery section needs real prices: the SMC levels, the chop zone, the Setup IDs with their TP and SL, and the `[SP_KB*]` and `[SP_KS*]` table. Writing those from zeros would mean inventing levels. Your data-integrity rules forbid that, and a wrong trade level is worse than no update.\n\nThis looks like a template that was never filled in. The likely cause is that the data feed failed before the prompt was built.\n\n**How do you want to proceed?**\n1. **You give me the real numbers.** I need Spot, Day H/L, PDH/PDL, the 48H range and equilibrium, and ES/NQ if you have them. I'll then write the full update in your exact format.\n2. **I pull the data myself.** I'd use the canonical S&P 500 hierarchy: the `/api/sp500Ohlc` feed first, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`. If every feed fails, I'll report \"data unavailable\" and won't fabricate anything.\n3. **I debug the generator.** I'd look at why the prompt builder sent zeros.\n\nI recommend option 2, followed by option 3 if the feeds turn out to be down. Tell me which one you want."
+  },
+  {
     "id": "SP500_20261223_214546",
     "timestamp": "2026-12-23T21:45:46+05:30",
     "timeDisplay": "09:45 PM, Dec 23",
