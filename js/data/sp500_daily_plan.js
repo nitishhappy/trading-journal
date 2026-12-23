@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_230046",
+    "timestamp": "2026-12-23T23:00:46+05:30",
+    "timeDisplay": "11:00 PM, Dec 23",
+    "spot": "",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "## Intraday Tactical Update: not generated\n\n**Reason:** The price inputs are all zeros, which looks like a failed feed. Any levels, TP/SL values or R:R figures built on them would be fabricated. That would also break the required Section 5 table and the Key Trading Levels table, because every row needs real prices. The `json:app-data` block would then push bad levels into the Trading Journal PWA.\n\n**What is usable:**\n- VIX 15 (normal), DXY 104 (neutral), 10Y yield 4.3%.\n- Clean US macro calendar.\n\nThese support a neutral intermarket read, but they can't give you tradeable levels.\n\n**Next steps:**\n1. Check the S&P 500 feed in this order:\n   - Primary: `/api/sp500Ohlc?token=...&timeframe=5m&limit=300`.\n   - Secondary: `/api/marketCandles?symbol=SP500`.\n   - Tertiary: Yahoo `^GSPC` 5m.\n2. Check whether the TradingView webhook or Firestore feed is stale. Spot at 0 usually means an empty payload.\n3. Re-run the update once spot, day high/low, PDH/PDL and the swing range are populated.\n\nIf you want, I can investigate why the feed returned zeros. I'd start by reading the sync and briefing scripts and testing the three endpoints. Alternatively, paste the real ^GSPC levels here and I'll generate the full update in the required format."
+  },
+  {
     "id": "SP500_20261223_224551",
     "timestamp": "2026-12-23T22:45:51+05:30",
     "timeDisplay": "10:45 PM, Dec 23",
