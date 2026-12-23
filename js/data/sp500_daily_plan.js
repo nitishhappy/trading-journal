@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_212832",
+    "timestamp": "2026-12-23T21:28:32+05:30",
+    "timeDisplay": "09:28 PM, Dec 23",
+    "spot": "7327.61",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**Why I stopped**\n\nEvery price field in the prompt is `0`: Spot, Day High/Low, PDH/PDL, 48H Equilibrium and Swing Range. ES and NQ futures are \"N/A\".\n\nThe update needs real prices for the Section 5 triggers, TP and SL, the Key Trading Levels table, and the JSON block. Filling those in would mean fabricating levels, which the data-integrity rule forbids. A trade table built on invented numbers is worse than none.\n\nThe prompt also contradicts itself. The heading example cites the trigger \"SP500 Spot $7327.61 > Max Plan Target $7204.89\", but the context says Spot is $0. That points to the live-data fetch failing before the prompt was built. The likely cause is that the Primary feed (TradingView webhook / Firestore `/api/sp500Ohlc`) returned nothing, and the Secondary and Tertiary fallbacks weren't used.\n\n**Options**\n1. **Fetch the data myself (recommended).** I pull live ^GSPC data in the canonical order: `/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`. I then build the full 5-section update from that. If every feed fails, I report \"data unavailable\" and still don't fabricate.\n2. **You paste the real values.** Send the actual Spot, Day High/Low, PDH/PDL and Equilibrium, and I'll write the update from them.\n3. **Diagnose the feed first.** I investigate why the prompt arrived with zeros, covering the `/api/sp500Ohlc` webhook and the sync script. This follows the 7-phase protocol, so nothing is changed without your approval.\n\nWhich option do you want?"
+  },
+  {
     "id": "SP500_20261223_210114",
     "timestamp": "2026-12-23T21:01:14+05:30",
     "timeDisplay": "09:01 PM, Dec 23",
