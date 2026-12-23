@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_202420",
+    "timestamp": "2026-12-23T20:24:20+05:30",
+    "timeDisplay": "08:24 PM, Dec 23",
+    "spot": "7320.24",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**What's missing**\n\n| Field | Value received |\n|---|---|\n| Spot, Day High/Low, PDH/PDL | all `0` |\n| 48H Equilibrium and Swing Range | `0 – 0` |\n| ES / NQ Futures | N/A |\n\nThe trigger text in your heading says SP500 spot was $7320.24, above a Max Plan Target of $7204.89. That contradicts the `Spot: $0` context.\n\nEvery level in the Section 5 table, the Key Trading Levels Summary and the `json:app-data` block would have to come from these numbers. Building them on zeros, or on the $7320 trigger figure alone, would mean inventing support, resistance, TP and SL values. That breaks the data-integrity rule. The JSON block also syncs straight into the Trading Journal PWA, so bad levels would go live there.\n\n**Options**\n1. **Fetch live data.** I pull ^GSPC candles from the canonical feeds in order: `/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`. I derive the day high/low, PDH/PDL and 48H equilibrium from those, then write the full update. This is my recommendation.\n2. **You paste real numbers.** Send the actual spot, day high/low, PDH/PDL and swing range, and I'll generate the update.\n3. **Partial output.** I write Sections 1 and 2 qualitatively, mark every price level \"Data Unavailable\", and leave the `levels` array empty. I'd only do this if you want it.\n\nReply with 1, 2 or 3. For option 1, tell me whether the $7320.24 trigger price is the correct current spot."
+  },
+  {
     "id": "SP500_20261223_200142",
     "timestamp": "2026-12-23T20:01:42+05:30",
     "timeDisplay": "08:01 PM, Dec 23",
