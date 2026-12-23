@@ -91,6 +91,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261223_231551",
+    "timestamp": "2026-12-23T23:15:51+05:30",
+    "timeDisplay": "11:15 PM, Dec 23",
+    "spot": "7338.26",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "SP500-AI",
+    "text": "**Why I stopped**\n\n- **Every price input is 0.** That covers Spot, Day High/Low, PDH/PDL, the 48H Equilibrium and the Swing Range. ES and NQ futures are \"N/A\". This looks like a failed data fetch, not a market state.\n- **The trigger line contradicts the data.** It says \"SP500 Spot $7338.26 > Max Plan Target $7204.89\", but the context block says Spot is $0.\n- **Any levels I wrote would be invented.** Your Data Integrity rule forbids fabricated or substituted data. The briefing's Setup IDs, TP/SL levels and the `json:app-data` block would also sync into the Trading Journal PWA, so bad numbers would end up in the app.\n\n**What I need from you (pick one)**\n\n1. Send the real spot, day high/low, PDH/PDL and equilibrium values, and I'll write the full 5-section update, the Key Trading Levels table and the JSON block.\n2. Tell me to pull live data through the canonical feed hierarchy. That is `/api/sp500Ohlc`, then `/api/marketCandles?symbol=SP500`, then Yahoo `^GSPC`. I'd need the backend base URL, or permission to use Yahoo directly.\n3. Fix the upstream prompt builder that injected zeros, and I'll investigate that first. The likely cause is that the S&P 500 feed returned nothing and the script fell back to 0 instead of raising \"Data Unavailable\". Say so if you want me to go through the 7-phase process on it."
+  },
+  {
     "id": "SP500_20261223_230046",
     "timestamp": "2026-12-23T23:00:46+05:30",
     "timeDisplay": "11:00 PM, Dec 23",
