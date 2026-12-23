@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-23T22:46:13+05:30",
+    "timeDisplay": "10:46 PM, Dec 23",
+    "price": "3591.0",
+    "bias": "bullish",
+    "behavior": "[WED 22:46] [G_B1]: \u2605 PRIMARY (Daily EQ $3590.90 / PD POC $3588.85 / 4H EQ $3593.64): After a dip sweeps the shallow IDM lows, wait for a 5M/15M bullish reclaim close back above $3591.00. Do not catch a falling marubozu.",
+    "tp": "$3603.00 / $3612.00",
+    "sl": "$3581.00",
+    "status": "na",
+    "spread": "SL $10.00 (1.17x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$10.00 | 14D ADR 42% used | VWAP +0.4\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-23T22:46:13+05:30",
+    "timeDisplay": "10:46 PM, Dec 23",
+    "price": "3580.0",
+    "bias": "bullish",
+    "behavior": "[WED 22:46] [G_B2]: BACKUP (Deep Discount OTE $3578.04-$3581.68 / -2\u03c3 VWAP / $3580 round magnet): Fires only if $3590 breaks. Wait for a flush into the OTE, then a 15M reclaim close above $3581.68 with a long lower wick.",
+    "tp": "$3592.50 / $3601.00",
+    "sl": "$3570.00",
+    "status": "na",
+    "spread": "SL $10.00 (1.17x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$10.00 | 14D ADR 42% used | VWAP +0.4\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-23T22:46:13+05:30",
+    "timeDisplay": "10:46 PM, Dec 23",
+    "price": "3602.0",
+    "bias": "bearish",
+    "behavior": "[WED 22:46] [G_S1]: \u2605 PRIMARY (Deep Premium OTE $3600.12-$3603.76 / London EQ $3604.56 / bearish XAG SMT): Price pushes into $3600-$3604, then a 5M/15M bearish rejection close (upper wick or bearish engulf) back below $3600.12.",
+    "tp": "$3589.50 / $3580.50",
+    "sl": "$3612.00",
+    "status": "na",
+    "spread": "SL $10.00 (1.17x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$10.00 | 14D ADR 42% used | VWAP +0.4\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-23T22:46:13+05:30",
+    "timeDisplay": "10:46 PM, Dec 23",
+    "price": "3613.5",
+    "bias": "bearish",
+    "behavior": "[WED 22:46] [G_S2]: BACKUP (PD VAH $3613.66 / Asian-London High $3614.66 stop-hunt SFP): Needs a wick through $3614.66 and a 15M close back below $3613.66 with a bearish engulf. Do not short the first touch.",
+    "tp": "$3600.50 / $3592.00",
+    "sl": "$3623.50",
+    "status": "na",
+    "spread": "SL $10.00 (1.17x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$10.00 | 14D ADR 42% used | VWAP +0.4\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-23T22:01:16+05:30",
     "timeDisplay": "10:01 PM, Dec 23",
     "price": "3580.5",
@@ -99,6 +147,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261223_224617",
+    "timestamp": "2026-12-23T22:46:17+05:30",
+    "timeDisplay": "10:46 PM, Dec 23",
+    "spot": "3599.76",
+    "trigger": "Structural Invalidation (+18.0 pts incremental shift from previous trigger 3581.74",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (10:45 PM IST - Dec 23, 2026 | Spot: $3599.76 | Trigger: Structural Invalidation (+18.0 pts incremental shift from previous trigger 3581.74))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is 106.39 (+0.27% on the day) and US10Y is 5.04% (+2.7 bps). Both are a macro headwind, but the 1H change is flat (+0.02% and +0.4 bps), so the dollar is not adding pressure now.\n- On the chart, DXY spiked at about 18:45 IST on the PCE/GDP print and has been flat since. Gold made its low at $3570.64 after that spike and has recovered about $29.\n- The Core PCE and Final GDP prints at 19:00 IST are already out. No Tier-1 event or London/COMEX fix falls in the next 90 minutes, so no pre-news restriction applies.\n- XAU/XAG SMT is bearish. Silver (+1.74%) swept its high while Gold (+0.09%) lagged. This warns against chasing the rally into resistance.\n- GVZ is 26.74 (-8.86%) and 15m ATR is $8.53 (1.08x average, normal).\n- Latest 15m tick volume is 0.02x average. The last bar is partly formed, so don't read it as a signal.\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- The hard regime is EXHAUSTION / MEAN-REVERSION. ADR is 42.1% consumed, so there is room to run, but spot is at +0.38σ from VWAP. That means one Long and one Short are marked `★ PRIMARY`.\n- **Bullish structure:** the NY session swept the London Low ($3594.46), the Asian Low ($3584.57) and the Previous 4H Low ($3577.94) down to $3570.64. It then reclaimed all three. PDL ($3572.68) was also swept and reclaimed. This is a Judas Spring / CRT Turtle Soup.\n- Spot has since climbed through PD POC ($3588.85), the Daily EQ ($3590.90) and the 4H EQ ($3593.64). It now sits at Daily VWAP ($3596.36), with +1σ at $3605.38 and London EQ at $3604.56 as the next supply.\n- **Bearish structure:** this is a 15m V-shaped recovery with no pullback yet. Price is stretched from the $3570 sweep low. SMT is bearish, and the Deep Premium OTE is $3600.12–$3603.76, just above spot. The Asian/London High ($3614.66), PD VAH ($3613.66) and PDH ($3624.62) are untouched buy-side magnets.\n- **Plan:** fade the premium OTE for the Primary Short. Buy the pullback into the Daily EQ / 4H EQ after a sweep and reclaim for the Primary Long.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- ⚪ **$3590.90 – $3600.12.** This is the Daily EQ, 4H EQ and Daily VWAP cluster, and spot is inside it at $3599.76. Do not initiate trades in the middle of it.\n- Avoid $3581.68 – $3590.00 as well, unless a clean sweep and reclaim of the Deep OTE edge has printed.\n- Don't chase the green 15m push into VWAP. The edge is at the extremes only.\n\n**4. High Momentum / Explosive Zones:**\n- 🔴 **Above $3603.76, then $3605.38 (+1σ):** a 15m close above here and a hold above London EQ ($3604.56) opens $3610 and the buy-side pool at $3613.66 / $3614.66. Expect a stop-hunt wick through $3614.66 (typical overshoot is +$6.58 to +$11.51). Do not short blindly into it. Wait for the sweep and reclaim close.\n- 🟢 **Below $3590.00, then $3584.20 / $3578.32 (-2σ):** a breakdown through PD VAL/POC with a red marubozu would invalidate the Judas Spring. It would target $3578–$3572 and then the $3570.64 low again.\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] ★ PRIMARY | 🟢 Long: pullback into Daily EQ / 4H EQ after IDM sweep | $3591.00 (Daily EQ $3590.90, PD POC $3588.85, 4H EQ $3593.64) | Price dips to $3588–$3591, sweeps the shallow IDM lows, then a 5M/15M bullish reclaim close back above $3591. Do not catch a falling marubozu. | $3603.00 (London EQ $3604.56 front-run) / $3612.00 (PD VAH front-run) | $3581.00 (10.0, under the Deep OTE top $3581.68 and the sweep wick) | 1:1.2 / 1:2.1 |\n| [G_B2] | 🟢 Long (counter-sweep backup): Deep OTE / -2σ VWAP / $3580 round magnet | $3580.00 (Deep Discount OTE $3578.04–$3581.68, -2σ $3578.32) | Deep flush into the OTE, then a 15M reclaim close above $3581.68 with a long lower wick. Fires only if $3590 breaks. | $3592.50 (4H EQ front-run) / $3601.00 (above the $3600 magnet) | $3570.00 (10.0, under the $3570.64 sweep low) | 1:1.25 / 1:2.1 |\n| [G_S1] ★ PRIMARY | 🔴 Short: fade Deep Premium OTE + London EQ, with bearish XAG SMT | $3602.00 (Deep Premium OTE $3600.12–$3603.76) | Price pushes into $3600–$3604, then a 5M/15M bearish rejection close (upper wick or bearish engulf) back below $3600.12. | $3589.50 (PD POC $3588.85 front-run) / $3580.50 ($3580 magnet front-run) | $3612.00 (10.0, above the $3610 magnet and the sweep wick, below PD VAH) | 1:1.25 / 1:2.15 |\n| [G_S2] | 🔴 Short (backup): Asian/London High + PD VAH stop-hunt SFP | $3613.50 (PD VAH $3613.66, Asian/London High $3614.66) | A wick through $3614.66 with a 15M close back below $3613.66 and a bearish engulf. Do not short the first touch. | $3600.50 ($3600 magnet front-run) / $3592.00 (4H EQ $3593.64 area) | $3623.50 (10.0, just under PDH $3624.62) | 1:1.3 / 1:2.15 |\n\n**Risk note:** every SL distance sits inside the $8.53–$11.51 corridor. Book 60% at TP1 and move the stop to breakeven. Trail the 40% runner to TP2. If price sits between $3591 and $3600 without a sweep, do nothing."
+  },
+  {
     "id": "GOLD_20261223_220119",
     "timestamp": "2026-12-23T22:01:19+05:30",
     "timeDisplay": "10:01 PM, Dec 23",
