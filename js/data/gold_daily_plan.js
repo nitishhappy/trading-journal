@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-24T15:16:33+05:30",
+    "timeDisplay": "03:16 PM, Dec 24",
+    "price": "3630.5",
+    "bias": "bullish",
+    "behavior": "[THU 15:16] [G_B1]: \u2605 PRIMARY (Daily VWAP / Shelf-Low SSL $3628.87): 5M wick sweeps below $3628.87, then a 5M/15M candle closes back above $3630.50",
+    "tp": "$3642.00 / $3649.40",
+    "sl": "$3621.50",
+    "status": "na",
+    "spread": "SL $9.00 (1.22x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 74% used | VWAP +0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-24T15:16:33+05:30",
+    "timeDisplay": "03:16 PM, Dec 24",
+    "price": "3611.5",
+    "bias": "bullish",
+    "behavior": "[THU 15:16] [G_B2]: BACKUP (-1\u03c3 VWAP / PD VAH / Asian Low $3609.29): 15M wick sweeps $3609.29, then a 15M candle closes back above $3611.50",
+    "tp": "$3623.00 / $3630.00",
+    "sl": "$3602.50",
+    "status": "na",
+    "spread": "SL $9.00 (1.22x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$9.00 | 14D ADR 74% used | VWAP +0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-24T15:16:33+05:30",
+    "timeDisplay": "03:16 PM, Dec 24",
+    "price": "3657.5",
+    "bias": "bearish",
+    "behavior": "[THU 15:16] [G_S1]: \u2605 PRIMARY (Asian High Turtle Soup / 4H CRT $3661.73): after the sweep of $3661.73, a 5M/15M candle closes back below $3657.50",
+    "tp": "$3643.40 / $3629.00",
+    "sl": "$3666.50",
+    "status": "na",
+    "spread": "SL $9.00 (1.22x 15m ATR) | R:R 1:1.6 / 1:3.2 | Risk/0.01 lot ~$9.00 | 14D ADR 74% used | VWAP +0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-24T15:16:33+05:30",
+    "timeDisplay": "03:16 PM, Dec 24",
+    "price": "3646.0",
+    "bias": "bearish",
+    "behavior": "[THU 15:16] [G_S2]: BACKUP (+1\u03c3 VWAP $3644.14 / Deep Premium OTE): 15M wick probes $3642.48-$3647.95, then a 15M candle closes back below $3646.00",
+    "tp": "$3635.00 / $3628.90",
+    "sl": "$3654.50",
+    "status": "na",
+    "spread": "SL $8.50 (1.16x 15m ATR) | R:R 1:1.3 / 1:2.0 | Risk/0.01 lot ~$8.50 | 14D ADR 74% used | VWAP +0.3\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-24T13:51:13+05:30",
     "timeDisplay": "01:51 PM, Dec 24",
     "price": "3629.0",
@@ -291,6 +339,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261224_151637",
+    "timestamp": "2026-12-24T15:16:37+05:30",
+    "timeDisplay": "03:16 PM, Dec 24",
+    "spot": "3652.74",
+    "trigger": "Structural Invalidation (+18.7 pts incremental shift from previous trigger 3634.03",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (03:15 PM IST - Dec 24, 2026 | Spot: $3652.74 | Trigger: Structural Invalidation (+18.7 pts incremental shift from previous trigger 3634.03))\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- DXY is 106.262 (+0.14% on the day, +0.03% in the last hour) and flat in the chart's bottom panel. It is not driving gold right now.\n- US10Y is 5.03% (+1.7 bps), a mild headwind. XAU/XAG shows no SMT divergence, and silver (+3.64%) is outperforming gold (+1.39%).\n- No high-impact USD events remain today. The LBMA AM Fix is in progress, so expect fix-related noise.\n- GVZ is 26.96 (-8.1%), so volatility is cooling.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- The day is a **balanced rotation**: ADR is 73.7% consumed and the hard regime gate is EXHAUSTION / MEAN-REVERSION. One Long and one Short are PRIMARY.\n- The Asian High ($3661.57) was swept to $3661.73 and rejected. The 4H CRT Turtle Soup targets 4H EQ $3642.66, then 4H Low $3623.75.\n- Daily VWAP is $3627.89 and the Daily EQ is $3628.64. The shelf is $3628.87–$3638.94.\n- Above the shelf, +1σ ($3644.14) overlaps the deep premium OTE ($3642.48–$3647.95).\n- PD VAH ($3609.45) and −1σ ($3611.63) sit near the Asian Low ($3609.29) and deep discount OTE ($3609.32–$3614.79).\n- The Asia strong-trend note says not to fade before Fib 1.272 ($3675.79). The mean-reversion gate and the 4H CRT override that only at the Asian High sweep, and only after a close back inside.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **$3628.87–$3638.94** (micro-EQ $3633.90) is the strict chop anchor. It holds the supply OB $3633.43–$3634.59 and the SSL/BSL equal-level traps. No entries inside it without a sweep and reclaim.\n- The $3645–$3656 mid-air zone has no anchor.\n- Do not enter blind limits against a marubozu.\n\n## 4. High Momentum / Explosive Zones:\n- A **5M/15M close above $3661.73** means the Asian High sweep failed. Expect a run to the Fib 1.272 at $3675.79 and the $3670 magnet.\n- A **close below $3628.87** with expanding tick volume gives a run to the Asian Low ($3609.29) and PD VAH.\n- Sweeps of the $3638.94 BSL or the $3628.87 SSL produce Judas wicks of +$3.70 to +$6.48. Wait for the reclaim.\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] ★ PRIMARY | 🟢 Long: SSL Judas sweep and spring reclaim at VWAP / Daily EQ | $3630.50 (shelf low $3628.87, VWAP $3627.89) | The 5M wick sweeps below $3628.87, then a 5M/15M candle closes back above $3630.50 | $3642.00 (4H EQ front-run) / $3649.40 (front-run of the $3650 magnet) | $3621.50 (risk $9.00) | TP1 1.28R / TP2 2.10R |\n| [G_B2] BACKUP | 🟢 Long: deep discount OTE at −1σ / PD VAH / Asian Low | $3611.50 (−1σ $3611.63, Asian Low $3609.29) | The 15M wick sweeps $3609.29, then a 15M close back above $3611.50 | $3623.00 (4H Low front-run) / $3630.00 | $3602.50 (risk $9.00, below PD POC) | TP1 1.28R / TP2 2.06R |\n| [G_S1] ★ PRIMARY | 🔴 Short: Asian High Turtle Soup / 4H CRT | $3657.50 (Asian High $3661.57, London High $3661.73) | After the $3661.73 sweep, a 5M/15M candle closes back below $3657.50 | $3643.40 (4H EQ front-run) / $3629.00 (Daily EQ/VWAP) | $3666.50 (risk $9.00) | TP1 1.57R / TP2 3.17R |\n| [G_S2] BACKUP | 🔴 Short: +1σ / deep premium OTE rejection | $3646.00 (+1σ $3644.14, OTE $3642.48–$3647.95) | A 15M wick probes the OTE and a candle closes back below $3646.00 | $3635.00 (micro-EQ and OB front-run) / $3628.90 | $3654.50 (risk $8.50) | TP1 1.29R / TP2 2.01R |\n\n**Execution notes:**\n- Take 60% off at TP1 and move the stop to breakeven. The 40% runner goes to TP2.\n- Do not enter before the sweep and reclaim.\n- No news gate applies today."
+  },
+  {
     "id": "GOLD_20261224_135117",
     "timestamp": "2026-12-24T13:51:17+05:30",
     "timeDisplay": "01:51 PM, Dec 24",
