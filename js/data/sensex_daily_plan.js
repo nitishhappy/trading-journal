@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-28T14:49:40+05:30",
+    "timeDisplay": "02:49 PM, Dec 28",
+    "price": "82100",
+    "bias": "bullish",
+    "behavior": "[MON 14:49] [B1]: Sweep below 82,100 (Dec 24 low 82,102.55) followed by 5m bullish CHoCH reclaim above 82,150",
+    "tp": "82,450 / 82,750",
+    "sl": "81,960",
+    "status": "na",
+    "spread": "Buy 82,100 CE + Sell 82,300 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-28T14:49:40+05:30",
+    "timeDisplay": "02:49 PM, Dec 28",
+    "price": "82950",
+    "bias": "bullish",
+    "behavior": "[MON 14:49] [B2]: Sustained 5m/15m close ABOVE 82,950 reclaiming Dec 24 open & Dec 17 low cluster",
+    "tp": "83,350 / 83,700",
+    "sl": "82,790",
+    "status": "na",
+    "spread": "Buy 82,900 CE + Sell 83,100 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-28T14:49:40+05:30",
+    "timeDisplay": "02:49 PM, Dec 28",
+    "price": "82600",
+    "bias": "bearish",
+    "behavior": "[MON 14:49] [S1]: Bearish 5m rejection at 82,600 equilibrium supply zone of Dec 24 breakdown range",
+    "tp": "82,250 / 82,050",
+    "sl": "82,740",
+    "status": "na",
+    "spread": "Buy 82,600 PE + Sell 82,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-28T14:49:40+05:30",
+    "timeDisplay": "02:49 PM, Dec 28",
+    "price": "82050",
+    "bias": "bearish",
+    "behavior": "[MON 14:49] [S2]: Sustained 5m close BELOW 82,050 breaking Dec 22-24 support shelf toward 50 EMA",
+    "tp": "81,650 / 81,200",
+    "sl": "82,200",
+    "status": "na",
+    "spread": "Buy 82,100 PE + Sell 81,900 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-24T10:48:24+05:30",
     "timeDisplay": "10:48 AM, Dec 24",
     "price": "82330",
@@ -910,155 +958,20 @@ window.sensexDailyPlanData = [
     "sl": "83,980",
     "status": "na",
     "spread": "Buy 83,800 PE + Sell 83,600 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T13:59:06+05:30",
-    "timeDisplay": "01:59 PM, Dec 11",
-    "price": "84325",
-    "bias": "bullish",
-    "behavior": "[FRI 13:59] [B1]: Liquidity sweep below 2-tap Equal Lows (84,308.04) followed by a decisive 5m bullish close back ABOVE 84,325",
-    "tp": "84,450 / 84,525",
-    "sl": "84,250",
-    "status": "na",
-    "spread": "Buy 84,300 CE + Sell 84,500 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T13:59:06+05:30",
-    "timeDisplay": "01:59 PM, Dec 11",
-    "price": "84535",
-    "bias": "bullish",
-    "behavior": "[FRI 13:59] [B2]: Sustained 5m/15m close ABOVE 84,535 clearing 4-tap BSL (84,525.69) and Day High (84,534.67) for Power Hour expansion",
-    "tp": "84,700 / 84,850",
-    "sl": "84,450",
-    "status": "na",
-    "spread": "Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T13:59:06+05:30",
-    "timeDisplay": "01:59 PM, Dec 11",
-    "price": "84500",
-    "bias": "bearish",
-    "behavior": "[FRI 13:59] [S1]: Sweep above 84,525.69 - 84,534.67 that fails to hold and closes a 5m candle firmly BELOW 84,500",
-    "tp": "84,380 / 84,308",
-    "sl": "84,575",
-    "status": "na",
-    "spread": "Buy 84,500 PE + Sell 84,300 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T13:59:06+05:30",
-    "timeDisplay": "01:59 PM, Dec 11",
-    "price": "84300",
-    "bias": "bearish",
-    "behavior": "[FRI 13:59] [S2]: Clean 5m breakdown close BELOW 84,300 breaching 2-tap SSL (84,308.04) targeting 2H Swing-EQ (84,119.92)",
-    "tp": "84,120 / 83,930",
-    "sl": "84,385",
-    "status": "na",
-    "spread": "Buy 84,300 PE + Sell 84,100 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:30:43+05:30",
-    "timeDisplay": "09:30 AM, Dec 11",
-    "price": "83705",
-    "bias": "bullish",
-    "behavior": "[FRI 09:30] [B1]: Sustained 5m close ABOVE 83,705 clearing 83,701.59 Day High for short-covering expansion",
-    "tp": "83,935 / 84,200",
-    "sl": "83,560",
-    "status": "na",
-    "spread": "Buy 83,700 CE + Sell 83,900 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:30:43+05:30",
-    "timeDisplay": "09:30 AM, Dec 11",
-    "price": "83360",
-    "bias": "bullish",
-    "behavior": "[FRI 09:30] [B2]: Sweep below 83,317.45 Day Low followed by 5m bullish close reclaiming 83,360",
-    "tp": "83,510 / 83,700",
-    "sl": "83,240",
-    "status": "na",
-    "spread": "Buy 83,300 CE + Sell 83,500 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:30:43+05:30",
-    "timeDisplay": "09:30 AM, Dec 11",
-    "price": "83315",
-    "bias": "bearish",
-    "behavior": "[FRI 09:30] [S1]: Sustained 5m close BELOW 83,315 breaking 83,317.45 Day Low for bearish continuation",
-    "tp": "83,050 / 82,800",
-    "sl": "83,460",
-    "status": "na",
-    "spread": "Buy 83,300 PE + Sell 83,100 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:30:43+05:30",
-    "timeDisplay": "09:30 AM, Dec 11",
-    "price": "83934",
-    "bias": "bearish",
-    "behavior": "[FRI 09:30] [S2]: Bearish 5m rejection or SFP below 83,934 (1H/2H 50% EQ) targeting mean reversion",
-    "tp": "83,700 / 83,510",
-    "sl": "84,060",
-    "status": "na",
-    "spread": "Buy 83,900 PE + Sell 83,700 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:17:18+05:30",
-    "timeDisplay": "09:17 AM, Dec 11",
-    "price": "83150",
-    "bias": "bullish",
-    "behavior": "[FRI 09:17] [B1]: Liquidity sweep into 83,000-83,100 followed by firm 5m/15m close ABOVE 83,150 and 15m ORB High",
-    "tp": "83,550 / 83,850",
-    "sl": "82,940",
-    "status": "na",
-    "spread": "Buy 83,100 CE + Sell 83,300 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:17:18+05:30",
-    "timeDisplay": "09:17 AM, Dec 11",
-    "price": "83850",
-    "bias": "bullish",
-    "behavior": "[FRI 09:17] [B2]: Sustained 5m close ABOVE 83,850 reclaiming Dec 10 low/close with institutional absorption",
-    "tp": "84,250 / 84,550",
-    "sl": "83,680",
-    "status": "na",
-    "spread": "Buy 83,800 CE + Sell 84,000 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:17:18+05:30",
-    "timeDisplay": "09:17 AM, Dec 11",
-    "price": "83700",
-    "bias": "bearish",
-    "behavior": "[FRI 09:17] [S1]: Weak bounce into 83,750-83,800 fails to hold and prints bearish 5m CHoCH closing BELOW 83,700",
-    "tp": "83,300 / 83,000",
-    "sl": "83,880",
-    "status": "na",
-    "spread": "Buy 83,700 PE + Sell 83,500 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
-  },
-  {
-    "source": "AI",
-    "timestamp": "2026-12-11T09:17:18+05:30",
-    "timeDisplay": "09:17 AM, Dec 11",
-    "price": "82950",
-    "bias": "bearish",
-    "behavior": "[FRI 09:17] [S2]: Sustained 5m close BELOW 82,950 breaking Dec 04 swing low (82,962) with volume expansion",
-    "tp": "82,550 / 82,200",
-    "sl": "83,120",
-    "status": "na",
-    "spread": "Buy 83,000 PE + Sell 82,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
   }
 ];
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261228_144944",
+    "timestamp": "2026-12-28T14:49:44+05:30",
+    "timeDisplay": "02:49 PM, Dec 28",
+    "spot": "3600",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "AI Pre-Market Briefing",
+    "text": "1. Global market sentiment:\n- US equities head into the final week of December 2026 on a constructive footing, with the S&P 500 hovering near 7,430–7,436, the Nasdaq Composite around 25,187–25,251, and the Dow Jones Industrial Average near 50,539.\n- Asian markets are trading with mild caution, as the Nikkei 225 dipped roughly 0.4%–0.5% to around 59,947 and the Hang Seng slipped 1.0%–1.3% to 22,396–22,462 on semiconductor and AI export-control sensitivities.\n- Overall global sentiment is mixed-to-cautious (selective risk-on in US tech vs. defensive positioning across Asian equities ahead of year-end thin liquidity).\n\n2. Overnight market moves:\n- BSE SENSEX (Last Official Close on Dec 24, 2026): Closed down 786.13 points (-0.95%) at 82,179.20 after opening at 82,990.57, hitting an intraday high of 82,998.66 and a low of 82,102.55.\n- GIFT Nifty: Indicating a cautious-to-flat/slightly soft opening bias, trading in the 25,190–25,480 band.\n- Gold (Spot/Comex): Trading near $3,600–$3,620/oz, consolidating after earlier highs.\n- Crude Oil: WTI crude is steady near $81.00/bbl while Brent crude hovers in the $88–$90/bbl range.\n- USD/INR: Trading weak near 92.80–92.93, reflecting mild depreciation pressure on the rupee.\n\n3. Major news/events:\n- US-China trade and semiconductor policy headlines (pending legislative scrutiny around advanced AI chip export restrictions) continue to drive tech sector volatility across Asia.\n- Market participants are closely monitoring upcoming Federal Reserve meeting minutes for cues on the 2027 interest rate trajectory.\n- Year-end holiday calendar (Christmas closure on Dec 25) and thin institutional participation increase the likelihood of sharp liquidity sweeps and stop-hunts around key round numbers.\n\n4. SENSEX analysis:\n- Previous Session Price Action: On Dec 24, SENSEX rejected near the 83,000 psychological supply wall (82,998.66 high) and sold off steadily to close near the day's low at 82,179.20, decisively below the Daily 9 EMA (83,220.54) and Daily 21 EMA (83,115.15).\n- Current Market Structure: Short-term bearish-to-neutral structure on the 1H/Daily timeframe, sitting directly on the Dec 22–Dec 24 multi-day demand shelf (82,102–82,153). The broader medium-term trend remains intact only above the Daily 50 EMA (81,147.69) and Daily 200 EMA (78,076.35).\n- Higher Timeframe (1H / Daily) Extreme Extension Targets: Upside extreme extension targets sit at the Dec 8 multi-week swing high of 85,230.97; downside macro extension targets sit at the Daily 50 EMA (81,147.69) and deeper structural demand near 80,000.\n\n| Level | Type (Support/Resistance/Liquidity) | Logic & Significance |\n|---|---|---|\n| 🟢 82,100 | Support / Sell-Side Liquidity | Dec 24 intraday low (82,102.55) and Dec 22 swing low (82,152.71) double-bottom liquidity pool; prime spot for a stop-hunt sweep and reversal bounce. |\n| 🟢 82,950 | Resistance Flip / Explosive Supply | Dec 17 low (82,946.72), Dec 23 close (82,965.33), and Dec 24 open (82,990.57) cluster; reclaiming this zone triggers short-covering toward 83,350+. |\n| 🔴 82,600 | Resistance / Premium Equilibrium | 50% midpoint of Dec 24's 896-pt sell-off range (82,102–82,998) and intraday breakdown ledge; high-probability bearish rejection zone. |\n| 🔴 82,050 | Breakdown / Demand Void | Clean loss of Dec 24 low (82,102.55) and 82,050 floor opens a low-volume air pocket down toward 81,650 and the Daily 50 EMA (81,147.69). |\n| ⚪ 82,250–82,450 | Neutral / Intraday Chop Zone | Post-sell-off consolidation band where both CE and PE buyers risk theta bleed unless a 15m ORB breakout occurs. |\n\n5. SMC & Session Liquidity Confluence:\n- Sell-Side Liquidity (SSL): Resting heavily just beneath 82,102.55 (Dec 24 low) and 82,152.71 (Dec 22 low). A sharp morning wick below 82,100 followed by an immediate 5m CHoCH back above 82,150 signals institutional absorption.\n- Bearish Order Block & FVG: The Dec 24 morning breakdown left an unmitigated 15m/1H supply zone and Fair Value Gap between 82,550 and 82,950, aligning with premium pricing for intraday shorts.\n- Buy-Side Liquidity (BSL): Stacked above 83,000–83,070 (Dec 23–24 highs) and higher at the Daily 9/21 EMA cluster (83,115–83,220).\n- Premium / Discount: Below 82,550 sits in the intraday discount zone of Dec 24's range, while any bounce into 82,600–82,950 enters premium supply unless backed by strong breadth.\n\n6. 5-Min / 15-Min Action Plan & Index Triggers:\n- [B1] BUY Setup 1 (Liquidity Sweep & Demand Reclaim): Sweep below 82,100 followed by a strong 5m bullish engulfing / CHoCH close back above 82,150 (wait for 15m ORB High confirmation on gap openings). | TP: 82,450 / 82,750 | SL: 81,960 | 💡 Buy 82,100 CE + Sell 82,300 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Explosive Supply Reclaim): Sustained 5m/15m candle close ABOVE 82,950 with expanding volume, confirming short-covering above the Dec 24 breakdown origin. | TP: 83,350 / 83,700 | SL: 82,790 | 💡 Buy 82,900 CE + Sell 83,100 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Premium Supply Rejection): Bearish rejection wick or 5m engulfing close below 82,600 after testing the 82,550–82,650 equilibrium supply zone. | TP: 82,250 / 82,050 | SL: 82,740 | 💡 Buy 82,600 PE + Sell 82,400 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (Breakdown Below Demand Floor): Sustained 5m close BELOW 82,050 with expanding bearish momentum, breaking the multi-day 82,100 shelf. | TP: 81,650 / 81,200 | SL: 82,200 | 💡 Buy 82,100 PE + Sell 81,900 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%.\n- [Explosive Breakout] (Above 82,950): Reclaiming Dec 24's open/supply wall forces trapped shorts to cover rapidly toward 83,350 and 83,700.\n- [Explosive Breakdown] (Below 82,050): A clean break under 82,050 triggers stop-losses from Dec 22–24 buyers, accelerating a slide toward the Daily 50 EMA (81,148).\n- [Extreme Gap Contingency] (>250–350 pt Gap Up or Gap Down): Strictly apply the 15-Minute Opening Range Filter (09:15–09:30 AM). Never counter-trend on the 3rd 5m candle; only enter longs above the 15m ORB High or shorts below the 15m ORB Low with volume confirmation.\n- [No-Trade Zone] (82,250–82,450): Avoid naked option buying inside this narrow mid-range chop band; wait for price to reach 82,100 demand or 82,600 supply.\n\n7. Risk warning:\n- Not an expiry day today (2026-12-25; BSE SENSEX weekly expiry is Thursday), which removes same-day 0-DTE gamma spikes, but year-end holiday-week liquidity can still cause erratic, low-volume stop-hunts.\n- India VIX closed low at 12.66 (Dec 24), meaning option premiums are relatively compressed and prone to slow grind / theta decay if SENSEX stalls inside 82,250–82,450.\n- Always prioritize 200-pt Next Week debit spreads over naked option buying in low-VIX regimes, and strictly respect the 15-minute Opening Range on any gap opening."
+  },
+  {
     "id": "SENSEX_20261224_104828",
     "timestamp": "2026-12-24T10:48:28+05:30",
     "timeDisplay": "10:48 AM, Dec 24",
@@ -1237,41 +1150,5 @@ window.sensexDailyPlanSummary = [
     "trigger": "Intraday Tactical Refresh",
     "source": "AI Pre-Market Briefing",
     "text": "================================================================================\n🎯 DAILY MARKET BIAS & OUTLOOK (BSE SENSEX)\n================================================================================\n• Daily Market Bias: ⚪ NEUTRAL | Bias Score: +1.5 / +6.0 | Confidence: Neutral (Chop)\n• Bias Invalidation Floor: 84602.55 (A 15M close above 84602.55 invalidates bias)\n\n📍 Tactical Directives:\n• Primary Outlook: Rotational Range Chop. Market is consolidating within 50% equilibrium.\n• Execution: Avoid breakout chasing inside opening range box. Play mean-reversion edge fades.\n\nFetching historical BSE SENSEX daily and intraday price structure data for the pre-market analysis; waiting for the query to complete.\n> ⚠️ ASSUMPTIONS\n> - Pre-market briefing strictly uses data available prior to 09:00 AM IST on Tuesday, 2026-12-15 (previous close 2026-12-14 and overnight global sessions).\n> - Next-week BSE SENSEX option spread metrics (`Risk %`, `TP1 %`, `TP2 %`, and `R:R`) are modeled estimates for 200-pt debit spreads at 100-pt strike intervals (`config_sensex.txt`), assuming standard mid-week implied volatility (~14.45 India VIX) without live option-chain bid/ask quotes.\n\n1. Global Market Sentiment:\n- Overall global equity sentiment is **cautiously risk-off**, weighed down by Wall Street profit-booking and hawkish Federal Reserve rate expectations ahead of key US inflation and retail data.\n- US equities closed broadly lower on Monday (Dec 14): **S&P 500** fell ~1.15% to **6,984.58**, **Nasdaq Composite** declined ~1.18% to **23,308.75**, and **Dow Jones** slipped ~1.01% to **48,499.55**.\n- Asian markets are trading weak on Tuesday morning, tracking Wall Street's decline: **Nikkei 225** is down ~1.95% at **58,198.21** and **Hang Seng** is down ~2.00% at **22,102.19**.\n- Despite weak global cues, **Indian equities exhibit a strong domestic divergence**, with **GIFT Nifty** signaling a **+75 to +200 point gap-up** (trading in the **26,070–26,146** zone) on the back of the India–US trade agreement breakthrough.\n\n2. Overnight Market Moves:\n- **BSE SENSEX (`^BSESN`)**: Closed flat on Dec 14 at **84,602.55** (-2.64 pts / -0.003%), after swinging between a high of **84,980.45** and a low of **84,098.32**.\n- **NSE NIFTY 50 (`^NSEI`)**: Settled flat at **25,931.50** (+9.70 pts / +0.04%); **GIFT Nifty** indicates a firm gap-up opening above **26,070**.\n- **Spot Gold (`XAU/USD`)**: Rebounded ~0.9% to **~$3,695.95/oz** (US Gold Futures near **$3,717–$3,718.80/oz**), recovering from Monday's intraday low of **$3,653.89/oz** on softer crude oil, though upside remains capped by a strong US Dollar.\n- **Crude Oil**: WTI Crude (`CL=F`) hovered near **$77.90/bbl** (Brent **~$84.60–$85.80/bbl**), holding near four-month lows on global supply-glut concerns.\n- **USD/INR**: Trading around **92.19** (firming slightly from **92.54** prior close on India–US trade deal optimism).\n\n3. Major News & Events:\n- **India–US Interim Trade Agreement**: India and the US concluded trade negotiations on an interim framework (with India intending to purchase over $500B in US goods over five years and securing preferential export access), acting as a major positive domestic catalyst.\n- **Domestic Inflation & Institutional Flows**: India's November retail CPI inflation printed at **6.17%** (below consensus). On Dec 14, **FIIs** were net buyers of **~₹1,742 Cr** and **DIIs** net buyers of **~₹812 Cr** in the cash market.\n- **Federal Reserve Hawkishness & US Data**: Markets continue digesting last week's 25 bps Fed rate hike (to **4.00%–4.25%**) and hawkish commentary from St. Louis Fed's Alberto Musalem signaling potential further hikes into spring 2027. Traders await US **PPI**, **Retail Sales**, and **Industrial Production** prints.\n\n4. SENSEX Analysis & Key Levels:\n- **Previous Session Structure (Dec 14)**: SENSEX opened strong at **84,916.24**, tagged **84,980.45** (just below the Nov 30 swing high of **85,021.02**), sold off mid-day to sweep **84,098.32**, and staged an afternoon recovery to close flat at **84,602.55**.\n- **HTF Structure & Extreme Extension Targets**: On the daily chart, price remains constructive above the Dec 4 macro swing base (**82,962.25**) and Dec 11 low (**83,317.45**), but faces overhead multi-week supply between **84,980** and **85,230.97** (Dec 8 swing high). Clearing **85,231** opens HTF upside extensions toward **85,500–85,800**; losing **83,790** exposes **83,317** and **82,962**.\n- **Bullish Scenario**: Gap-up sustains above the **15-minute Opening Range High** and holds **84,600** on any pullback, driving a short-covering squeeze through **84,980–85,020** toward **85,230+**.\n- **Bearish Scenario**: Gap-up into the **84,980–85,230** supply zone fails to hold, forming a 15m ORB breakdown below **84,600** and triggering global risk-off alignment toward **84,100** and **83,790**.\n\n| Level | Type (Support/Resistance/Liquidity) | Logic & Significance |\n| :--- | :--- | :--- |\n| 🟢 85,500 – 85,800 | HTF Resistance / Extension Target | Higher-timeframe upside expansion target if Dec 8 supply (85,231) is decisively absorbed. |\n| 🟢 85,230 | Explosive Breakout / Supply Wall | Dec 8 multi-week swing high (85,230.97); sustained 5m/15m close above triggers short-covering. |\n| ⚪ 84,980 – 85,020 | Immediate Supply / Liquidity Sweep | Confluence of Dec 14 high (84,980.45) and Nov 30 high (85,021.02); prime gap-up test zone. |\n| 🟢 84,600 | Key Pivot / Equilibrium Support | Confluence of Dec 14 close (84,602.55) and Dec 11 close (84,605.19); intraday trend divider. |\n| ⚪ 84,350 – 84,450 | Chop / Value Area Equilibrium | Dec 14 afternoon overlapping consolidation zone; low-conviction range for option buyers. |\n| 🔴 84,100 | Breakdown Support / Dec 14 Low | Dec 14 intraday sweep low (84,098.32); loss confirms gap-fill and bearish momentum. |\n| 🔴 83,790 | HTF Demand / Breakdown Trigger | Dec 10 swing low (83,792.71); breakdown opens accelerated slide toward 83,317–82,962. |\n\n5. SMC & Session Liquidity Confluence:\n- **Buy-Side Liquidity (BSL)**: Stacked cleanly above **84,980–85,021** (Dec 14 & Nov 30 equal/near-equal highs) and **85,231** (Dec 8 major swing high). A gap-up open into this pocket risks an initial liquidity sweep before direction resolves.\n- **Sell-Side Liquidity (SSL)**: Resting below **84,098** (Dec 14 low) and **83,792** (Dec 10 low), with deep macro demand / Order Block sitting at **83,317–82,962**.\n- **Fair Value Gaps (FVGs) & Order Blocks**: If SENSEX gaps up 200–350+ points on the trade-deal news, an **opening Bullish FVG** will form between **84,605** and the 09:15 open. Holding above **84,600** keeps the bullish imbalance intact; filling and closing below **84,600** flips structure into a **Bearish CHoCH**.\n- **Premium vs. Discount**: Above **84,980** is deep intraday **Premium** (requiring breakout acceptance before chasing longs); **84,100–84,350** represents **Discount** demand within the recent 2-week range.\n\n6. 5-Min / 15-Min Action Plan & Index Triggers:\n- **15-Minute Opening Range Filter (Mandatory)**: Do NOT take reversal trades on the 09:25 AM candle. Wait for the full **09:15–09:30 AM 15m Opening Range** to close. For longs, require a firm 5m/15m close ABOVE the 15m ORB High; for shorts, require a firm close BELOW the 15m ORB Low.\n- **Extreme Gap Contingency (>300–450 pts Gap Up / Down)**: If SENSEX gaps up above **84,950–85,050**, do NOT chase at 09:15 AM—wait to see if 15m ORB High breaks for a runaway trend (`[B2]`), or if price rejects **85,020** and breaks 15m ORB Low for a gap-fill short. If an unexpected gap-down opens below **84,250**, wait for a liquidity sweep of **84,100** to reclaim before considering mean-reversion longs, or short the 15m ORB Low breakdown (`[S1]`/`[S2]`).\n- **No-Trade / Chop Zone**: Avoid option buying inside **84,350 – 84,450** (Dec 14 afternoon overlapping value area) and during mid-day compression inside the 15m Opening Range.\n- [Explosive Upside Breakout] (Sustained 5m/15m close above 85,230): Clears Dec 8 multi-week supply wall and traps early call writers, fueling a rapid short-covering squeeze toward 85,500–85,800.\n- [Explosive Downside Breakdown] (Decisive 5m close below 84,100 / 83,790): Breaks Dec 14 and Dec 10 swing lows, aligning domestic price action with overnight US/Asian risk-off sentiment for sharp long-unwinding.\n- [B1] BUY Setup 1 (Pullback Reclaim / 15m ORB Continuation): Hold above 84,600 (Dec 14 close) with bullish 5m/15m candle close above 15m ORB High. | TP: 84,950 / 85,200 | SL: 84,420 | 💡 Buy 84,600 CE + Sell 84,800 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Explosive HTF Supply Breakout): Sustained 5m/15m close ABOVE 85,230 (Dec 8 swing high) with strong breadth absorption confirming breakout. | TP: 85,500 / 85,800 | SL: 85,050 | 💡 Buy 85,200 CE + Sell 85,400 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Gap-Fill / Breakdown Below Dec 14 Low): Rejection at 84,980–85,020 followed by 15m ORB Low break, OR decisive 5m close BELOW 84,100. | TP: 83,800 / 83,550 | SL: 84,280 | 💡 Buy 84,100 PE + Sell 83,900 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (HTF Demand Breakdown): Decisive 5m/15m close BELOW 83,790 (Dec 10 swing low) confirming global risk-off continuation. | TP: 83,450 / 83,100 | SL: 83,980 | 💡 Buy 83,800 PE + Sell 83,600 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%.\n\n7. Risk Warning:\n- **Global vs. Domestic Divergence Trap**: GIFT Nifty is pricing a sharp domestic gap-up on the India–US trade deal while US (`^GSPC` -1.15%) and Asian (`^N225` -1.95%, `^HSI` -2.00%) equities are solidly red. Opening gaps into major HTF resistance (**84,980–85,230**) against weak global breadth carry elevated risk of bull traps and sharp mean-reversion wicks.\n- **BSE SENSEX Weekly Expiry & Theta Decay**: Today (Tuesday, 2026-12-15) is **not** a Sensex expiry day (weekly expiry is **Thursday, 2026-12-17**). However, with **India VIX** at **~14.45**, post-gap IV crush after the 09:15 AM open can rapidly erode naked option premiums during sideways consolidation; prefer 200-pt Next-Week debit spreads and wait strictly for 15m ORB confirmation."
-  },
-  {
-    "id": "SENSEX_20261211_135919",
-    "timestamp": "2026-12-11T13:59:19+05:30",
-    "timeDisplay": "01:59 PM, Dec 11",
-    "spot": "84414.96",
-    "trigger": "Extreme Directional Surge (688 pts move >= 330 pts threshold",
-    "source": "AI Intraday Briefing",
-    "text": "================================================================================\n🎯 DAILY MARKET BIAS & OUTLOOK (BSE SENSEX)\n================================================================================\n• Daily Market Bias: 🔴 BEARISH | Bias Score: -3.0 / +6.0 | Confidence: High (78%)\n• Bias Invalidation Floor: 84089.77 (A 15M close above 84089.77 invalidates bias)\n\n📍 Tactical Directives:\n• Primary Outlook: Sell-on-Rally Liquidation. Institutional bias favors rejection at premium supply OBs followed by downside breakdown.\n• Execution: Avoid counter-trend longs during opening 15m. Wait for 15M ORB breakdown before entries.\n\n# ⚡ BSE SENSEX Intraday Tactical Update (01:57 PM IST - Dec 11, 2026 | Spot: 84414.96 | Trigger: Extreme Directional Surge (688 pts move >= 330 pts threshold))\n\n3. Live Chop Zone / No-Trade Zone:\n- Strict Chop Anchor (84,360 - 84,475): Price is rotating tightly around the 1H Consolidation Shelf 50% Micro-EQ at 84,416.86 (between 1H Low 84,308.04 and 1H High 84,525.69). Avoid fresh directional option buying inside this mid-range band during early Power Hour (13:30 - 15:30 IST) as theta decay and two-sided wick sweeps dominate until one of the external liquidity pools is cleared.\n- Macro Context & Structural Floor: Day range spans 83,317.45 to 84,534.67 (Macro 50% Daily EQ: 83,926.06) after an extreme +688 pt surge anchored by the Parabolic Ignition Order Block at 83,732.42 - 83,744.26 (+178.92 pt expansion origin) and 15M ORB 83,317.45 - 83,714.59.\n\n4. High Momentum / Explosive Zones:\n- Bullish Breakout Expansion (Above 84,535): Clearing the 4-tap Equal Highs (BSL) at 84,525.69 and Macro Day High at 84,534.67 with a sustained 5m close triggers short-covering and Power Hour momentum expansion toward 84,700 and 84,850.\n- Bullish Judas Sweep Reclaim (84,270 - 84,308): A sharp liquidity probe below the 2-tap Equal Lows (SSL) at 84,308.04 that traps late shorts and immediately reclaims 84,325 signals institutional absorption for a rotation back toward 84,525.\n- Bearish Stop-Hunt SFP Rejection (84,525 - 84,545): A brief wick spike above the 4-tap BSL (84,525.69) / Day High (84,534.67) that fails to hold and closes back below 84,500 triggers a mean-reversion flush back to the 1H Shelf Low (84,308.04).\n- Bearish Shelf Breakdown (Below 84,300): Acceptance below the 1H Consolidation Shelf SSL (84,308.04) opens a fast air-pocket drop toward the 2H Swing-EQ at 84,119.92 and Macro 50% Daily EQ at 83,926.06.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (Judas Sweep Spring Reclaim at 1H SSL): Wait for a liquidity sweep below Equal Lows (84,308.04) followed by a decisive 5m bullish close back above 84,325. | TP: 84,450 / 84,525 | SL: 84,250 | 💡 Buy 84,300 CE + Sell 84,500 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Explosive Breakout Above Day High & 4-Tap BSL): Enter on a sustained 5m/15m candle close above 84,535 clearing the 84,525.69 BSL and 84,534.67 Day High with strong Power Hour follow-through. | TP: 84,700 / 84,850 | SL: 84,450 | 💡 Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Stop-Hunt SFP Rejection at 4-Tap BSL): Enter short if price sweeps above 84,525.69 - 84,534.67, prints a rejection wick, and closes a 5m candle firmly back below 84,500. | TP: 84,380 / 84,308 | SL: 84,575 | 💡 Buy 84,500 PE + Sell 84,300 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (1H Shelf Breakdown Toward 2H Swing-EQ): Enter short on a clean 5m breakdown close below 84,300 (breaching the 2-tap SSL at 84,308.04) targeting lower equilibrium magnets. | TP: 84,120 / 83,930 | SL: 84,385 | 💡 Buy 84,300 PE + Sell 84,100 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
-  },
-  {
-    "id": "SENSEX_20261211_093046",
-    "timestamp": "2026-12-11T09:30:46+05:30",
-    "timeDisplay": "09:30 AM, Dec 11",
-    "spot": "83696.33",
-    "trigger": "Extreme Directional Flush (484 pts move >= 330 pts threshold",
-    "source": "AI Intraday Briefing",
-    "text": "================================================================================\n🎯 DAILY MARKET BIAS & OUTLOOK (BSE SENSEX)\n================================================================================\n• Daily Market Bias: 🔴 BEARISH | Bias Score: -3.0 / +6.0 | Confidence: High (78%)\n• Bias Invalidation Floor: 84089.77 (A 15M close above 84089.77 invalidates bias)\n\n📍 Tactical Directives:\n• Primary Outlook: Sell-on-Rally Liquidation. Institutional bias favors rejection at premium supply OBs followed by downside breakdown.\n• Execution: Avoid counter-trend longs during opening 15m. Wait for 15M ORB breakdown before entries.\n\n# ⚡ BSE SENSEX Intraday Tactical Update (09:30 AM IST - Dec 11, 2026 | Spot: 83696.33 | Trigger: Extreme Directional Flush (484 pts move >= 330 pts threshold))\n\n3. Live Chop Zone / No-Trade Zone:\n- Macro 50% Daily Equilibrium Chop Zone (`83,450 - 83,650`, anchored at `83,509.52`): Avoid initiating fresh directional option-buying entries inside the mid-range of the `83,317.45 - 83,701.59` 15M Opening Range. Post-flush mean reversion around `83,509.52` creates two-sided wick traps and theta decay.\n- Higher-Timeframe Equilibrium Anchor (`83,934.42`): The 1H and 2H 50% Swing Equilibrium sits at `83,934.42` (midpoint of `83,356.40 - 84,512.45`). Expect choppy institutional rebalancing if price stalls here without strong impulsive volume.\n- Opening Range Filter: Do not fade or chase inside the `83,317.45 - 83,701.59` 15M ORB until a decisive 5m candle closes outside the range boundaries.\n\n4. High Momentum / Explosive Zones:\n- Bullish ORB Breakout & Short-Covering Zone (Above `83,701.59`): A sustained 5m close above the 15M ORB High / Day High (`83,701.59`) triggers short-covering of morning flush sellers toward the `83,934.42` 50% Micro-EQ and `84,200+` air-pocket.\n- Bearish Flush Continuation Zone (Below `83,317.45`): A decisive 5m breakdown below the Day Low / 15M ORB Low (`83,317.45`) and 1H Shelf Low (`83,356.40`) invalidates the morning bounce and opens a rapid momentum leg toward `83,050` and `82,800`.\n- Parabolic Ignition Supply & BSL Trap (`84,512.45`): Equal Highs (3 taps) clustered at `84,512.45` mark the origin of the `-544.09` flush. Any spike into `84,512.45` carries high risk of a Stop-Hunt SFP probe followed by sharp mean-reverting supply.\n- Day Low Liquidity Sweep Zone (`83,317.45 - 83,356.40`): A quick stop-hunt below `83,317.45` that immediately reclaims `83,356.40` on a 5m close signals institutional absorption for a sharp snapback toward `83,509.52` and `83,701.59`.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (15M ORB High Breakout): Sustained 5m close ABOVE 83,705 (clearing 83,701.59 Day High / 15M ORB High) with expanding volume. | TP: 83,935 / 84,200 | SL: 83,560 | 💡 Buy 83,700 CE + Sell 83,900 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Day Low Sweep & Reclaim): Liquidity sweep below 83,317.45 followed by a strong 5m bullish close reclaiming 83,360. | TP: 83,510 / 83,700 | SL: 83,240 | 💡 Buy 83,300 CE + Sell 83,500 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (15M ORB Low Breakdown): Sustained 5m close BELOW 83,315 (breaking 83,317.45 Day Low) confirming flush continuation. | TP: 83,050 / 82,800 | SL: 83,460 | 💡 Buy 83,300 PE + Sell 83,100 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (50% EQ / Supply Rejection): Bearish 5m engulfing or SFP rejection below 83,934 (1H/2H 50% Equilibrium) or at 84,512 BSL trap. | TP: 83,700 / 83,510 | SL: 84,060 | 💡 Buy 83,900 PE + Sell 83,700 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
-  },
-  {
-    "id": "SENSEX_20261211_091721",
-    "timestamp": "2026-12-11T09:17:21+05:30",
-    "timeDisplay": "09:17 AM, Dec 11",
-    "spot": "3680",
-    "trigger": "Intraday Tactical Refresh",
-    "source": "AI Pre-Market Briefing",
-    "text": "================================================================================\n🎯 DAILY MARKET BIAS & OUTLOOK (BSE SENSEX)\n================================================================================\n• Daily Market Bias: ⚪ NEUTRAL | Bias Score: +0.0 / +6.0 | Confidence: Neutral (Chop)\n• Bias Invalidation Floor: 84512.45 (A 15M close above 84512.45 invalidates bias)\n\n📍 Tactical Directives:\n• Primary Outlook: Rotational Range Chop. Market is consolidating within 50% equilibrium.\n• Execution: Avoid breakout chasing inside opening range box. Play mean-reversion edge fades.\n\n1. Global Market Sentiment:\n- **US Equities (Sharp Risk-Off Sell-Off)**: Wall Street suffered a steep tech-led wipeout overnight following hot US inflation data (3.7% YoY in November), hawkish Fed rate-path concerns (after the recent 25 bps hike to 4.00%–4.25%), and AI infrastructure financing jitters. Dow Jones plunged -1,586.58 pts (-3.13%) to 49,148.59, S&P 500 dropped -211.50 pts (-2.91%) to 7,046.57, and Nasdaq Composite tumbled -729.04 pts (-3.03%) to 23,334.34.\n- **Volatility & Futures**: CBOE VIX spiked over +5.5 pts to 26.23, reflecting elevated institutional hedging demand; US equity futures remain subdued/soft in early Asian trade.\n- **Asian Markets (Broad Contagion)**: Tracking Wall Street's tech rout, Nikkei 225 plunged over -3.0%, South Korea's Kospi tumbled over -4.0%, Hang Seng slid ~-1.6%, and China's CSI 300 fell ~-1.3%.\n- **Overall Sentiment**: Decidedly **Risk-Off**. Global capital is rotating defensively amid rising rate expectations and semiconductor/AI capex uncertainty.\n\n2. Overnight Market Moves:\n- **BSE SENSEX (Prev Close)**: Closed Dec 10 at **83,839.77** (-672.68 pts / -0.80%), after hitting an intraday high of 84,804.73 and a low of 83,792.71.\n- **GIFT NIFTY**: Trading weak in the **25,570 – 25,630** zone, signaling a gap-down opening of roughly 0.5%–0.8% (~400–650 pts implied pressure on Sensex).\n- **GOLD (XAU/USD)**: Pressured lower around **$3,680 – $3,740/oz** following the Fed's hawkish rate trajectory and a firm US Dollar.\n- **Brent Crude Oil**: Eased ~0.83% to **$89.43/bbl**, offering minor macro relief on India's import bill, though outweighed by global equity risk-off flows.\n- **USD/INR**: Hovering near **₹92.75**, keeping foreign institutional currency-hedging costs elevated.\n\n3. Major News & Events:\n- **US Inflation & Fed Trajectory**: US annual CPI ticked up to 3.7% in November, reinforcing the Federal Reserve's higher-for-longer stance after its 25 bps hike to 4.00%–4.25%.\n- **AI Infrastructure Capex Jitters**: Reports of paused data-center financing/infrastructure work rattled US semiconductor and cloud majors, creating direct opening headwinds for Indian IT heavyweights (TCS, Infosys, HCLTech).\n- **Domestic Institutional Flows (Dec 10 Cash)**: Despite the -672 pt index drop, FIIs were net buyers at **+₹4,985.56 Cr** and DIIs were net buyers at **+₹3,944.39 Cr**, indicating selective cash-market accumulation beneath headline index selling.\n- **India VIX**: Closed at **14.52 – 14.57** (+0.48% to +0.69%), relatively calm compared to US VIX (26.23), leaving room for an opening volatility expansion spike.\n\n4. SENSEX Analysis (Structure, HTF Targets, Liquidity & Scenarios):\n- **Previous Day Price Action**: Sensex opened flat-positive at 84,600.51 on Dec 10, pushed to 84,804.73 in the opening 30 minutes, and then staged a sustained intraday distribution, breaking below Dec 09's low (84,222.16) in the afternoon to close near the session low at 83,839.77.\n- **Current Market Structure**: Short-term 15m/1H structure has shifted **bearish** after failing to hold 84,200–84,300. However, the broader multi-week swing structure sits above the critical Dec 03–04 macro demand base (**82,962 – 83,215**).\n- **HTF Extreme Extension Targets**: Upside macro extension sits at the Dec 08 swing peak (**85,230.97**); downside macro extension sits at **82,500 – 82,200** if the Dec 04 low (**82,962.25**) gives way.\n\n| Level | Type (Support/Resistance/Liquidity) | Logic & Significance |\n| :--- | :--- | :--- |\n| 🔴 85,231 | Resistance / HTF Swing High | Dec 08 multi-day peak; extreme upside liquidity target |\n| 🔴 84,805 | Resistance / Supply Wall | Dec 10 intraday high & 15m ORB rejection peak |\n| 🔴 84,215 – 84,300 | Resistance / Bearish FVG | Dec 10 afternoon breakdown imbalance & Dec 09 low flip |\n| 🔴 83,793 – 83,850 | Resistance / Pivot Flip | Dec 10 low (83,792.71) & close (83,839.77); key reclaim level for bulls |\n| ⚪ 83,350 – 83,650 | Neutral / Gap-Open Zone | Projected gap-down equilibrium & early 15m ORB battleground |\n| 🟢 83,000 – 83,150 | Support / Macro Demand OB | Dec 03 low (83,001) & psychological 83,000 institutional demand |\n| 🔴 82,950 | Breakdown / Liquidity Sweep | Below Dec 04 swing low (82,962.25); triggers long-unwinding panic |\n\n- **Bullish Scenario**: Gap-down opens near 83,300–83,450, sweeps liquidity toward 83,000–83,150, forms a higher low after the 09:15–09:30 AM 15m ORB closes, and reclaims 83,700–83,850 on rising volume.\n- **Bearish Scenario**: Gap-down fails to bounce above the 15m ORB High, rejects from 83,700–83,800 (or breaks straight below 83,215), and accelerates through 82,950 toward 82,550.\n\n5. SMC & Session Liquidity Confluence:\n- **Sell-Side Liquidity (SSL)**: Resting heavily below Dec 10 low (**83,792.71**), Dec 07 low (**83,694.59**), Dec 02 low (**83,215.06**), and the major Dec 04 macro swing low (**82,962.25**).\n- **Buy-Side Liquidity (BSL)**: Stacked above the Dec 10 afternoon lower-highs (**84,058** and **84,463**) and the Dec 10 high (**84,804.73**).\n- **Order Blocks & FVGs**: A clean 15m bearish Order Block / FVG sits at **84,215 – 84,300** (created during Dec 10's 13:00–13:30 breakdown). On the demand side, a 1H/Daily bullish Order Block anchors **82,962 – 83,150** (Dec 04 reversal base).\n- **BOS / CHoCH & Premium/Discount**: 15m CHoCH turned bearish below 84,200 on Dec 10. At ~83,350–83,840, price sits in the **discount** half of the Dec 04–Dec 08 swing (82,962–85,231), warning against chasing blind shorts directly into 83,000 without a clean breakdown.\n\n6. 5-Min / 15-Min Action Plan & Index Triggers:\n- [Explosive Upside] (Short-Covering Reclaim above 83,850): Sustained 5m/15m close above Dec 10 low/close (83,793–83,840) traps morning gap-down shorts and fuels a rapid squeeze into the 84,215–84,300 FVG.\n- [Explosive Downside] (Panic Unwinding below 82,950): Clean 5m close below Dec 04 swing low (82,962) flushes institutional stop-losses below 83,000, opening a fast vacuum toward 82,550–82,200.\n- [15-Min Opening Range Filter] (Mandatory Gap-Day Rule): Do NOT take a reversal entry on the 09:25 AM candle; wait for the full 09:15–09:30 AM 15m Opening Range to close. Reversal longs require a firm close above the 15m ORB High; rejection below it confirms a Bear Flag continuation short.\n- [Extreme Gap Contingency] (>100–150+ pts Gap-Down): Avoid shorting at the open if Sensex gaps >400 pts directly into 83,100–83,250; wait for either a 15m ORB breakdown continuation or a liquidity sweep + reclaim of the 15m ORB High.\n- [No-Trade Zone] (83,350 – 83,650 Chop Band): Inside the morning opening range between 83,350 and 83,650 before 15m ORB resolution; option buyers face whipsaws from IT-sector drag vs. DII dip-buying.\n- [B1] BUY Setup 1 (Macro Demand Sweep & 15m ORB Reversal Long): Liquidity sweep into 83,000–83,100 followed by a firm 5m/15m close ABOVE 83,150 and the 15m ORB High with expanding volume. | TP: 83,550 / 83,850 | SL: 82,940 | 💡 Buy 83,100 CE + Sell 83,300 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Explosive Short-Covering Reclaim above Prev Low): Sustained 5m close ABOVE 83,850 with institutional absorption confirming gap-fill and short-covering momentum. | TP: 84,250 / 84,550 | SL: 83,680 | 💡 Buy 83,800 CE + Sell 84,000 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (Supply Flip / Pullback Rejection Short): Weak bounce into 83,750–83,800 fails to hold and prints a bearish 5m rejection / CHoCH closing BELOW 83,700. | TP: 83,300 / 83,000 | SL: 83,880 | 💡 Buy 83,700 PE + Sell 83,500 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (Explosive Breakdown Below Macro Demand Floor): Sustained 5m close BELOW 82,950 breaking the Dec 04 swing low (82,962) with heavy volume expansion. | TP: 82,550 / 82,200 | SL: 83,120 | 💡 Buy 83,000 PE + Sell 82,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%.\n\n7. Risk Warning:\n- **Expiry & Theta Dynamics**: Today (2026-12-11) is NOT a BSE Sensex weekly expiry day (weekly expiry is Thursday, next on **2026-12-17**). Next-week 200-pt debit spreads carry 6 calendar days of time value, shielding against violent 0-DTE Thursday gamma/theta crush, though weekend theta decay will accelerate after 2:30 PM IST if price stalls in a range.\n- **VIX Divergence & Opening Whipsaw Risk**: India VIX (~14.52) is relatively subdued while US VIX surged to 26.23. Expect elevated opening bid-ask spreads and sharp first-15-minute spikes as IT heavyweights absorb Nasdaq's -3.03% drop against strong domestic cash inflows (FII +₹4,985 Cr, DII +₹3,944 Cr). Wait strictly for 15m ORB confirmation before committing capital."
-  },
-  {
-    "id": "SENSEX_20261210_133107",
-    "timestamp": "2026-12-10T13:31:07+05:30",
-    "timeDisplay": "01:31 PM, Dec 10",
-    "spot": "84180.8",
-    "trigger": "Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping",
-    "source": "AI Intraday Briefing",
-    "text": "================================================================================\n🎯 DAILY MARKET BIAS & OUTLOOK (BSE SENSEX)\n================================================================================\n• Daily Market Bias: ⚪ NEUTRAL | Bias Score: +0.0 / +6.0 | Confidence: Neutral (Chop)\n• Bias Invalidation Floor: 84512.45 (A 15M close above 84512.45 invalidates bias)\n\n📍 Tactical Directives:\n• Primary Outlook: Rotational Range Chop. Market is consolidating within 50% equilibrium.\n• Execution: Avoid breakout chasing inside opening range box. Play mean-reversion edge fades.\n\n# ⚡ BSE SENSEX Intraday Tactical Update (01:30 PM IST - Dec 10, 2026 | Spot: 84180.8 | Trigger: Scheduled 01:30 PM Update (Pre-Closing Breakout Mapping))\n\n3. Live Chop Zone / No-Trade Zone:\n- Pin & Chop Core (84,200 - 84,300): Spot (84,180.8) is hovering right beneath the 1H Consolidation Shelf Low (84,205.84), 15M ORB Low (84,214.56), and 0-DTE Max Pain (84,200). The 50% Micro-EQ at 84,290.70 and heavy 84,300 Call OI wall (7,372,980 OI; +7,083,880 added today) form a tight mean-reversion magnet—avoid chasing mid-range breakouts inside 84,200 - 84,335 (2H Swing-EQ: 84,334.54).\n- Macro Pin Envelope (84,000 - 84,500): Large 500-pt round-number walls anchor both ends—Put floor at 84,000 (10,125,340 OI; +8,566,420 today) and Call wall at 84,500 (9,759,880 OI; +8,372,200 today) with PCR at 0.77. Expect aggressive gamma-pinning and whipsaws between 84,100 (5,550,980 Put OI) and 84,300 unless a decisive 5m wall breach occurs.\n- 0-DTE Theta Crush Warning: Today is Thursday BSE Sensex Weekly Expiry. OTM options face rapid afternoon theta decay; never buy naked far-OTM lottery strikes, and stick to ATM or 1-strike ITM spreads for any 0-DTE scalps.\n- Post-1:30 PM Hero-or-Zero Squeeze Risk: Entering the 13:30 - 15:15 IST Gamma/Squeeze Zone, dealer hedging can trigger violent, fast-moving spikes or fakeout wicks around Equal Lows (84,205.84) and Equal Highs (84,375.56). Prefer waiting for confirmed 5m candle closes and reduce position size on expiry day.\n\n4. High Momentum / Explosive Zones:\n- [Judas Sweep & Spring Reclaim] (84,132.85 - 84,205.84 SSL Cluster): Four equal-low taps near 84,205.84 invite a stop-run flush toward the Day Low (84,132.85) and 84,100 Put floor; a sharp rejection wick and 5m reclaim back above 84,215 can fuel a rapid short-covering snapback toward 84,290.70 and 84,375.56.\n- [Stop-Hunt SFP / Bearish Supply Base] (84,375.46 - 84,396.77): Origin of the -104.66 flush with 4-tap Equal Highs (BSL) at 84,375.56 and heavy Call writing at 84,300 (+7.08M) and 84,400 (+6.68M); a sweep above 84,375 that fails to hold is a prime mean-reversion trap.\n- [Gamma-Squeeze Upside Trigger] (Above 84,500 Largest Call Wall): A sustained 5m close above 84,500 (9,759,880 Call OI) accompanied by Call OI unwinding opens an explosive 400-600 pt (indicative) gamma-squeeze runway toward the 15M ORB High (84,779.36) and Day High (84,804.73).\n- [Long-Unwinding Downside Trigger] (Below 84,000 Largest Put Floor): A sustained 5m close below 84,000 (10,125,340 Put OI) accompanied by Put OI unwinding triggers forced long-unwinding momentum with a 400-600 pt (indicative) downside extension risk.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (0-DTE Scalp - Spring Reclaim | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sweep below 84,205.84 / Day Low 84,132.85 followed by a 5m bullish close back ABOVE 84,215 (reclaiming 1H shelf & 15M ORB low) with rising volume; quick 15-45 min hold. | TP: 84,290 / 84,375 | SL: 84,120 (or tight ~15-20% premium SL) | 💡 Buy 84,100 CE + Sell 84,300 CE (0-DTE Today) | R:R: ~1.80 (est.) | Risk: ~15-20% (est., high 0-DTE theta/gamma risk) | TP1: +25% (est.) | TP2: +45% (est.).\n- [B2] BUY Setup 2 (Gamma-Squeeze Breakout | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sustained 5m close ABOVE 84,500 (clearing Bearish Supply Base 84,396.77 and largest Call OI wall 84,500 with Call OI unwinding). | TP: 84,779 / 84,950 | SL: 84,370 | 💡 Buy 84,500 CE + Sell 84,700 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (0-DTE Scalp - Day Low Breakdown | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sustained 5m close BELOW 84,130 (breaking Day Low 84,132.85 and 84,100 Put floor) without immediate spring reclaim; quick 15-45 min hold. | TP: 84,020 / 83,950 | SL: 84,215 (or tight ~15-20% premium SL) | 💡 Buy 84,200 PE + Sell 84,000 PE (0-DTE Today) | R:R: ~1.85 (est.) | Risk: ~15-20% (est., high 0-DTE theta/gamma risk) | TP1: +25% (est.) | TP2: +45% (est.).\n- [S2] SELL Setup 2 (Long-Unwinding Breakdown | Phase: 13:30-15:15 IST Gamma/Squeeze Zone): Sustained 5m close BELOW 84,000 (breaching largest Put OI floor 10,125,340 with Put OI unwinding). | TP: 83,650 / 83,500 | SL: 84,140 | 💡 Buy 84,000 PE + Sell 83,800 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
   }
 ];
