@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-30T21:46:22+05:30",
+    "timeDisplay": "09:46 PM, Dec 30",
+    "price": "3514.5",
+    "bias": "bullish",
+    "behavior": "[WED 21:46] [G_B1]: \u2605 PRIMARY (SSL $3512.93 Judas Sweep): Wait for a sweep wick below $3512.93, then a 5M/15M close back above $3512.93 and enter on the retest hold",
+    "tp": "$3528.00 / $3547.00",
+    "sl": "$3503.50",
+    "status": "na",
+    "spread": "SL $11.00 (1.09x 15m ATR) | R:R 1:1.2 / 1:3.0 | Risk/0.01 lot ~$11.00 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T21:46:22+05:30",
+    "timeDisplay": "09:46 PM, Dec 30",
+    "price": "3533.5",
+    "bias": "bullish",
+    "behavior": "[WED 21:46] [G_B2]: BACKUP (Ignition OB $3533.16): 15M close above $3533.17 with a 5M retest hold and green volume expansion; counter to the 4H bearish bias",
+    "tp": "$3547.00 / $3565.50",
+    "sl": "$3522.50",
+    "status": "na",
+    "spread": "SL $11.00 (1.09x 15m ATR) | R:R 1:1.2 / 1:2.9 | Risk/0.01 lot ~$11.00 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T21:46:22+05:30",
+    "timeDisplay": "09:46 PM, Dec 30",
+    "price": "3548.0",
+    "bias": "bearish",
+    "behavior": "[WED 21:46] [G_S1]: \u2605 PRIMARY (4H CRT / IDM $3547.78): Wick sweep into $3547.78-$3552.78, then a 5M/15M bearish rejection close back below $3547.78",
+    "tp": "$3534.50 / $3520.50",
+    "sl": "$3559.00",
+    "status": "na",
+    "spread": "SL $11.00 (1.09x 15m ATR) | R:R 1:1.2 / 1:2.5 | Risk/0.01 lot ~$11.00 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T21:46:22+05:30",
+    "timeDisplay": "09:46 PM, Dec 30",
+    "price": "3510.5",
+    "bias": "bearish",
+    "behavior": "[WED 21:46] [G_S2]: BACKUP (SSL $3512.93 Breakdown): 15M close below $3512.93, a failed 5M retest from below and bearish volume expansion",
+    "tp": "$3497.00 / $3488.00",
+    "sl": "$3521.50",
+    "status": "na",
+    "spread": "SL $11.00 (1.09x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$11.00 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-30T19:46:20+05:30",
     "timeDisplay": "07:46 PM, Dec 30",
     "price": "3535.5",
@@ -243,6 +291,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261230_214625",
+    "timestamp": "2026-12-30T21:46:25+05:30",
+    "timeDisplay": "09:46 PM, Dec 30",
+    "spot": "3632.90",
+    "trigger": "Structural Invalidation (-20.7 pts incremental shift from previous trigger 3546.84",
+    "source": "AI-Gold",
+    "text": "> ⚠️ **ASSUMPTIONS / DATA-INTEGRITY FLAGS**\n> - **The chart and the telemetry disagree.** The PNG [gold_live_15m_chart.png](file:///C:/Nitish/ClaudeApps/Utilities/logs/gold_live_15m_chart.png) shows spot $3632.90 on Dec 23–24 bars, with VWAP $3628.81, PD VAH/POC/VAL at $3609/$3605/$3591, and ATR $10.07. Your live spot is $3526.19, which is about $100 lower. The chart looks stale or from a different feed.\n> - **The VWAP, PD Value Area, ADR% and ATR blocks sit around $3595–$3662.** They don't match the live SMC and 7-module levels near $3512–$3569. Because of that, the **+0.25σ VWAP z-score and the ADR 73.7% are not usable at spot $3526**.\n> - **I anchored every level to the live-price SMC/module telemetry** (SSL $3512.93, Ignition OB, 4H CRT, IDM/OTE, Asian/London levels, round numbers). I did not use VWAP or PD VAH/POC/VAL.\n> - **Stop corridor:** your hard gate says $10.07–$13.60, but Module 4 says $6–$7.96. I followed the hard gate and used about $11 stops. The ATR behind both numbers may be stale.\n> - **Regime:** I applied the hard gate's EXHAUSTION / MEAN-REVERSION (one ★ PRIMARY Long, one ★ PRIMARY Short). I leaned the Short toward the bearish 4H CRT.\n> - **S2:** there is no telemetry anchor below $3510 other than the $3500 round number. Its TPs are measured-move extrapolations.\n> - Please re-sync the chart and VWAP feed before trading this.\n\n# 🪙 Gold (XAU/USD) Tactical Update (09:45 PM IST - Dec 30, 2026 | Spot: $3526.19 | Trigger: Structural Invalidation (-20.7 pts incremental shift from previous trigger 3546.84))\n\n## 1. Global Macro, DXY/US10Y Delta & News Risk:\n- DXY is 106.82 (flat on the day and over 1H). It is below its 9/21 EMA, which is a mild tailwind for gold.\n- US10Y is 5.07% and stable, so yields are not driving anything now.\n- Gold and silver are moving in sync (XAU/XAG 86.66), so there is no SMT divergence.\n- Gold VIX is 27.20 and the 15m tick volume is 0.33x average. That means thin, drifting liquidity in the NY-to-London close unwind.\n- There is no high-impact USD news and no London/COMEX fix in the next 90m. Sweeps are therefore technical, not news-driven.\n\n## 2. SMC, VWAP & Previous Day Value Area Confluence:\n- **Bias is bearish.** Spot is below the 4H 9-EMA ($3551.93) and 21-EMA ($3565.25). PDL ($3546.40) has broken. A 4H CRT Turtle Soup is active: price swept the 4H high at $3549.63 up to $3557.05 and was rejected. The targets are 4H EQ $3535.53 and 4H Low $3521.43.\n- Price has already swept and been accepted below the Asian Low ($3528.78). The wick low is $3521.43.\n- **Liquidity below:** equal lows (SSL, 2 taps) at $3512.93, close to Asian Fib 1.414 ($3512.15). A Judas sweep and spring reclaim there is the best long location.\n- **Liquidity above:** the Asian High ($3568.95) and London High ($3566.09) are untouched magnets.\n- Inducement zones are the retail IDM at $3542.78–$3552.78 and the deep premium OTE at $3556.46–$3559.89.\n- **VWAP and PD Value Area:** not used. See the data flags above.\n\n## 3. Live Chop Zone / No-Trade Zone:\n- **No trade between $3523.50 and $3531.00.** This zone holds the Micro-EQ ($3526.07), the Swing-EQ ($3528.41) and spot ($3526.19). Entries here have no edge.\n- Also avoid the $3533–$3541 area, where price is rotating between the Ignition OB and the $3540 magnet. Wait for the IDM sweep at $3547.78 or later.\n- Don't enter on a single thin-volume candle (current tick volume is 0.33x). Don't enter early with a stop wider than the corridor.\n\n## 4. High Momentum / Explosive Zones:\n- **Downside:** a 15m close below $3512.93 (SSL) that holds on retest. Stops run and price can reach $3500, with the Fib 1.414 level at $3512.15 as the first magnet.\n- **Upside squeeze:** a sweep below $3512.93 followed by a 15m reclaim close. That is a short-covering snap toward the Swing-EQ ($3528.41) and then the Daily EQ ($3547.78).\n- **Upside expansion:** a 15m close above $3547.78 with expanding volume opens the way to the London High ($3566.09) and Asian High ($3568.95).\n\n## 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] ★ PRIMARY | SSL Judas Sweep → Spring Long (Bullish mean-reversion) | $3514.50 (SSL $3512.93 reclaim) | Wait for the sweep wick below $3512.93 (to about $3505–$3507). Then a 5M/15M close back above $3512.93, with the entry on the retest hold. No blind limit orders. | $3528.00 / $3547.00 | $3503.50 | 1:1.23 / 1:2.95 |\n| [G_B2] | Ignition OB Reclaim Long (BACKUP, counter to the 4H bearish bias) | $3533.50 (OB $3533.16) | A 15M close above $3533.17 that holds on a 5M retest, with a green volume expansion. | $3547.00 / $3565.50 | $3522.50 | 1:1.23 / 1:2.91 |\n| [G_S1] ★ PRIMARY | 4H CRT / IDM Sweep Short (Bearish) | $3548.00 (IDM $3542.78–$3547.78) | Price wicks into $3547.78–$3552.78 (sweep wick). Then a 5M/15M bearish rejection close back below $3547.78. | $3534.50 / $3520.50 | $3559.00 | 1:1.23 / 1:2.50 |\n| [G_S2] | SSL Breakdown Continuation Short (BACKUP, extension) | $3510.50 (SSL $3512.93 accepted below) | A 15M close below $3512.93, a failed 5M retest of $3512.93 from below, and bearish volume expansion. | $3497.00 / $3488.00 | $3521.50 | 1:1.23 / 1:2.05 |\n\nRisk is $11.00 on each setup, inside the $10.07–$13.60 corridor."
+  },
+  {
     "id": "GOLD_20261230_194623",
     "timestamp": "2026-12-30T19:46:23+05:30",
     "timeDisplay": "07:46 PM, Dec 30",
