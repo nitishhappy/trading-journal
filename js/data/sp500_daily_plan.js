@@ -157,6 +157,15 @@ window.sp500DailyPlanData = [
 
 window.sp500DailyPlanSummary = [
 {
+    "id": "SP500_20261230_210046",
+    "timestamp": "2026-12-30T21:00:46+05:30",
+    "timeDisplay": "09:00 PM, Dec 30",
+    "spot": "",
+    "trigger": "Scheduled 09:00 PM IST Update",
+    "source": "SP500-AI",
+    "text": "# 🇺🇸 S&P 500 (^GSPC) Tactical Update (09:00 PM IST - Dec 30, 2026 | Spot: Unavailable | Trigger: Scheduled 09:00 PM IST Update)\n\n**I did not generate the update. Every price field in the live context is 0:**\n- Spot, Day High, Day Low, PDH and PDL are all 0.\n- The 48H Equilibrium and Swing Range are 0.\n- ES and NQ futures are N/A.\n\nOnly VIX 15, DXY 104 and the 10Y yield at 4.3% have values.\n\nAny Setup ID, TP, SL, Key Trading Level or `json:app-data` level would be invented. Your data-integrity rules forbid that. A bad level pushed to the Trading Journal PWA is worse than no update.\n\n**Likely cause (not verified):** the S&P 500 feed returned nothing. That is usually the `/api/sp500Ohlc` TradingView webhook/Firestore feed, or the fallbacks `/api/marketCandles?symbol=SP500` and the Yahoo `^GSPC` mirror. The garbled `â€“` and `ðŸ‡ºðŸ‡¸` characters in your prompt also point to a UTF-8 encoding problem in the script that builds it.\n\n**Options:**\n1. I check the S&P 500 feed chain (primary, then backend, then Yahoo `^GSPC`) and find which tier is failing. I'd also check the prompt builder's encoding. This is read-only until you approve a fix.\n2. You re-run the update once the feed is healthy, and I generate the full 5-section briefing.\n3. You paste real ^GSPC levels (spot, day high/low, PDH/PDL) and I build the update from those.\n\nWhich one do you want?"
+  },
+  {
     "id": "SP500_20261230_191032",
     "timestamp": "2026-12-30T19:10:32+05:30",
     "timeDisplay": "07:10 PM, Dec 30",
