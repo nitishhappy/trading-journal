@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-30T22:01:15+05:30",
+    "timeDisplay": "10:01 PM, Dec 30",
+    "price": "3512.5",
+    "bias": "bullish",
+    "behavior": "[WED 22:01] [G_B1]: \u2605 PRIMARY (SSL $3510.00 equal lows / Asian Fib 1.414 $3512.55): Wick below $3510 then a 5M/15M close back above $3512.50, never a blind limit.",
+    "tp": "$3526.00 / $3537.50",
+    "sl": "$3501.50",
+    "status": "na",
+    "spread": "SL $11.00 (1.09x 15m ATR) | R:R 1:1.2 / 1:2.3 | Risk/0.01 lot ~$11.00 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T22:01:15+05:30",
+    "timeDisplay": "10:01 PM, Dec 30",
+    "price": "3533.2",
+    "bias": "bullish",
+    "behavior": "[WED 22:01] [G_B2]: BACKUP (Ignition OB $3533.16 / BSL $3530.71): Counter to 4H bearish bias; needs a 15M close above $3530.71 and a retest hold of $3533.16 with a green 5M close.",
+    "tp": "$3547.00 / $3556.00",
+    "sl": "$3522.00",
+    "status": "na",
+    "spread": "SL $11.20 (1.11x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$11.20 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T22:01:15+05:30",
+    "timeDisplay": "10:01 PM, Dec 30",
+    "price": "3529.5",
+    "bias": "bearish",
+    "behavior": "[WED 22:01] [G_S1]: \u2605 PRIMARY (BSL $3530.71 equal highs / 4H CRT Turtle Soup): Wick above $3530.71 then a 5M/15M close back below $3529.50 with a bearish body.",
+    "tp": "$3515.50 / $3506.50",
+    "sl": "$3540.50",
+    "status": "na",
+    "spread": "SL $11.00 (1.09x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$11.00 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T22:01:15+05:30",
+    "timeDisplay": "10:01 PM, Dec 30",
+    "price": "3556.0",
+    "bias": "bearish",
+    "behavior": "[WED 22:01] [G_S2]: BACKUP (Deep Premium OTE $3556.61-$3560.11 / London High $3566.49): After an IDM sweep of $3547.76-$3552.86, needs a 15M bearish rejection close below $3556.00.",
+    "tp": "$3541.00 / $3532.50",
+    "sl": "$3567.00",
+    "status": "na",
+    "spread": "SL $11.00 (1.09x 15m ATR) | R:R 1:1.4 / 1:2.1 | Risk/0.01 lot ~$11.00 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-30T21:46:22+05:30",
     "timeDisplay": "09:46 PM, Dec 30",
     "price": "3514.5",
@@ -291,6 +339,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261230_220119",
+    "timestamp": "2026-12-30T22:01:19+05:30",
+    "timeDisplay": "10:01 PM, Dec 30",
+    "spot": "3525.68",
+    "trigger": "Scheduled 10:00 PM Update (London Close Exhaustion",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (10:00 PM IST - Dec 30, 2026 | Spot: $3525.68 | Trigger: Scheduled 10:00 PM Update (London Close Exhaustion))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is about 106.89 (+0.08% on the day) and flat, so it is neutral. US10Y is 5.06% and flat on the day, with a slight 1H softening, so it is a mild tailwind for gold.\n- XAU/XAG SMT is bullish. Silver swept its low while gold held a higher low.\n- There are no remaining USD Tier-1 events and no London/COMEX fix within 90 minutes. News risk is low, so this is a pure liquidity and mean-reversion tape.\n- GVZ is 27.25 (-1.98%) and 15m ATR is $10.07 (1.25x average, expanding).\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- **VWAP/PD value area:** these are unusable because of the price-frame mismatch above. VWAP and PD levels are not used as anchors.\n- **Regime:** hard gate = EXHAUSTION / MEAN-REVERSION. Exactly one Long and one Short are ★ PRIMARY, and both sit at the edges of the shelf.\n- **4H structure:** bearish (spot below the 4H 9-EMA $3552.18, which is below the 21-EMA $3565.58). The 4H CRT turtle soup is active, targeting 4H EQ $3535.93 and 4H low $3521.83. This is why the long continuation (B2) and the premium short (S2) are BACKUP.\n- **Liquidity:**\n  - SSL: equal lows at $3510.00 (2 taps), which is a Judas sweep risk.\n  - BSL: equal highs at $3530.71 (3 taps), which is an SFP risk.\n  - Untouched magnets: London High $3566.49 and Asian High $3569.35.\n- **Asian Low:** $3529.18 has been swept and accepted below, with downside Fib targets at 1.272 = $3518.25 and 1.414 = $3512.55.\n- **Retail traps and OTE:**\n  - Bullish IDM trap: $3547.76–$3552.86.\n  - Deep discount OTE: $3535.42–$3538.92.\n  - Deep premium OTE: $3556.61–$3560.11.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- **No-trade:** $3520.36 (micro-EQ) to $3526.95 (swing-EQ) is dead centre of the 1H shelf ($3510.00–$3530.71). Spot at $3525.68 is inside it.\n- Do not trade inside $3511–$3529 without a completed sweep wick and a 5M/15M reclaim close.\n- Never use a blind limit order against a marubozu.\n- Latest tick volume is 0.33x average, so breakouts without volume expansion are suspect.\n\n**4. High Momentum / Explosive Zones:**\n- **Downside:** a 15M close below $3510.00 that holds (SSL run) opens $3512.55 → $3506 and further.\n- **Upside:** a 15M close above $3533.17 (ignition OB) after taking the $3530.71 BSL opens $3547.76 (daily EQ), then the $3550 magnet.\n- **Stop-hunt wick overshoots:** typically +$6.45 to +$11.28 beyond the extremes. Wait for the reclaim close first.\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| [G_B1] ★ PRIMARY | Long: SSL sweep and spring reclaim | $3512.50 (reclaim of $3510.00 equal lows) | Wick below $3510 (to about $3506), then a 5M/15M close back above $3512.50 | $3526.00 / $3537.50 | $3501.50 | 1:1.23 / 1:2.27 |\n| [G_B2] BACKUP | Long: BSL break and ignition-OB hold | $3533.20 (ignition OB) | 15M close above $3530.71, retest holding $3533.16 with a green 5M close | $3547.00 / $3556.00 | $3522.00 | 1:1.23 / 1:2.04 |\n| [G_S1] ★ PRIMARY | Short: BSL SFP back to mean | $3529.50 (below $3530.71 equal highs) | Wick above $3530.71 (to about $3535), then a 5M/15M close back below $3529.50 | $3515.50 / $3506.50 | $3540.50 | 1:1.27 / 1:2.09 |\n| [G_S2] BACKUP | Short: deep premium OTE and London High rejection | $3556.00 (premium OTE, below $3556.61–$3560.11) | Sweep of the $3547.76–$3552.86 IDM, then a 15M bearish rejection close below $3556.00 | $3541.00 / $3532.50 | $3567.00 | 1:1.36 / 1:2.14 |\n\nTP1 on each setup is 60% off and SL to breakeven. TP2 is the 40% runner."
+  },
+  {
     "id": "GOLD_20261230_214625",
     "timestamp": "2026-12-30T21:46:25+05:30",
     "timeDisplay": "09:46 PM, Dec 30",
