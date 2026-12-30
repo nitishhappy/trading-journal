@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-30T19:46:20+05:30",
+    "timeDisplay": "07:46 PM, Dec 30",
+    "price": "3535.5",
+    "bias": "bullish",
+    "behavior": "[WED 19:46] [G_B1]: \u2605 PRIMARY (Deep OTE & London Low $3534.18): Wait for sweep into Deep Discount OTE $3533.72-$3537.57 and 5M/15M bullish reclaim close above $3535.50",
+    "tp": "$3556.85 / $3568.00",
+    "sl": "$3523.00",
+    "status": "na",
+    "spread": "SL $12.50 (1.24x 15m ATR) | R:R 1:1.7 / 1:2.6 | Risk/0.01 lot ~$12.50 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T19:46:20+05:30",
+    "timeDisplay": "07:46 PM, Dec 30",
+    "price": "3558.5",
+    "bias": "bullish",
+    "behavior": "[WED 19:46] [G_B2]: BACKUP (4H Midpoint EQ $3557.85): Wait for 15M body close firmly above 4H EQ $3557.85 with expanding MT5 tick volume",
+    "tp": "$3572.50 / $3582.00",
+    "sl": "$3547.00",
+    "status": "na",
+    "spread": "SL $11.50 (1.14x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$11.50 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T19:46:20+05:30",
+    "timeDisplay": "07:46 PM, Dec 30",
+    "price": "3568.0",
+    "bias": "bearish",
+    "behavior": "[WED 19:46] [G_S1]: \u2605 PRIMARY (London High $3568.21 & Prev 4H High $3569.41): Wait for BSL sweep above $3568.21 followed by 5M/15M bearish SFP or CHoCH close back below $3568.00",
+    "tp": "$3551.00 / $3540.50",
+    "sl": "$3579.50",
+    "status": "na",
+    "spread": "SL $11.50 (1.14x 15m ATR) | R:R 1:1.5 / 1:2.4 | Risk/0.01 lot ~$11.50 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-30T19:46:20+05:30",
+    "timeDisplay": "07:46 PM, Dec 30",
+    "price": "3523.0",
+    "bias": "bearish",
+    "behavior": "[WED 19:46] [G_S2]: BACKUP (Macro Day Low $3523.55 & Ignition Base $3524.88): Wait for 15M breakdown close below $3523.55 with expanding red tick volume",
+    "tp": "$3509.00 / $3499.00",
+    "sl": "$3534.50",
+    "status": "na",
+    "spread": "SL $11.50 (1.14x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$11.50 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-30T19:31:23+05:30",
     "timeDisplay": "07:31 PM, Dec 30",
     "price": "3533.0",
@@ -195,6 +243,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261230_194623",
+    "timestamp": "2026-12-30T19:46:23+05:30",
+    "timeDisplay": "07:46 PM, Dec 30",
+    "spot": "3546.84",
+    "trigger": "Structural Invalidation (+20.8 pts incremental shift from previous trigger 3526.05",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (07:45 PM IST - Dec 30, 2026 | Spot: $3546.84 | Trigger: Structural Invalidation (+20.8 pts incremental shift from previous trigger 3526.05))\n\n### 1. Global Macro, DXY/US10Y Delta & News Risk:\n- **Intermarket Macro Delta:** DXY is at **106.868** (Day `+0.05%` | 1H `-0.09%`), consolidating neutrally while **US10Y yields at 5.07%** (`+0.8 bps` on the day and 1H) maintain a mild macro headwind for Gold.\n- **Cross-Metal & Volatility Regime:** Gold VIX (`^GVZ`) has cooled `-2.60%` to **27.00**, while the **XAU/XAG ratio sits at 85.56** (`-1.09`, with Gold `-0.27%` vs. Silver `+1.00%`), showing no bearish SMT divergence on the immediate session swing. Live **15m ATR(14) is $10.07** (`1.25x` average — **EXPANDING**), while the latest 15m MT5 Tick Volume is muted at `0.33x` average with no climax/absorption spike in the past 90 minutes (`MT5 Spread: $0.21`).\n- **News & Fixing Clock:** No high-impact USD Tier-1 events remain today. The **LBMA PM Fix (15:00 LDN)** is active (`-16m`), and the **London Close (16:00 LDN)** arrives in `44m`, which frequently triggers liquidity sweeps of untouched London/Asian extremes before New York Killzone continuation or mean reversion.\n\n### 2. SMC, VWAP & Previous Day Value Area Confluence:\n- **Hard Regime & Chart Inspection:** The quantitative regime gate is **EXHAUSTION / MEAN-REVERSION** (`ADR Consumed: 73.7%` of `$91.61` 14D ADR — Balanced Rotation). On the 15m chart ([gold_live_15m_chart.png](file:///C:/Nitish/ClaudeApps/Utilities/logs/gold_live_15m_chart.png)), the VWAP/Value Area panel (`12-24` reference) shows price reclaiming above Daily VWAP (`$3628.81`, `+0.25σ`) after testing `-1σ` (`$3612.33`) and PD VAH (`$3609.45`) above PD POC (`$3604.96`) and PD VAL (`$3591.46`), with an unmitigated supply/FVG band overhead (`$3631–$3652`).\n- **Live Spot & 4H CRT Structure (`$3546.84`):** Live Spot has shifted `+20.8 pts` from `$3526.05` into **Macro 50% Daily Equilibrium (`$3547.31`)** and **London 50% EQ (`$3551.19`)**. Although 4H EMA structure remains bearish (`Spot < 4H 9-EMA $3563.41 <= 21-EMA $3576.82`), a **Bullish 4H CRT Turtle Soup** is active after sweeping the previous 4H low (`$3546.28`), Asian Low (`$3530.90`), and London Low (`$3534.18`) down to `$3523.55` and reclaiming above `$3534.18`.\n- **Liquidity & OTE Mapping:** Untouched Buy-Side Liquidity (BSL) rests at **London High (`$3568.21`)** and **Asian High (`$3571.07`)**, with Deep Premium OTE at `$3557.05–$3560.90` and 4H Midpoint EQ at `$3557.85`. Below Spot, Deep Discount OTE sits at **`$3533.72–$3537.57`** ahead of the Bullish Ignition Base (`$3524.88`) and Equal Lows SSL (`$3508.28`, 3 taps).\n\n### 3. Live Chop Zone / No-Trade Zone:\n- **Primary Intraday Equilibrium Chop (`$3541.70 – $3552.92`):** Spot (`$3546.84`) is sitting directly inside overlapping Shallow Retail Inducement traps (`$3541.70–$3547.31` bearish IDM and `$3547.31–$3552.92` bullish IDM) and straddling Macro 50% EQ (`$3547.31`), PDL (`$3548.52`), and the `$3550.00` round-number magnet.\n- **1H Consolidation Shelf Chop (`$3508.28 – $3533.91` | Micro-EQ `$3521.10`):** Avoid mid-range entries around `$3521.10`; wait for sweeps of the shelf edges or London/Asian extremes with a confirmed 5M/15M close.\n\n### 4. High Momentum / Explosive Zones:\n- **Upside Expansion (`>$3557.85` & `>$3571.07`):** A 15M close above **4H Midpoint EQ (`$3557.85`)** opens a fast vacuum into **London High (`$3568.21`)** and **Asian High (`$3571.07`)**; clearing `$3571.07` targets the **Asian Fib 1.272 (`$3582.00`)** and `1.414` (`$3587.70`).\n- **Downside Unwind (`<$3523.55`):** Losing the **Macro Day Low (`$3523.55`)** and Bullish Ignition Base (`$3524.88`) invalidates the 4H CRT Turtle Soup and exposes the **1H Shelf Equal Lows SSL (`$3508.28`)** and Asian Fib `1.414` (`$3514.27`).\n\n### 5. 5-Min / 15-Min Action Plan & Triggers:\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| `[G_B1]` | `★ PRIMARY` Deep OTE & London Low Reclaim Long | `$3535.50` (Deep OTE `$3533.72–$3537.57` / London Low `$3534.18`) | Sweep into Deep Discount OTE `$3533.72–$3537.57` followed by a 5M/15M bullish engulfing or CHoCH reclaim close above `$3535.50` | `$3556.85 / $3568.00` | `$3523.00` (Risk: `$12.50`) | `1.71R / 2.60R` |\n| `[G_B2]` | `BACKUP` 4H EQ Breakout Continuation Long | `$3558.50` (Above 4H EQ `$3557.85`) | 15M candle body close firmly above 4H Midpoint EQ `$3557.85` with expanding MT5 tick volume (`>1.0x` avg) | `$3572.50 / $3582.00` | `$3547.00` (Risk: `$11.50`) | `1.22R / 2.04R` |\n| `[G_S1]` | `★ PRIMARY` London High / 4H Bearish Rejection Short | `$3568.00` (London High `$3568.21` / Prev 4H High `$3569.41`) | Liquidity sweep above London High `$3568.21` into `$3569–$3571` followed by a 5M/15M bearish SFP / CHoCH close back below `$3568.00` | `$3551.00 / $3540.50` | `$3579.50` (Risk: `$11.50`) | `1.48R / 2.39R` |\n| `[G_S2]` | `BACKUP` Macro Day Low Breakdown Short | `$3523.00` (Below Macro Day Low `$3523.55`) | 15M candle close below Macro Day Low `$3523.55` and Ignition Base `$3524.88` with expanding red tick volume | `$3509.00 / $3499.00` | `$3534.50` (Risk: `$11.50`) | `1.22R / 2.09R` |\n\n`"
+  },
+  {
     "id": "GOLD_20261230_193127",
     "timestamp": "2026-12-30T19:31:27+05:30",
     "timeDisplay": "07:31 PM, Dec 30",
