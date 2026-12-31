@@ -1,6 +1,54 @@
 window.goldDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-31T08:46:38+05:30",
+    "timeDisplay": "08:46 AM, Dec 31",
+    "price": "3526.5",
+    "bias": "bullish",
+    "behavior": "[THU 08:46] [G_B1]: \u2605 PRIMARY (Deep OTE $3525.89-$3529.80 / SSL $3522.79): Wick through $3522.79 then 5M/15M close back above $3525.89 with sweep reclaim",
+    "tp": "$3539.20 / $3549.00",
+    "sl": "$3516.00",
+    "status": "na",
+    "spread": "SL $10.50 (1.04x 15m ATR) | R:R 1:1.2 / 1:2.1 | Risk/0.01 lot ~$10.50 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T08:46:38+05:30",
+    "timeDisplay": "08:46 AM, Dec 31",
+    "price": "3571.5",
+    "bias": "bullish",
+    "behavior": "[THU 08:46] [G_B2]: BACKUP (PDH/Asian High $3569.87): 15M close above $3569.87 and 5M retest holds above it",
+    "tp": "$3584.00 / $3592.00",
+    "sl": "$3561.30",
+    "status": "na",
+    "spread": "SL $10.20 (1.01x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$10.20 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T08:46:38+05:30",
+    "timeDisplay": "08:46 AM, Dec 31",
+    "price": "3583.5",
+    "bias": "bearish",
+    "behavior": "[THU 08:46] [G_S1]: \u2605 PRIMARY (Asian Fib 1.272 $3584.56): Wick above $3584.56 then 5M/15M close back below $3584.56",
+    "tp": "$3570.50 / $3562.00",
+    "sl": "$3593.60",
+    "status": "na",
+    "spread": "SL $10.10 (1.00x 15m ATR) | R:R 1:1.3 / 1:2.1 | Risk/0.01 lot ~$10.10 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T08:46:38+05:30",
+    "timeDisplay": "08:46 AM, Dec 31",
+    "price": "3568.5",
+    "bias": "bearish",
+    "behavior": "[THU 08:46] [G_S2]: BACKUP (PDH/Asian High SFP $3569.87): Wick above $3569.87 then 15M close back below $3569.87",
+    "tp": "$3555.50 / $3547.00",
+    "sl": "$3579.00",
+    "status": "na",
+    "spread": "SL $10.50 (1.04x 15m ATR) | R:R 1:1.2 / 1:2.0 | Risk/0.01 lot ~$10.50 | 14D ADR 74% used | VWAP +0.2\u03c3 | Spread $0.21"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-31T08:31:52+05:30",
     "timeDisplay": "08:31 AM, Dec 31",
     "price": "3530.5",
@@ -435,6 +483,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261231_084642",
+    "timestamp": "2026-12-31T08:46:42+05:30",
+    "timeDisplay": "08:46 AM, Dec 31",
+    "spot": "3563.37",
+    "trigger": "Structural Invalidation (+21.6 pts incremental shift from previous trigger 3541.81",
+    "source": "AI-Gold",
+    "text": "# 🪙 Gold (XAU/USD) Tactical Update (08:45 AM IST - Dec 31, 2026 | Spot: $3563.37 | Trigger: Structural Invalidation (+21.6 pts incremental shift from previous trigger 3541.81))\n\n**1. Global Macro, DXY/US10Y Delta & News Risk:**\n- DXY is 106.975 (day +0.15%, 1H -0.06%), consolidating and neutral.\n- US10Y is 5.06% and stable, so there's no macro push either way.\n- There is no gold/silver SMT divergence, and the XAU/XAG ratio is unavailable.\n- GVZ is 27.18, elevated.\n- FOMC Minutes have passed and there's no fixing within 90 minutes. No news block applies.\n- The ADR figure (73.7%) comes from the mismatched feed and is not used.\n\n**2. SMC, VWAP & Previous Day Value Area Confluence:**\n- The 4H bias is bullish: spot is above the 9 EMA ($3545.86) and 21 EMA ($3545.22).\n- PDL ($3516.70) was swept and reclaimed, which is a bullish CRT.\n- PDH ($3569.87) and Asian High ($3569.81) are untouched buy-side magnets.\n- Asian is a strong bullish trend engine (body 70.6%). Do not fade before Fib 1.272 ($3584.56).\n- Deep discount OTE is $3525.89–$3529.80. Sell-side liquidity sits at $3522.79 (2 taps).\n- Daily VWAP and the PD Value Area are excluded because the data conflicts.\n\n**3. Live Chop Zone / No-Trade Zone:**\n- **$3533.14–$3545.38** is the chop zone. It holds the 2H Swing-EQ ($3533.14), Micro-EQ ($3539.26), Daily-EQ ($3539.69), the ignition OB ($3539.32–$3539.64) and the retail IDM trap.\n- Do not enter inside it.\n- Do not enter blind limits at $3555.74 or $3522.79. Wait for the sweep wick and the 5M/15M reclaim close.\n\n**4. High Momentum / Explosive Zones:**\n- **$3569.87–$3570.00:** a close above it with expanding volume targets $3584.56 and $3592.27.\n- **$3515.57:** a loss with a close below it targets $3500.82 and $3493.11. This is counter to the bias, so it is lower probability.\n- **$3584.56:** a sweep and rejection here is the primary short zone.\n\n**5. 5-Min / 15-Min Action Plan & Triggers:**\n\nThe regime is exhaustion/mean-reversion, so one long and one short are `★ PRIMARY`. The primary long is at deep OTE, with the bullish trend. The primary short waits for Asian Fib 1.272, per the \"do not fade early\" rule.\n\n| Setup ID | Strategy / Bias | Trigger Level | Confirmation Price Action | Take Profit (TP) | Stop Loss (SL) | Risk:Reward |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| G_B1 ★ PRIMARY | Long: SSL sweep and deep OTE reclaim | $3526.50 (OTE $3525.89–$3529.80) | Wick through $3522.79, then a 5M/15M close back above $3525.89 | $3539.20 / $3549.00 | $3516.00 (above Asian Low $3515.57) | 1:1.21 / 1:2.14 (risk $10.50) |\n| G_B2 BACKUP | Long: PDH/Asian High breakout retest | $3571.50 | 15M close above $3569.87, retest holds above $3569.87 | $3584.00 / $3592.00 | $3561.30 | 1:1.23 / 1:2.01 (risk $10.20) |\n| G_S1 ★ PRIMARY | Short: Asian Fib 1.272 sweep rejection | $3583.50 | Wick above $3584.56, then a 5M/15M close back below $3584.56 | $3570.50 / $3562.00 | $3593.60 | 1:1.29 / 1:2.13 (risk $10.10) |\n| G_S2 BACKUP | Short: PDH/Asian High SFP (counter-trend) | $3568.50 | Wick above $3569.87, then a 15M close back below $3569.87 | $3555.50 / $3547.00 | $3579.00 | 1:1.24 / 1:2.05 (risk $10.50) |"
+  },
+  {
     "id": "GOLD_20261231_083157",
     "timestamp": "2026-12-31T08:31:57+05:30",
     "timeDisplay": "08:31 AM, Dec 31",
