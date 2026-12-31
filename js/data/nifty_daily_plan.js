@@ -1,6 +1,54 @@
 window.dailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-31T15:46:12+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "25260.4",
+    "bias": "bullish",
+    "behavior": "[THU 15:46] [B1]: \u2605 PRIMARY (Parabolic Ignition OB 25260.40): 5m wick into the OB and a green close back above 25260.40, holding above the 9-EMA",
+    "tp": "25309.90 / 25400",
+    "sl": "25232",
+    "status": "na",
+    "spread": "Buy 25250 CE (05-Jan) @ ~Rs 109 (Delta 0.56, IV 7.8%) | Prem SL ~Rs 94 (-14%) | TP1 ~Rs 139 (+27%) | TP2 ~Rs 203 (+85%) | Option R:R 1:1.9 / 1:6.0 | Theta ~-Rs 1.9/hr | Risk/lot ~Rs 1,009"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T15:46:12+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "25312",
+    "bias": "bullish",
+    "behavior": "[THU 15:46] [B2]: BACKUP (Day High 25309.90): two 5m body closes above 25312 with no upper-wick rejection; TP1 25400 is a stretch beyond the 1-sigma move",
+    "tp": "25400 / 25500",
+    "sl": "25281",
+    "status": "na",
+    "spread": "Buy 25300 CE (05-Jan) @ ~Rs 113 (Delta 0.56, IV 8.0%) | Prem SL ~Rs 96 (-15%) | TP1 ~Rs 168 (+49%) | TP2 ~Rs 245 (+117%) | Option R:R 1:3.3 / 1:7.8 | Theta ~-Rs 2.0/hr | Risk/lot ~Rs 1,099 | \u26a0\ufe0f TP1 is 90 pts away > expected rest-of-day move 84"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T15:46:12+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "25300",
+    "bias": "bearish",
+    "behavior": "[THU 15:46] [S1]: \u2605 PRIMARY (Day High 25309.90 sweep): 5m wick above 25309.90, then a 5m or 15m red close back below 25300",
+    "tp": "25243.40 / 25176.90",
+    "sl": "25328",
+    "status": "na",
+    "spread": "Buy 25300 PE (05-Jan) @ ~Rs 148 (Delta 0.47, IV 13.4%) | Prem SL ~Rs 134 (-9%) | TP1 ~Rs 176 (+19%) | TP2 ~Rs 213 (+44%) | Option R:R 1:2.1 / 1:4.9 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 866"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T15:46:12+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "25240",
+    "bias": "bearish",
+    "behavior": "[THU 15:46] [S2]: BACKUP (1H Micro-EQ 25243.40 + Ignition OB 25260.40): 5m body closes below the 9-EMA and below 25240",
+    "tp": "25176.90 / 25140.80",
+    "sl": "25268",
+    "status": "na",
+    "spread": "Buy 25250 PE (05-Jan) @ ~Rs 150 (Delta 0.48, IV 13.2%) | Prem SL ~Rs 136 (-9%) | TP1 ~Rs 182 (+22%) | TP2 ~Rs 202 (+35%) | Option R:R 1:2.4 / 1:3.9 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 883 | \u26a0\ufe0f TP1 is 133 pts away > expected rest-of-day move 84"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-31T15:16:24+05:30",
     "timeDisplay": "03:16 PM, Dec 31",
     "price": "25212.1",
@@ -963,6 +1011,15 @@ window.dailyPlanData = [
 
 window.dailyPlanSummary = [
 {
+    "id": "NIFTY_20261231_154617",
+    "timestamp": "2026-12-31T15:46:17+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "spot": "25309.90",
+    "trigger": "Scheduled 03:45 PM Update (End of Day Close & Gap Analysis",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ NIFTY 50 Intraday Tactical Update (03:45 PM IST - Dec 31, 2026 | Spot: 25309.90 | Trigger: Scheduled 03:45 PM Update (End of Day Close & Gap Analysis))\n\n3. Live Chop Zone / No-Trade Zone:\n- Session Closed (Post-Close): No new intraday option buys. The setups below are for the next session's plan only, with no entries today.\n- Strict Chop Anchor 25243.40 (1H Micro-EQ) down to 25176.90 (1H Shelf Low / Equal Lows SSL, 2 taps): Spot closed 66 pts above it. A return into this zone means the rally has failed, so avoid fresh longs inside it.\n- Day High 25309.90 is the close. The last 5m candle was a wide-range push with StochRSI at 87/88 (overbought) and the WVF showing no compression. Chasing longs at the high is a poor-quality entry.\n\n4. High Momentum / Explosive Zones:\n- [Short-Cover Breakout] (5m close above 25309.90 Day High): The 25300 and 25400 call strikes are unwinding (-3.08M and -2.32M), which is fuel for a push toward 25400. The next wall is 25500 (12.2M), so expect resistance there.\n- [Liquidity Sweep Reversal] (wick above 25309.90 that closes back below it): Overbought StochRSI plus fresh 25600 and 25700 call writing makes a Day High failure likely, with a pull back to the 25243.40 Micro-EQ.\n- [Breakdown Acceleration] (5m close below 25243.40 and 25260.40 Ignition OB): The market loses the +49.5 pt expansion base. The gap-fill target is the 25176.90 Shelf Low, then the 25140.80 Swing Low, with Put floors at 25200 and 25100 as supports.\n- [Gap Risk] (next open): Spot is inside the PDH 25496.30 to PDL 25027.25 range. A gap up into the 25500 call wall or a gap down below the 25176.90 sweep pool should wait for the 15M opening range to close before any entry.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (★ PRIMARY | Parabolic Ignition OB 25260.40 pullback long): Wait for a pullback to wick into 25260.40 and a 5m candle to close back above 25260.40 with a green body, holding above the Green 9-EMA, at 25260.40. | TP: 25309.90 / 25400 | SL: 25232 | 💡 Buy 25250 CE (05-Jan) @ ~Rs 109 (Delta 0.56, IV 7.8%) | Prem SL ~Rs 94 (-14%) | TP1 ~Rs 139 (+27%) | TP2 ~Rs 203 (+85%) | Option R:R 1:1.9 / 1:6.0 | Theta ~-Rs 1.9/hr | Risk/lot ~Rs 1,009\n- [B2] BUY Setup 2 (BACKUP | Day High 25309.90 breakout long): Two consecutive 5m candle bodies close above 25312, with no upper-wick rejection. TP1 25400 is beyond the 1-sigma move, so treat it as a stretch. | TP: 25400 / 25500 | SL: 25281 | 💡 Buy 25300 CE (05-Jan) @ ~Rs 113 (Delta 0.56, IV 8.0%) | Prem SL ~Rs 96 (-15%) | TP1 ~Rs 168 (+49%) | TP2 ~Rs 245 (+117%) | Option R:R 1:3.3 / 1:7.8 | Theta ~-Rs 2.0/hr | Risk/lot ~Rs 1,099 | ⚠️ TP1 is 90 pts away > expected rest-of-day move 84\n- [S1] SELL Setup 1 (★ PRIMARY | Day High 25309.90 sweep rejection short): A 5m wick above 25309.90 (a sweep of the high) followed by a 5m or 15m red close back below it at 25300. | TP: 25243.40 / 25176.90 | SL: 25328 | 💡 Buy 25300 PE (05-Jan) @ ~Rs 148 (Delta 0.47, IV 13.4%) | Prem SL ~Rs 134 (-9%) | TP1 ~Rs 176 (+19%) | TP2 ~Rs 213 (+44%) | Option R:R 1:2.1 / 1:4.9 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 866\n- [S2] SELL Setup 2 (BACKUP | 1H Micro-EQ 25243.40 and Ignition OB breakdown short): A 5m candle body closes below the 9-EMA and below 25240, losing both the 1H Micro-EQ 25243.40 and the Ignition OB 25260.40. | TP: 25176.90 / 25140.80 | SL: 25268 | 💡 Buy 25250 PE (05-Jan) @ ~Rs 150 (Delta 0.48, IV 13.2%) | Prem SL ~Rs 136 (-9%) | TP1 ~Rs 182 (+22%) | TP2 ~Rs 202 (+35%) | Option R:R 1:2.4 / 1:3.9 | Theta ~-Rs 2.3/hr | Risk/lot ~Rs 883 | ⚠️ TP1 is 133 pts away > expected rest-of-day move 84"
+  },
+  {
     "id": "NIFTY_20261231_151628",
     "timestamp": "2026-12-31T15:16:28+05:30",
     "timeDisplay": "03:16 PM, Dec 31",

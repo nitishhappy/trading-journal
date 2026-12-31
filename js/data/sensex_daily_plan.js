@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2026-12-31T15:46:10+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "82263",
+    "bias": "bullish",
+    "behavior": "[THU 15:46] [B1]: Next session after 15M ORB close: 15M close ABOVE 82,263 with expanding futures volume and Call OI unwinding",
+    "tp": "82,500 / 82,800",
+    "sl": "82,100",
+    "status": "na",
+    "spread": "Buy 82300 CE + Sell 82500 CE (Next Wk) | R:R: ~2.40 | Risk: ~8.0% | TP1: +19.0% | TP2: +34.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T15:46:10+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "82200",
+    "bias": "bullish",
+    "behavior": "[THU 15:46] [B2]: After 1:30 PM IST (13:30-15:15 phase): 5m close ABOVE 82,200 (largest Call wall) with Call OI unwinding",
+    "tp": "82,500 / 82,700",
+    "sl": "82,100",
+    "status": "na",
+    "spread": "Buy 82200 CE + Sell 82400 CE (0-DTE Today) | R:R: ~2.20 | Risk: ~25% (est.) | TP1: +30% | TP2: +55%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T15:46:10+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "82100",
+    "bias": "bearish",
+    "behavior": "[THU 15:46] [S1]: After 1:30 PM IST (13:30-15:15 phase): 5m close BELOW 82,100 (largest Put floor, Max Pain) with Put OI unwinding",
+    "tp": "81,900 / 81,700",
+    "sl": "82,200",
+    "status": "na",
+    "spread": "Buy 82300 PE + Sell 82100 PE (0-DTE Today) | R:R: ~2.20 | Risk: ~25% (est.) | TP1: +30% | TP2: +55%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2026-12-31T15:46:10+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "price": "82150",
+    "bias": "bearish",
+    "behavior": "[THU 15:46] [S2]: Next session: sweep of 82,150 / 82,263 then 15M close back BELOW 82,150 with red volume, targeting the 81,848 EQ",
+    "tp": "81,848 / 81,546",
+    "sl": "82,300",
+    "status": "na",
+    "spread": "Buy 82000 PE + Sell 81800 PE (Next Wk) | R:R: ~2.60 | Risk: ~8.5% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2026-12-31T14:24:16+05:30",
     "timeDisplay": "02:24 PM, Dec 31",
     "price": "82120",
@@ -531,6 +579,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20261231_154616",
+    "timestamp": "2026-12-31T15:46:16+05:30",
+    "timeDisplay": "03:46 PM, Dec 31",
+    "spot": "82253.23",
+    "trigger": "Scheduled 03:45 PM Update (End of Day Close & Gap Analysis",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (03:45 PM IST - Dec 31, 2026 | Spot: 82253.23 | Trigger: Scheduled 03:45 PM Update (End of Day Close & Gap Analysis))\n\n3. Live Chop Zone / No-Trade Zone:\n- Pin zone: 82100 to 82200 holds the Max Pain (82100), the largest Put floor (82100, 9,624,820) and the largest Call wall (82200, 9,243,120). Spot closed just above it. Avoid breakout buys inside it.\n- Strict chop anchor: 81848.36 (1H/2H micro-EQ) and 81864.46 (daily EQ). Between 81848 and 82100 is mean-reversion territory.\n- The 15M ORB (81517.03 to 81844.99) is well below spot, so the ORB is no longer a live trigger.\n- 0-DTE theta crush hits OTM strikes hardest. Premiums go to zero quickly when spot stays pinned.\n- Gamma pinning around 82100 to 82200 (near the 82000 and 82500 round numbers) causes whipsaws. Expect repeated false breaks inside the pin zone.\n- Post-1:30 PM squeeze risk is hero-or-zero. Only a 5m close beyond a wall with OI unwinding is valid. Call writing at 82200 (+7,940,660) and Put writing at 82100 (+9,375,620) show both sides defending.\n- PCR 1.19 is mildly put-heavy, which supports the floor but is not a directional signal.\n- Reduce size on expiry day and wait for confirmation. Do not trade any new entries until the next session's 15M opening range closes.\n\n4. High Momentum / Explosive Zones:\n- [Gamma Squeeze Up] (5m close above 82200 with Call OI unwinding): 83000 (-1,892,440) and 84000 (-873,800) unwinding is short-covering fuel. A typical extension is 400-600 pts (indicative).\n- [Judas Sweep / SFP Trap] (82150.31 BSL, 3 taps): Spot is above this equal-high pool. A close back below 82150 means the stop-hunt failed, and price rotates to 81848.\n- [Long-Unwinding Down] (5m close below 82100 with Put OI unwinding): The bulk of Put OI sits at 82100, 82000 and 81700. The Put unwinding shown is at 80800 and 80700, so a break lower would be the thin-OI air pocket toward 81546.\n- [Liquidity Pool Below] (SSL near 81546.42, 4 taps): This is the Parabolic Ignition Order Block base. It is a likely sweep and spring-reclaim zone if price rotates down.\n- [Premium/Discount] (EQ 81848.36): Spot is in premium, so longs chase and shorts need a rejection.\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (Gap/Day-High Breakout, next session, after the 15M opening range closes): 15M close above the Day High 82263.30 with expanding futures volume, only if Call walls are unwinding. | TP: 82,500 / 82,800 | SL: 82,100 | 💡 Buy 82300 CE + Sell 82500 CE (Next Wk) | R:R: ~2.40 | Risk: ~8.0% | TP1: +19.0% | TP2: +34.0%.\n- [B2] BUY Setup 2 (Gamma Squeeze, 13:30-15:15 phase): After 1:30 PM IST, 5m close above 82200 with Call OI unwinding. | TP: 82,500 / 82,700 | SL: 82,100 | 💡 Buy 82200 CE + Sell 82400 CE (0-DTE Today) | R:R: ~2.20 | Risk: ~25% (est., theta/gamma risk) | TP1: +30% | TP2: +55%.\n- [S1] SELL Setup 1 (Long-Unwinding, 13:30-15:15 phase): After 1:30 PM IST, 5m close below 82100 with Put OI unwinding, held for 15-45 min. | TP: 81,900 / 81,700 | SL: 82,200 | 💡 Buy 82300 PE + Sell 82100 PE (0-DTE Today) | R:R: ~2.20 | Risk: ~25% (est., theta/gamma risk) | TP1: +30% | TP2: +55%.\n- [S2] SELL Setup 2 (Failed Breakout / SFP, next session): Price sweeps 82150.31 or 82263.30, then a 15M close back below 82150 with red volume. | TP: 81,848 / 81,546 | SL: 82,300 | 💡 Buy 82000 PE + Sell 81800 PE (Next Wk) | R:R: ~2.60 | Risk: ~8.5% | TP1: +18.5% | TP2: +33.0%."
+  },
+  {
     "id": "SENSEX_20261231_142423",
     "timestamp": "2026-12-31T14:24:23+05:30",
     "timeDisplay": "02:24 PM, Dec 31",
