@@ -387,6 +387,15 @@ window.goldDailyPlanData = [
 
 window.goldDailyPlanSummary = [
 {
+    "id": "GOLD_20261231_081817",
+    "timestamp": "2026-12-31T08:18:17+05:30",
+    "timeDisplay": "08:18 AM, Dec 31",
+    "spot": "3632.90",
+    "trigger": "Intraday Tactical Refresh",
+    "source": "AI-Gold",
+    "text": "**What the chart shows (read from [gold_live_15m_chart.png](file:///C:/Nitish/ClaudeApps/Utilities/logs/gold_live_15m_chart.png)):**\n- The chart title gives spot $3632.90.\n- The x-axis runs 12-23 19:45 to 12-24 about 18:00. Your request is dated Dec 31.\n- Daily VWAP is $3628.81 and the PD value area is $3591–$3609.\n- It shows no $3513–$3555 structure at all.\n\n**What the prompt says:**\n- Spot is $3551.15, and the day high and low are both $3550.44.\n- Asian high/low, the 1H shelf, the Deep OTE zones and the round-number magnets all sit around $3500–$3570.\n- The prompt itself has more conflicts:\n  - **Range:** \"Today Range\" is $3594.86–$3662.41, but \"Macro Day High/Low\" is $3550.44/$3513.41.\n  - **VWAP:** Daily VWAP is $3628.81 and the z-score is +0.25σ, which doesn't fit with spot at $3551. Spot would be about $78 below VWAP.\n  - **Stop corridor:** Module 4 says $6.00–$7.50. The hard gate says $10.07–$13.60.\n  - **Regime:** The regime is \"Mean-Reversion\" with 73.7% ADR consumed, but the gate text refers to ADR ≥ 92%.\n\nThe chart looks like a stale file from Dec 24, and the telemetry mixes two different price regimes. Trade levels built from either would be fabricated or wrong. That would break the data-integrity rule, so I stopped.\n\n**Options:**\n1. Regenerate `gold_live_15m_chart.png` and the telemetry from the same live Vantage MT5 snapshot, then resend. I'd produce the update right away. This is my recommendation.\n2. Tell me which set is authoritative: the $3551 text telemetry or the $3632 chart. I'd build the update from that set only and flag the other as stale.\n3. Tell me which stop corridor wins ($6–$7.50 or $10.07–$13.60)."
+  },
+  {
     "id": "GOLD_20261231_081438",
     "timestamp": "2026-12-31T08:14:38+05:30",
     "timeDisplay": "08:14 AM, Dec 31",
