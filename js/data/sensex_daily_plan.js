@@ -1,6 +1,54 @@
 window.sensexDailyPlanData = [
 {
     "source": "AI",
+    "timestamp": "2027-01-01T15:58:47+05:30",
+    "timeDisplay": "03:58 PM, Jan 01",
+    "price": "82145",
+    "bias": "bullish",
+    "behavior": "[FRI 15:58] [B1]: Sweep below 82,127.44 SSL followed by 5m bullish reclaim ABOVE 82,145 (clearing 82,142.66-82,144.59 OB)",
+    "tp": "82,270 / 82,374",
+    "sl": "82,075",
+    "status": "na",
+    "spread": "Buy 82,100 CE + Sell 82,300 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2027-01-01T15:58:47+05:30",
+    "timeDisplay": "03:58 PM, Jan 01",
+    "price": "82272",
+    "bias": "bullish",
+    "behavior": "[FRI 15:58] [B2]: Sustained 5m/15m close ABOVE 82,272 (5-tap Equal Highs BSL at 82,271.73) confirming upside expansion",
+    "tp": "82,374 / 82,500",
+    "sl": "82,200",
+    "status": "na",
+    "spread": "Buy 82,300 CE + Sell 82,500 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2027-01-01T15:58:47+05:30",
+    "timeDisplay": "03:58 PM, Jan 01",
+    "price": "82270",
+    "bias": "bearish",
+    "behavior": "[FRI 15:58] [S1]: Liquidity wick above 82,271.73 BSL followed by immediate 5m bearish close BELOW 82,270 for mean reversion",
+    "tp": "82,200 / 82,127",
+    "sl": "82,325",
+    "status": "na",
+    "spread": "Buy 82,300 PE + Sell 82,100 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%"
+  },
+  {
+    "source": "AI",
+    "timestamp": "2027-01-01T15:58:47+05:30",
+    "timeDisplay": "03:58 PM, Jan 01",
+    "price": "82124",
+    "bias": "bearish",
+    "behavior": "[FRI 15:58] [S2]: Decisive 5m/15m close BELOW 82,124 (1H Shelf Low & 2H Swing-EQ) activating 82,142.66-82,144.59 Bearish OB",
+    "tp": "82,051 / 81,976",
+    "sl": "82,185",
+    "status": "na",
+    "spread": "Buy 82,100 PE + Sell 81,900 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%"
+  },
+  {
+    "source": "AI",
     "timestamp": "2027-01-01T15:46:42+05:30",
     "timeDisplay": "03:46 PM, Jan 01",
     "price": "82145",
@@ -483,6 +531,15 @@ window.sensexDailyPlanData = [
 
 window.sensexDailyPlanSummary = [
 {
+    "id": "SENSEX_20270101_155852",
+    "timestamp": "2027-01-01T15:58:52+05:30",
+    "timeDisplay": "03:58 PM, Jan 01",
+    "spot": "82225.7",
+    "trigger": "Scheduled 03:45 PM Update (End of Day Close & Gap Analysis",
+    "source": "AI Intraday Briefing",
+    "text": "# ⚡ BSE SENSEX Intraday Tactical Update (03:57 PM IST - Jan 01, 2027 | Spot: 82225.7 | Trigger: Scheduled 03:45 PM Update (End of Day Close & Gap Analysis))\n\n3. Live Chop Zone / No-Trade Zone:\n- Strict Chop / No-Trade Range (`82,127 – 82,272`): Spot closed at `82,225.7` (`82,228.83` chart sync), sitting directly inside the 144-pt 1H Consolidation Shelf (`82,127.44 – 82,271.73`) above the `82,199.58` 50% Micro-EQ Chop Anchor.\n- Interior Compression & Supply Friction (`82,143 – 82,200`): The Parabolic Ignition Bearish Supply Base (`82,142.66 – 82,144.59`, origin of the `-150.58` flush) and the `82,199.58` Micro-EQ create overlapping two-way friction; avoid initiating fresh naked option buys inside `82,145 – 82,255` until either shelf boundary is swept or broken cleanly.\n- Macro Context & Gap Watch: Price remains structurally constructive above the 15M ORB High (`82,051.02`) and Macro 50% Daily Equilibrium (`82,078.18`), meaning an overnight gap beyond `82,272` or below `82,124` will dictate the next session's opening expansion.\n\n4. High Momentum / Explosive Zones:\n- Bullish BSL Breakout (`5m/15m Close > 82,272`): Five repeated taps of Equal Highs (BSL) at `82,271.73` have built a dense resting buy-stop pool; sustained acceptance above `82,272` triggers an explosive short-covering expansion toward the Macro Day High (`82,373.70`) and the `82,500` psychological round number.\n- Bearish BSL Stop-Hunt SFP (`Wick > 82,272 -> Close < 82,270`): A shallow opening gap-up or liquidity probe above `82,271.73` that fails to hold and snaps back below `82,270` signals a classic Stop-Hunt SFP trap, driving rapid mean reversion back to Micro-EQ (`82,199.58`) and `82,127.44`.\n- Bullish SSL Judas Sweep (`Sweep < 82,127 -> Reclaim > 82,145`): Two Equal Lows (SSL) clustered at `82,127.44` (just above 2H Swing-EQ `82,124.04`) are prime targets for an early-session Judas Sweep; a fast wick below `82,127` followed by a 5m reclaim above the `82,144.59` supply base traps late shorts for a spring rally.\n- Bearish Shelf Breakdown (`5m/15m Close < 82,124`): Clean acceptance below both the 1H Shelf Low (`82,127.44`) and 2H Swing-EQ (`82,124.04`) validates the `82,142.66 – 82,144.59` Bearish Order Block, accelerating a flush into Macro 50% EQ (`82,078.18`), 15M ORB High (`82,051.02`), and 2H Swing Low (`81,976.34`).\n\n5. 5-Min / 15-Min Action Plan:\n- [B1] BUY Setup 1 (SSL Judas Sweep & Spring Reclaim): Wait for a liquidity sweep below `82,127.44` into `82,100 – 82,124` followed by a strong 5m bullish close reclaiming `82,145` (above the `82,142.66 – 82,144.59` OB). | TP: 82,270 / 82,374 | SL: 82,075 | 💡 Buy 82,100 CE + Sell 82,300 CE (Next Wk) | R:R: ~2.60 | Risk: ~8.0% | TP1: +19.6% | TP2: +35.2%.\n- [B2] BUY Setup 2 (Explosive BSL Breakout Above 1H Shelf High): Enter on a sustained 5m/15m close ABOVE `82,272` (`82,271.73` 5-tap BSL) with expanding momentum confirming gap-and-go or range expansion. | TP: 82,374 / 82,500 | SL: 82,200 | 💡 Buy 82,300 CE + Sell 82,500 CE (Next Wk) | R:R: ~2.80 | Risk: ~7.8% | TP1: +19.6% | TP2: +35.2%.\n- [S1] SELL Setup 1 (BSL Stop-Hunt SFP Rejection): Enter on a liquidity wick above `82,271.73` (`82,285 – 82,310` probe) that immediately rejects and closes a 5m candle back BELOW `82,270`. | TP: 82,200 / 82,127 | SL: 82,325 | 💡 Buy 82,300 PE + Sell 82,100 PE (Next Wk) | R:R: ~2.55 | Risk: ~9.0% | TP1: +18.5% | TP2: +33.0%.\n- [S2] SELL Setup 2 (1H Shelf Breakdown & Supply Continuation): Enter on a decisive 5m/15m close BELOW `82,124` (breaking both 1H Shelf Low `82,127.44` and 2H Swing-EQ `82,124.04`) or a bearish retest rejection of `82,143`. | TP: 82,051 / 81,976 | SL: 82,185 | 💡 Buy 82,100 PE + Sell 81,900 PE (Next Wk) | R:R: ~2.70 | Risk: ~8.2% | TP1: +19.1% | TP2: +34.5%."
+  },
+  {
     "id": "SENSEX_20270101_154647",
     "timestamp": "2027-01-01T15:46:47+05:30",
     "timeDisplay": "03:46 PM, Jan 01",
